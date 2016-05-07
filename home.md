@@ -1,4 +1,4 @@
-#Clustering of Complex Datasets#
+# Clustering of Complex Datasets #
 
 Algorithms considered:
 * OPTICS
