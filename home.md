@@ -2,4 +2,4 @@
 
 Algorithms considered:
 * OPTICS
-* Self-Tuning Spectral Clustering
+* [Self-Tuning Spectral Clustering](self-tuning-spectral-clustering)
