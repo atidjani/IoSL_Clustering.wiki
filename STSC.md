@@ -18,6 +18,8 @@ To find the optimal number of clusters the algorithm exploits the structure of t
 
 ### C++ ###
 
+The C++ Code is available [here](STSC/cpp)
+
 ### Matlab ###
 
 
