@@ -18,7 +18,39 @@ To find the optimal number of clusters the algorithm exploits the structure of t
 
 ### C++ ###
 
-The C++ Code is available [here](STSC/cpp)
+The C++ is an adaptation of the code available here: https://github.com/pthimon/clustering
+
+#### Compilation and Running ####
+
+The C++ Code is available in the repository. The code is divided in two directories. In the /lib there is the library that performs the STSC. 
+The library requires Eigen2 that is a C++ library for linear algebra. In the /runner there is the code to read the dataset, compute the affinity matrix, call the library and print the output. The compilation process requires CMake.
+
+The steps to compile and run the projects are:
+* Compile the library
+```
+$ cd /lib
+$ mkdir build && cd build
+$ cmake ../lib/
+$ make
+```
+* Compile the runner
+```
+$ cd /runner
+$ mkdir build && cd build
+$ cmake ..
+$ make
+```
+* Run the runner
+```
+$ cd /runner/build
+$ ./runner [Path to the dataset] [Max Number of Cluster Expected]
+```
+
+If the execution completes the output with the clustering will be in the `output` file. The format of the output is `feature_1,...,feature_n,#Cluster`. Run the visualizer script to plot the output.
+
+#### Implementation details ####
+
+The runner requires in input as parameter the maximum number of expected cluster. In the original implementation of the runner this is not require and this parameter is set equal to the number of points. This however increases the computation time required to find the rotation matrix that minimize the 
 
 ### Matlab ###
 
