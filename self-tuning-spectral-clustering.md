@@ -50,7 +50,22 @@ If the execution completes the output with the clustering will be in the `output
 
 #### Implementation details ####
 
-The runner requires in input as parameter the maximum number of expected cluster. In the original implementation of the runner this is not require and this parameter is set equal to the number of points. This however increases the computation time required to find the rotation matrix that minimize the 
+##### Number of cluster expected #####
+The runner requires in input as parameter the maximum number of expected cluster. In the original implementation of the runner this is not require and this parameter is set equal to the number of points. This however increases the computation time required to find the rotation matrix needed to find the optimal number of clusters and the assignment of each point to its cluster. The less the number of clusters expected, the smaller is the R matrix and so the faster is the execution of the algorithm.
+
+##### Affinity Matrix computation #####
+
+The computation matrix is done with the support of the functions:
+```
+double euclideanDistance(std::vector<double>&, std::vector<double>&)
+``` 
+This function is responsible of calculating the Euclidean Distance between the 2 points given as parameter as defined [here](https://en.wikipedia.org/wiki/Euclidean_distance#Definition)
+
+```
+double sigma(std::vector<std::vector<double>>, int);
+```
+This function is responsible of computing the tuning parameter. It does so by computing the distance (Euclidean) between the point (given in input as index in the dataset) and every other point in the dataset. It orders the distances in an ascending order and then select the Kth element. The element to select can be specified at the top of the source code of the runner with the constant K.
+
 
 ### Matlab ###
 
