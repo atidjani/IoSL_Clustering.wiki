@@ -2,7 +2,7 @@
 
 ## Introduction ##
 
-
+Optics creates a ordering of the database representing its density-based clustering structure. It uses a semi automatic way to extract clustering information (arbitrary shaped clusters). 
 
 
 ## Problems with Optics ##
@@ -41,6 +41,7 @@ In the result we can see two clusters a surrounding ring of noise. Close to the 
 According to the authors of [3] the result schould like like this:
 
  ![Author result](IoSL_Clustering/Images/ResultSelftuningclusteringtxt5.png)
+
 For the performance we had a quick result that it takes 19 ms to make the database connection. Then 63 ms for the runtime 
 
 
