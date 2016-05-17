@@ -17,13 +17,24 @@ The t value in gradient clustering is easier to choose
 
 ## Performance analysis txt 5 ##
 
+
 Java
 Elki
+
+After testing the optimal settings for Elki to get the best two clusters is:
+Settings
+Optics steepness: 0.33
+Epsilon: 0.09
+MinPts: 10
+These settings are done by visualized testing. 
+
 Takes 19 ms to make the database connection
 then 63 ms for the runtime 
 
  ![Elki Cluster look](Images/elkiClusterLook.png)
  ![Elki result](IoSL_Clustering/Images/elkiResult.png)
+
+In the result we can see two clusters a surrounding ring of noise. Close to the cluster we can see dot's that are still close to the cluster and therefore included. This means the algorithm does not show a optimal result. The ring is not seen as a cluster, since the points are not dense enough to each other. 
 
 
 [2] Brecheisen, S., Kriegel, H. P., Krőger, P., Pfeifle, M., Schubert, M., & Zimek, A. (2007). Density-based data analysis and similarity search. In Multimedia Data Mining and Knowledge Discovery (pp. 94-115). Springer London.
