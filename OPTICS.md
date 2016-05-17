@@ -15,11 +15,10 @@ Detect all kinds of subclusters, including narrowing subclusters.
 The t value in gradient clustering is easier to choose
 
 
-## Analysis txt 5 ##
+## Analysis Java Elki txt 5 ##
 
 
-Java
-Elki
+
 
 After testing the optimal settings for Elki to get the best two clusters is:
 
@@ -44,6 +43,9 @@ According to the authors of [3] the result schould like like this:
 
 For the performance we had a quick result that it takes 19 ms to make the database connection. Then 63 ms for the runtime 
 
+
+## Analysis R Studio txt 5 ##
+When testing it with R studio we can see the same result.
 
 
 [2] Brecheisen, S., Kriegel, H. P., Krőger, P., Pfeifle, M., Schubert, M., & Zimek, A. (2007). Density-based data analysis and similarity search. In Multimedia Data Mining and Knowledge Discovery (pp. 94-115). Springer London.
