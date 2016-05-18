@@ -36,6 +36,8 @@ o.P < x.P ^ x.P < y.P ) Reach-Dist(o, x)  Reach-Dist(o, y)
 
 (3) For all p, o exist CO : R(p) = min{Reach-Dist(o, p) | o.P < p.P}, where min ; = 1.
 
+In optics it is possible to decide on your own based on the reachability plot where to cut, or decide based on the steepness where to cut. With the steepness the cutting process is automated. 
+
 ## Problems with Optics ##
 
 problem with deciding on the steepness found in the paper on Gradient clustering
