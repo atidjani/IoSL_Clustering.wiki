@@ -3,3 +3,4 @@
 Algorithms considered:
 * [OPTICS](OPTICS)
 * [Self-Tuning Spectral Clustering](self-tuning-spectral-clustering)
+* [Gradient Clustering](Gradient Clustering)
