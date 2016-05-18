@@ -9,4 +9,12 @@ Does not need a sophisticated and extensive parameter setting.
 
 The algorithm is based on Inflexion points. An Inflexion point is a point where the gradient of the reachabilities changes significantly. There is a gradient vector that can be read based on the cluster orderings. So if the difference between two clusters is to big then it might be a new cluster. 
 
+ ![Gradient Vector](IoSL_Clustering/Images/elkiResult.png)
+
+Gradient Vector g(x,y) of two objects x and y adjacent in the Cluster ordering
+
+
+
+
+
    
