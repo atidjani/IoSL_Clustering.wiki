@@ -80,6 +80,9 @@ For the performance we had a quick result that it takes 19 ms to make the databa
 ## Analysis R Studio txt 5 ##
 When testing it with R studio we can see the same result.
 
+To run the algorithm in R the settings are:
+
+
 
 [2] Brecheisen, S., Kriegel, H. P., Krőger, P., Pfeifle, M., Schubert, M., & Zimek, A. (2007). Density-based data analysis and similarity search. In Multimedia Data Mining and Knowledge Discovery (pp. 94-115). Springer London.
 
