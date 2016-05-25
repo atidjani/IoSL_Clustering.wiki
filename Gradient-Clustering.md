@@ -19,8 +19,37 @@ If the between two clusters is significantly then that can indicate a starting o
 
 In the figure above you can see the Inflexion points  and the difference between them defines the angle, based on this information the cluster can be found. 
 
+## Decision Java or R Gradient Clustering ##
+We discussed that it would take to much time after trying a day of implementing for both environments. This because we walked in some issues regarding both the interface and using the environment like ELKI or R. The R environment seemed to have a little less overhead and easier to understand. Also it is here possible to use Sets like proposed in the algorithm which turned out to be not possible in ELKI. 
+
+Therefore the decision was made to go for R this also based on that the results for OPTICSXi are the same.
 
 
+## Using Gradient Clustering in R##
+Before using the Gradient clustering it is important to first fulfill the requirements described in section "requirements before running R"
+
+For the usage of Gradient Clustering it is important that you first add a dataset. In the right panel there is a button "import dataset" you can use it to import your dataset. Here it is important that you keep the following format
+
+double value    double value
+
+double value    double value
+
+
+Now it is possible to use the algorithm the algorithm can be runned by first calling the c++ code gradiant_clustering.cpp this can be done by cliking on the source function. Now in the R code the algorithm can be run. 
+This can be called by using the function: 
+
+gradient_clustering(co, reachdist, minPts, t) 
+here co is the cluster order which is the name of the data
+reachdist is the reachdistance
+MinPts is minimum number of points required to be in a cluster
+t is the real angle value described with a number between -1 and 1 where 180% is -1 and lower has a higher value for t.
+
+gradient_clustering(5,2,5,0.5)
+
+
+##requirements before running R ##
+Install Rstudio
+install R
 
 
    
