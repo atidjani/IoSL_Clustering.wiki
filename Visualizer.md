@@ -10,6 +10,11 @@ The first thing that needs to be done is the building of the containers. Place y
 
 When the building of the containers is completed you can launch them with `docker-compose up`. This will start the database container and the container with the actual code. More details later. To determine which is the IP address of the Django container run `docker inspect iosl_web_1`. In the output you will find the IPAddress. Open your favourite browser and visit the page [IPAddress]:8000. Have fun!
 
+### Noise functions format ###
+##### Feature still in development #####
+To add noise to the dataset fill out the field `Noise Functions`. The format for a noise function is (function, [x lower limit], [x upper limit])
+
+
 ## Build ##
 
 The Visualizer is build with the Django Framework. The structure of the project is:
