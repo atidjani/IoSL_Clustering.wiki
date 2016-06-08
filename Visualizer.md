@@ -18,7 +18,7 @@ The points are chosen randomly based on the X domain and the sigma gave in input
 To remove the noise points from the plot, just delete the field `Noise Functions` and click on `Recompute`.
 
 
-## Build ##
+## Components ##
 
 The Visualizer is build with the Django Framework. The structure of the project is:
 ```
@@ -43,12 +43,12 @@ Visualizer
 *  `forms.py` : Module that contains all the forms in the application. Every form has the filed that compose it and a function to check the input data. 
 *  `models.py` : Module that contains the model to store the datasets in the database. The model checks that the dataset respects the standard: feature_1,feature2. The model has also to save the dataset as a file to be processed by the different scripts. The file name is computed by hashing the system time. The function returns the file name, to delete the file once the computation is finished.
 * `noise.py`: This module is responsible for the parsing of the functions given in input to generate the noise and for the generation fo the noise points. To get the noise points call `Noise.generatePoints()`.
-* `runners.py`:This module is responsible of executing the different clustering algorithms.
+* `runners.py`:This module is responsible for the execution of the different clustering algorithms.
 * `tests.py`: Pff, real programmers don't use tests.
 * `urls.py` : This module manages the mapping urls to views. If you create another view, make sure to add the right url here.
-* `views.py `: This module contains the different views of our apps. Passing data between one view and another (such as which is the dataset used) is done through the sessions. The view is responsible of rendering the html files with the data computed by the App, redirect to another view, and so on. 
+* `views.py `: This module contains the different views of our apps. Passing data between one view and another (such as which is the dataset used) is done through the sessions. The view is responsible of the rendering of the html files with the data computed by the App, of the redirection to another view, and so on. 
 * `templates`: In this directory you will find all the html files that compose the App. 
-* `static`: In this directory you will find all the .css files for the html files in the /templates directory and the images. In general static files are files that are not manipulated by Django and they should be put in this directory. To call them from a template use ` {% load staticfiles %} ' at the beginning, and then, when you need to call a file use {% static '[File Name]' %}
+* `static`: In this directory you will find all the .css files for the html in the /templates directory and the images. In general static files are files that are not manipulated by Django and they should be placed in this directory. To call them from a template use ` {% load staticfiles %} ' at the beginning, and then, when you need to call a file, use {% static '[File Name]' %}.
 
 ## Miscellaneous ##
 
