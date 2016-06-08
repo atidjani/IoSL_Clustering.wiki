@@ -10,8 +10,8 @@ The first thing that needs to be done is the building of the containers. Place y
 
 When the building of the containers is completed you can launch them with `docker-compose up`. This will start the database container and the container with the actual code. More details later. To determine which is the IP address of the Django container run `docker inspect iosl_web_1`. In the output you will find the IPAddress. Open your favourite browser and visit the page [IPAddress]:8000. Have fun!
 
-### Noise functions format ###
-##### Feature still in development #####
+### Noise functions  ###
+
 To modify the dataset and add some noise points you can use the `Noise Functions` field. The format to add one or more noise functions is `([Function _without_ y=], [x lower limit], [x upper limit], [sigma], [# Points]);(another function)`. The input string is validated with this format. 
 Particular focus should be place on the function . It accepts only single parameter function and the parameter is X. There is a limited set of operator + - * / ** (exponential). There is no sqrt, to do it just use **0.5. You can use as many parenthesis as you wish, as long as you stick just with the normal ones. 
 The points are chosen randomly based on the X domain and the sigma gave in input. To add the noise points to the plot, mark the field `Generate new noise`. Every time that the button `Recompute` is clicked a new set of noise point is generated. To change the other parameters without affecting the noise points generated deselect `Generate new noise`.
