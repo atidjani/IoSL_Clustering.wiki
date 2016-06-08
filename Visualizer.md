@@ -12,7 +12,10 @@ When the building of the containers is completed you can launch them with `docke
 
 ### Noise functions format ###
 ##### Feature still in development #####
-To add noise to the dataset fill out the field `Noise Functions`. The format for a noise function is (function, [x lower limit], [x upper limit])
+To modify the dataset and add some noise points you can use the `Noise Functions` field. The format to add one or more noise functions is `([Function _without_ y=], [x lower limit], [x upper limit], [sigma], [# Points]);(another function)`. The input string is validated with this format. 
+Particular focus should be place on the function . It accepts only single parameter function and the parameter is X. There is a limited set of operator + - * / ** (exponential). There is no sqrt, to do it just use **0.5. You can use as many parenthesis as you wish, as long as you stick just with the normal ones. 
+The points are chosen randomly based on the X domain and the sigma gave in input. To add the noise points to the plot, mark the field `Generate new noise`. Every time that the button `Recompute` is clicked a new set of noise point is generated. To change the other parameters without affecting the noise points generated deselect `Generate new noise`.
+To remove the noise points from the plot, just delete the field `Noise Functions` and click on `Recompute`.
 
 
 ## Build ##
@@ -34,8 +37,18 @@ Visualizer
 `db.sqlite3`: I have no idea of what is it. Probably we don't need it. I will try do delete it.
 
 `App`: In this directory there is the source code for our application.
-
-
+*   `admin.py` : Nothing interesting here. 
+*  `apps.py` : Here there is just the name of the app.
+*  `cron.py` :  Module responsible to delete the entries older than 6h from the database. 
+*  `forms.py` : Module that contains all the forms in the application. Every form has the filed that compose it and a function to check the input data. 
+*  `models.py` : Module that contains the model to store the datasets in the database. The model checks that the dataset respects the standard: feature_1,feature2. The model has also to save the dataset as a file to be processed by the different scripts. The file name is computed by hashing the system time. The function returns the file name, to delete the file once the computation is finished.
+* `noise.py`: This module is responsible for the parsing of the functions given in input to generate the noise and for the generation fo the noise points. To get the noise points call `Noise.generatePoints()`.
+* `runners.py`:This module is responsible of executing the different clustering algorithms.
+* `tests.py`: Pff, real programmers don't use tests.
+* `urls.py` : This module manages the mapping urls to views. If you create another view, make sure to add the right url here.
+* `views.py `: This module contains the different views of our apps. Passing data between one view and another (such as which is the dataset used) is done through the sessions. The view is responsible of rendering the html files with the data computed by the App, redirect to another view, and so on. 
+* `templates`: In this directory you will find all the html files that compose the App. 
+* `static`: In this directory you will find all the .css files for the html files in the /templates directory and the images. In general static files are files that are not manipulated by Django and they should be put in this directory. To call them from a template use ` {% load staticfiles %} ' at the beginning, and then, when you need to call a file use {% static '[File Name]' %}
 
 ## Miscellaneous ##
 
