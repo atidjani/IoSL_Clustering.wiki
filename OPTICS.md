@@ -84,8 +84,12 @@ install.packages('Rcpp', repos='http://cran.us.r-project.org')
 install.packages('dbscan', repos='http://cran.us.r-project.org')
 ```
 
+Inside the R directory there is a script to run OPTICS and the Gradient Clustering algorithm called `optics_gradient_commandline.R```. The script can be executed with Rscript.
+```
+Rscript optics_gradient_commandline.R [Dataset] [Epsilon] [minPoints] [Angle] 
+```
 
-
+### References ###
 
 [2] Brecheisen, S., Kriegel, H. P., Krőger, P., Pfeifle, M., Schubert, M., & Zimek, A. (2007). Density-based data analysis and similarity search. In Multimedia Data Mining and Knowledge Discovery (pp. 94-115). Springer London.
 
