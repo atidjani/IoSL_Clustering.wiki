@@ -77,10 +77,13 @@ According to the authors of [3] the result schould like like this:
 For the performance we had a quick result that it takes 19 ms to make the database connection. Then 63 ms for the runtime 
 
 
-## Analysis R Studio txt 5 ##
-When testing it with R studio we can see the same result.
+###  R ###
+The R script requires the following packages: Rcpp, dbscan. To install them enter the R environment and do:
+```
+install.packages('Rcpp', repos='http://cran.us.r-project.org')
+install.packages('dbscan', repos='http://cran.us.r-project.org')
+```
 
-To run the algorithm in R the settings are:
 
 
 
