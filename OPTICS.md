@@ -78,10 +78,11 @@ For the performance we had a quick result that it takes 19 ms to make the databa
 
 
 ###  R ###
-The R script requires the following packages: Rcpp, dbscan. To install them enter the R environment and do:
+The R script requires the following packages: Rcpp, dbscan, stringr. To install them enter the R environment and do:
 ```
 install.packages('Rcpp', repos='http://cran.us.r-project.org')
 install.packages('dbscan', repos='http://cran.us.r-project.org')
+install.packages('stringr', repos='http://cran.us.r-project.org')
 ```
 
 Inside the R directory there is a script to run OPTICS and the Gradient Clustering algorithm called `optics_gradient_commandline.R```. The script can be executed with Rscript.
