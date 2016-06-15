@@ -8,7 +8,7 @@ The easiest way to run the Visualizer is by using Docker and the tool Docker Com
 
 The first thing that needs to be done is the building of the containers. Place yourself in the parent directory of the project and run `docker-compose build` this command will take a while (a long one) it has to download the base images from internet, install the required software and do other stuff that will be explained later in the dedicated part. Good news is, you will run this command only once. 
 
-When the building of the containers is completed you can launch them with `docker-compose up`. This will start the database container and the container with the actual code. More details later. To determine which is the IP address of the Django container run `docker inspect iosl_web_1`. In the output you will find the IPAddress. Open your favourite browser and visit the page [IPAddress]:8000. Have fun!
+When the building of the containers is completed you can launch them with `docker-compose up`. This will start the database container and the container with the actual code. More details later. To determine which is the IP address of the Django container run `docker inspect ioslclustering_web_1`. In the output you will find the IPAddress. Open your favourite browser and visit the page [IPAddress]:8000. Have fun!
 
 ### Noise functions  ###
 
