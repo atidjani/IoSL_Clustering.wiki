@@ -12,7 +12,8 @@ When the building of the containers is completed you can launch them with `docke
 
 ### Noise functions  ###
 
-To modify the dataset and add some noise points you can use the `Noise Functions` field. The format to add one or more noise functions is `([Function _without_ y=], [x lower limit], [x upper limit], [sigma], [# Points]);(another function)`. The input string is validated with this format. 
+To modify the dataset and add some noise points you can use the `Noise Functions` field. The format to add one or more noise functions is `([Function _without_ y=], [x lower limit], [x upper limit], [sigma], [# Points]);(another function)`. The input string is validated with this format.  An example function could then be: (x+0.004,0.3,0.50,0.1,100).
+
 Particular focus should be place on the function . It accepts only single parameter function and the parameter is X. There is a limited set of operator + - * / ** (exponential). There is no sqrt, to do it just use **0.5. You can use as many parenthesis as you wish, as long as you stick just with the normal ones. 
 The points are chosen randomly based on the X domain and the sigma gave in input. To add the noise points to the plot, mark the field `Generate new noise`. Every time that the button `Recompute` is clicked a new set of noise point is generated. To change the other parameters without affecting the noise points generated deselect `Generate new noise`.
 To remove the noise points from the plot, just delete the field `Noise Functions` and click on `Recompute`.
