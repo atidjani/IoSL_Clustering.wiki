@@ -4,7 +4,7 @@ Note: The visualizer is still in construction. It can be affected my modificatio
 
 ## Run ##
 
-The easiest way to run the Visualizer is by using Docker and the tool Docker Compose. I have no idea how to run Docker and Docker Compose on Windows, but Google probably knows. 
+The easiest way to run the Visualizer is by using Docker and the tool Docker Compose. On windows docker is not working due to the many pathname errors, which are also hardcoded in docker itself.
 
 The first thing that needs to be done is the building of the containers. Place yourself in the parent directory of the project and run `docker-compose build` this command will take a while (a long one) it has to download the base images from internet, install the required software and do other stuff that will be explained later in the dedicated part. Good news is, you will run this command only once. 
 
