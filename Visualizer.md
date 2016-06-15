@@ -2,9 +2,22 @@
 
 Note: The visualizer is still in construction. It can be affected my modifications that are not reported in this guide. We will try to keep this guide as update as possible, but we are not able to do miracles, yet. Ask on Slack or use your head if something in this guide doesn't correspond to the reality.
 
-## Run ##
-
+## Install Docker ##
 The easiest way to run the Visualizer is by using Docker and the tool Docker Compose. On windows docker is not working due to the many pathname errors, which are also hardcoded in docker itself.
+
+To install docker there are instructions on the docker install page:
+https://docs.docker.com/engine/installation/
+
+For Ubuntu it is important to follow the instructions on the: 
+https://docs.docker.com/engine/installation/linux/ubuntulinux/
+This should lead to a completely installed docker. Some of us however experienced problems with installing the docker composer, to see if docker composer is rightly installed use the command:
+ `docker-compose  --version `
+If the build is unkown or the build is not installed do the following on linux:
+`sudo -i`
+`curl -L https://github.com/docker/compose/releases/download/1.7.1/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose`
+`chmod +x /usr/local/bin/docker-compose`
+
+## Run ##
 
 The first thing that needs to be done is the building of the containers. Place yourself in the parent directory of the project and run `docker-compose build` this command will take a while (a long one) it has to download the base images from internet, install the required software and do other stuff that will be explained later in the dedicated part. Good news is, you will run this command only once. 
 
