@@ -13,8 +13,11 @@ https://docs.docker.com/engine/installation/linux/ubuntulinux/
 This should lead to a completely installed docker. Some of us however experienced problems with installing the docker composer, to see if docker composer is rightly installed use the command:
  `docker-compose  --version `
 If the build is unkown or the build is not installed do the following on linux:
+
 `sudo -i`
+
 `curl -L https://github.com/docker/compose/releases/download/1.7.1/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose`
+
 `chmod +x /usr/local/bin/docker-compose`
 
 ## Run ##
