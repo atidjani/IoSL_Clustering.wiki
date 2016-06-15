@@ -5,4 +5,4 @@ Algorithms considered:
 * [Self-Tuning Spectral Clustering](self-tuning-spectral-clustering)
 * [Gradient Clustering](Gradient-Clustering)
 * [Visualizer](Visualizer)
-*[Data Sets](Data-sets)
+* [Data Sets](Data-sets)
