@@ -8,6 +8,11 @@ The easiest way to run the Visualizer is by using Docker and the tool Docker Com
 To install docker there are instructions on the docker install page:
 https://docs.docker.com/engine/installation/
 
+another useful instruction page is: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04
+to add docker to the apt resources do:
+
+'echo "deb https://apt.dockerproject.org/repo ubuntu-xenial main" | sudo tee /etc/apt/sources.list.d/docker.list'
+
 For Ubuntu it is important to follow the instructions on the: 
 https://docs.docker.com/engine/installation/linux/ubuntulinux/
 This should lead to a completely installed docker. Some of us however experienced problems with installing the docker composer, to see if docker composer is rightly installed use the command:
