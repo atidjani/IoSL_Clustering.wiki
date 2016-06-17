@@ -51,5 +51,11 @@ gradient_clustering(5,2,5,0.5)
 Install Rstudio
 install R
 
+##Standard Settings ##
+
+For the standard settings:
+ Min points 15 is used, since this is advised by the authors in the paper.
+The epsilon value is also 10 as advised by the authors.
+For the Angle a value of 120 degrees is chosen, this value is chosen, since after long testing this angle delivered the most suitable results. 
 
    
