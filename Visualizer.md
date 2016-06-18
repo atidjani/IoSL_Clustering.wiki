@@ -29,7 +29,10 @@ If the build is unkown or the build is not installed do the following on linux:
 
 The first thing that needs to be done is the building of the containers. Place yourself in the parent directory of the project and run `docker-compose build` this command will take a while (a long one) it has to download the base images from internet, install the required software and do other stuff that will be explained later in the dedicated part. Good news is, you will run this command only once. 
 
-When the building of the containers is completed you can launch them with `docker-compose up`. This will start the database container and the container with the actual code. More details later. To determine which is the IP address of the Django container run `docker inspect ioslclustering_web_1`. In the output you will find the IPAddress. Open your favourite browser and visit the page [IPAddress]:8000. Have fun!
+The first time that the container is executed, and in general every time that you don't kill gracefully the database container, Django will detect that the database is missing. It may happen, for some obscure reasons, that the server is started before that the database is created. In this case you will see a lot of errors in the output and you will not be able to connect to it.
+To avoid this you have to options, either start the containers as written below, the web container will fail, stop them gracefully (meaning type CTRL-C and wait until docker-compose returns) and start again the system. Or, type this command `docker-compose run web /bin/bash -c 'python2 Visualizer/manage.py makemigrations && python2 Visualizer/manage.py migrate'`
+
+When the building of the containers is completed you can launch them with `docker-compose up`. This will start the database container and the container with the actual code. More details later. To determine which is the IP address of the Django container run `docker inspect [Parent Directory Name]_web_1`. In the output you will find the IPAddress. Open your favourite browser and visit the page [IPAddress]:8000. 
 
 ### Noise functions  ###
 
