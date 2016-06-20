@@ -188,7 +188,7 @@ The perfect three clusters are detected
 
 **Flame dataset**
 
-This is a dataset that was not proposed by the STSC algorithm here we can immediately see that the dataset isn't tested by STSC. STSC seems to be only working for the datasets proposed by the authors
+The flame dataset takes really long to compute, this is because of the similarity cut. We don't know what here exactly is the problem
 
 
 ## References ##
