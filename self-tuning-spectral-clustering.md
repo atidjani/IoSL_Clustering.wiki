@@ -72,7 +72,7 @@ This function is responsible of computing the tuning parameter. It does so by co
 
 ## Experiments##
 
-** Dataset 0**
+**Dataset 0**
 
 For the zero dataset the number of clusters that we can observe is:
 3
@@ -99,7 +99,7 @@ At a K of 300 the server breaks down and there is no result anymore. Here the 1 
 Concluding the observations on dataset 0 for the k value it has to be between 2 and 16 and the amount of clusters have to be 10. 
 
 
-** Dataset 1**
+**Dataset 1**
 
 
 ## References ##
