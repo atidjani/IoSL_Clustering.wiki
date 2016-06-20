@@ -133,6 +133,56 @@ When the k value of 1 is chosen there are 7 clusters
  Between 2 and 21 there is a good result with 3 clusters. 
 From 22 on there are different clusters, 22 has four clusters
 
+**Dataset 3**
+![STSC-Dataset3](/uploads/476f32ed84dfab93ce298cae8b4d6972/STSC-Dataset3.png)
+This dataset contains four big clusters and a lot of noise. 
+
+Here the settings are:
+Max amount of clusters:
+10
+K:
+7
+Similarity Cut:
+1
+
+The clusters detected by this algorithm is 6. This means as we can see that the noise is divided for some reason In two clusters and there are the four big clusters. 
+
+With k is 1 there are four clusters detected. Here three big clusters are in one with noise, there are two clusters with some of points and one big cluster. 
+
+With K is 2,3,5,6, 8-21  an optimal result is reached with five where there are four big clusters and the noise is in one cluster as well. 
+
+With k is 4 there are 9 clusters detected.  From k is 22 on different clusters are detected extra. 
+
+**Dataset 4**
+![STSC-Dataset4](/uploads/b36e32a9f3f1950ac44e1e1d6e6959fb/STSC-Dataset4.png)
+The  data sets contains 4 big strokes with points
+
+The STSC algorithm finds them immediately with the standard settings: 
+Here the settings are:
+Max amount of clusters:
+10
+K:
+7
+Similarity Cut:
+1
+
+At k 1 also four clusters are found .
+From k1 till k 51 the same amount of four clusters is found. At 52 there are two clusters found and at 70 10 clusters are even found. 
+
+**Dataset 5**
+![STSC-Dataset5](/uploads/f5bedd079c0741219982b925574fc47e/STSC-Dataset5.png)
+Here the settings are:
+Max amount of clusters:
+10
+K:
+7
+Similarity Cut:
+1
+
+
+The perfect three clusters are detected
+
+
 **Flame dataset**
 
 This is a dataset that was not proposed by the STSC algorithm here we can immediately see that the dataset isn't tested by STSC. STSC seems to be only working for the datasets proposed by the authors
