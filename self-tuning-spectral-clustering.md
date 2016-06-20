@@ -101,6 +101,42 @@ Concluding the observations on dataset 0 for the k value it has to be between 2 
 
 **Dataset 1**
 
+![STSC-Dataset1](/uploads/77e3eb6ef308ac134aabd4e316d46dbb/STSC-Dataset1.png)
+
+Here the settings are:
+Max amount of clusters:
+10
+K:
+7
+Similarity Cut:
+1
+
+The amount of clusters that can be seen is three and this is optimal. We also see here that the minus points are on the other side of the y-axis.
+
+When a K of 1 is chosen the amount of clusters goes to 8. 
+Between 2 and 94 the amount of clusters stays three.
+From  95 the value changes to 2 
+
+**Dataset 2**
+
+![STSC-Dataset2](/uploads/85c52404a3d62aa86dae77e271f43fb3/STSC-Dataset2.png)
+Here the settings are:
+Max amount of clusters:
+10
+K:
+7
+Similarity Cut:
+1
+
+The amount of clusters is here correctly three. 
+When the k value of 1 is chosen there are 7 clusters
+ Between 2 and 21 there is a good result with 3 clusters. 
+From 22 on there are different clusters, 22 has four clusters
+
+** Flame dataset**
+
+This is a dataset that was not proposed by the STSC algorithm here we can immediately see that the dataset isn't tested by STSC. STSC seems to be only working for the datasets proposed by the authors
+
 
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
