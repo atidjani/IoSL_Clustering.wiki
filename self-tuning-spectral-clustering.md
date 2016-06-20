@@ -134,6 +134,7 @@ When the k value of 1 is chosen there are 7 clusters
 From 22 on there are different clusters, 22 has four clusters
 
 **Dataset 3**
+
 ![STSC-Dataset3](/uploads/476f32ed84dfab93ce298cae8b4d6972/STSC-Dataset3.png)
 This dataset contains four big clusters and a lot of noise. 
 
@@ -154,6 +155,7 @@ With K is 2,3,5,6, 8-21  an optimal result is reached with five where there are 
 With k is 4 there are 9 clusters detected.  From k is 22 on different clusters are detected extra. 
 
 **Dataset 4**
+
 ![STSC-Dataset4](/uploads/b36e32a9f3f1950ac44e1e1d6e6959fb/STSC-Dataset4.png)
 The  data sets contains 4 big strokes with points
 
@@ -170,6 +172,7 @@ At k 1 also four clusters are found .
 From k1 till k 51 the same amount of four clusters is found. At 52 there are two clusters found and at 70 10 clusters are even found. 
 
 **Dataset 5**
+
 ![STSC-Dataset5](/uploads/f5bedd079c0741219982b925574fc47e/STSC-Dataset5.png)
 Here the settings are:
 Max amount of clusters:
