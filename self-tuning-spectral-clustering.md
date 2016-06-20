@@ -133,7 +133,7 @@ When the k value of 1 is chosen there are 7 clusters
  Between 2 and 21 there is a good result with 3 clusters. 
 From 22 on there are different clusters, 22 has four clusters
 
-** Flame dataset**
+**Flame dataset**
 
 This is a dataset that was not proposed by the STSC algorithm here we can immediately see that the dataset isn't tested by STSC. STSC seems to be only working for the datasets proposed by the authors
 
