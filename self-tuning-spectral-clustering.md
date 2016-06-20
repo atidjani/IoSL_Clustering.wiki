@@ -70,9 +70,10 @@ This function is responsible of computing the tuning parameter. It does so by co
 ### Matlab ###
 
 
-##Experiments##
+## Experiments##
 
-*Dataset 0*
+** Dataset 0**
+
 For the zero dataset the number of clusters that we can observe is:
 3
 
@@ -96,6 +97,10 @@ At k is 100 and max amount of clusters is 14 the most clusters can be observed f
 At a K of 300 the server breaks down and there is no result anymore. Here the 1 CPU runs at 100%, but the result is not produced, optimizing the algorithm for using more CPUs might be a solution here. The k crashes when a number is chosen larger than the amount of vectors in the dataset. 
 
 Concluding the observations on dataset 0 for the k value it has to be between 2 and 16 and the amount of clusters have to be 10. 
+
+
+** Dataset 1**
+
 
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
