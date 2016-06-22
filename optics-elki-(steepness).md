@@ -34,7 +34,7 @@ Since last time it was 0,07 we now try for 0,05, here  we find multiple clusters
 For 0,06 we find the two clusters. Now the assumption is that we will find for 0,16 also two clusters and this is correct. 
 For 0,17 we find again 1 cluster. So we can here see that we can find the range after about five tries.
 
-
+### Circle small ###
 
 ##  Takeaways circle  ##
 
