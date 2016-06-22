@@ -36,6 +36,11 @@ For 0,17 we find again 1 cluster. So we can here see that we can find the range 
 
 ### Circle small ###
 
+Here we try first the same settings as in the medium circle. The observation here is that the clusters aren't recognized and there is one big cluster. When we try to put the steepness lower to 0,09 we still find no cluster. At 0,05 two clusters are found, but not the two big noise clusters. 0,02 until 0,04 give a lot of small clusters. So we are now assuming that playing with steepness 0,05 will make a better result. Our first assumption would be to increase the amount of minpoints. So we increased it to 50 and the result is only one cluster. Just as with 20 minpoints. Now with 10 min points we find a lot of clusters.
+Second assumption is changing the epsilon. 
+![Optics-circle-small-reachability](/uploads/edd74c8473e22f7d5dd7ce068ce218c6/Optics-circle-small-reachability.png)
+
+
 ##  Takeaways circle  ##
 
 * **An optimal steepness seems to lie between 0,07 and 0,17**
