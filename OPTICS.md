@@ -64,8 +64,9 @@ The python script requires the following libraries: numpy, hcluster
 
 ##Optics Python automatic clustering implementation research results##
 
+We used standard values of parameters for most of the data sets, unless explicitly specified, because they give us the optimal results. 
 For the standard settings:
-MinPoints: 7
+Min. Points: 10
 Epsilon: 0.5
 Threshold: 75
 
@@ -100,25 +101,28 @@ This result is partially correct, the ring is not detected anymore and points in
 ![ds5_p](/uploads/d27fc8bc8345e74dc1c5e3fa13f8631c/ds5_p.png)
 
 **Dataset Circle Large**
-minpts = 25
+We used value of minimum points as 25 instead of 10 to achieve better results because of more spacing at the boundary points which are considered as outliers.  Moreover, it was able to detect two different clusters
 ![ds_circle_large25](/uploads/a1cf666708653ab5209fa9e737c926ac/ds_circle_large25.png)
 
 **Dataset Circle Medium**
-minpts=50
+Again for this dataset, we used the value of minimum points 50 than the standard value to achieve better results.It successfully identifies two clusters with few points as outliers.
 ![ds_circle_medium_50](/uploads/a4f4556ef5d2484cecc9ed4584987d78/ds_circle_medium_50.png)
 
 **Dataset Circle Small**
+It detects two different clusters with numerous points as outliers, which are distant from the cluster boundary. Changing the value of minimum points did not change the output much.
 ![ds_circle_small](/uploads/15c354e2c3a0956354d0a5058f23c4bf/ds_circle_small.png)
 
 **Dataset Oval Large**
+Again for this data points, it identifies two unique clusters with several points as outliers, which are farther from the cluster boundary. Despite, increasing the value of minimum points did not give us the optimal results.
 ![ds_oval_large](/uploads/8ad141fde6b7d34dbf566117e2688387/ds_oval_large.png)
 
 **Dataset Oval Medium**
+We have a similar output plot as the oval large data sets with numerous points as outliers near the boundary of identified clusters
 ![ds_oval_medium](/uploads/41f45ea5bdecc3f172fb825fe70085ab/ds_oval_medium.png)
 
 **Dataset Oval Small**
-It identifies the two clusters and some of the points near the boundary are farther more than center of cluster are considered as outliers.
-[oval_small.txt](/uploads/cbeeef0a486e2d527daa7515d66fead0/oval_small.txt)
+The clustering plot gave better results when we used value of minimum points as 13 instead of 10 and identifies the two clusters correctly. However, if we increase value of minimum points 14 or beyond then it only identifies only one cluster
+![ds_oval_small](/uploads/a405400669d350676a6b83113b51f1b2/ds_oval_small.png)
 
 ### References ###
 
