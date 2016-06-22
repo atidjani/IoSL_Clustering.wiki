@@ -44,10 +44,9 @@ Second assumption is changing the epsilon.
 ##  Takeaways circle  ##
 
 * **An optimal steepness seems to lie between 0,07 and 0,17**
-
 * **The epsilon can be found quick with one look to the reachability points**
 * **When a cluster looks similar to a cluster seen before it is easier to find the other clusters**
-
+* **When circles overlap it is not possible to find the clusters again, but by optimizing the epsilon and steepness the core of the cluster can be found **
 
 
 
