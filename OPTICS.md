@@ -99,6 +99,27 @@ Here it looks like on the top stroke is cut a little of the rest of the result l
 This result is partially correct, the ring is not detected anymore and points in the outer ring are part of the two inner clusters as well. Reducing the value of minimum point lower the total number of two clusters points in the outer ring.
 ![ds5_p](/uploads/d27fc8bc8345e74dc1c5e3fa13f8631c/ds5_p.png)
 
+**Dataset Circle Large**
+minpts = 25
+![ds_circle_large25](/uploads/a1cf666708653ab5209fa9e737c926ac/ds_circle_large25.png)
+
+**Dataset Circle Medium**
+minpts=50
+![ds_circle_medium_50](/uploads/a4f4556ef5d2484cecc9ed4584987d78/ds_circle_medium_50.png)
+
+**Dataset Circle Small**
+![ds_circle_small](/uploads/15c354e2c3a0956354d0a5058f23c4bf/ds_circle_small.png)
+
+**Dataset Oval Large**
+![ds_oval_large](/uploads/8ad141fde6b7d34dbf566117e2688387/ds_oval_large.png)
+
+**Dataset Oval Medium**
+![ds_oval_medium](/uploads/41f45ea5bdecc3f172fb825fe70085ab/ds_oval_medium.png)
+
+**Dataset Oval Small**
+It identifies the two clusters and some of the points near the boundary are farther more than center of cluster are considered as outliers.
+[oval_small.txt](/uploads/cbeeef0a486e2d527daa7515d66fead0/oval_small.txt)
+
 ### References ###
 
 [2] Brecheisen, S., Kriegel, H. P., Krőger, P., Pfeifle, M., Schubert, M., & Zimek, A. (2007). Density-based data analysis and similarity search. In Multimedia Data Mining and Knowledge Discovery (pp. 94-115). Springer London.
