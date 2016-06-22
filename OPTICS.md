@@ -63,33 +63,25 @@ Rscript optics_gradient_commandline.R [Dataset] [Epsilon] [minPoints] [Angle]
 The python script requires the following libraries: numpy, hcluster
 
 ##Optics Python automatic clustering implementation research results##
-
-**Dataset 0**
-
-The python parameter setting for the first run of dataset 0 are:
-MinPoints: 7
-Epsilon: 0.5
-Threshold: 75
-This gives a wrong result of two clusters and the most outer ring completely disappeared, see picture below.  
-![Python-Dataset0](/uploads/49c61853485f4efec5943636c68c488f/Python-Dataset0.png)
-
-**Dataset 1**
 For the standard settings:
 MinPoints: 7
 Epsilon: 0.5
 Threshold: 75
 
-Optics produces two clusters, this is because the outer noise points are connected to the clusters itself, which is wrong.
-![Python-Dataset1](/uploads/153f3b0fc2fb805a11a5415308ebaa08/Python-Dataset1.png)
+**Dataset 0**
+
+All the 3 clusters are detected correctly with only two points as outliers, see picture below.  
+![ds0_p](/uploads/4ba1817f868753f19d0559ee4fa83ab3/ds0_p.png)
+
+**Dataset 1**
+
+Optics produces two clusters, this is because some of the outer noise points are connected to the clusters itself, which is wrong.
+![ds_1](/uploads/ea332ab6bf8b30024f00436a219b61a2/ds_1.png)
 
 **Dataset 2**
-The standard settings are being used,
-MinPoints: 7
-Epsilon: 0.5
-Threshold: 75
 
 We can see here compared to the optics showed above that correctly three clusters are identified, but that some part of the left “eye” is removed. This  was considered as noise. We can therefore see that this algorithm does not work optimal. 
-![Python-Dataset2](/uploads/2433119e9f1a65f3f18c69517f824ab4/Python-Dataset2.png)
+![ds2_p](/uploads/da775e165ae5783296daf5f8086cbb6a/ds2_p.png)
 
 **Dataset 3**
 
