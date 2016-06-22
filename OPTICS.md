@@ -124,6 +124,30 @@ We have a similar output plot as the oval large data sets with numerous points a
 The clustering plot gave better results when we used value of minimum points as 13 instead of 10 and identifies the two clusters correctly. However, if we increase value of minimum points 14 or beyond then it only identifies only one cluster
 ![ds_oval_small](/uploads/a405400669d350676a6b83113b51f1b2/ds_oval_small.png)
 
+**Dataset Circle Large**
+For this dataset, we used the value of minimum points as 26 to get better results and yet again there are few outliers.
+![c_l_3_26](/uploads/b8cb13c077609051360aa65dae0b3889/c_l_3_26.png)
+
+**Dataset Circle Medium**
+Using  value of minimum points as 27 resulted in better output. It identifies 3 clusters if value of min. points is less than 30, if greater than 30 than it will detect one less cluster. 
+![c_m_3_10](/uploads/a5e964042ab2665e937d5fec9d68388b/c_m_3_10.png)
+
+**Dataset Circle Small**
+The standard parameter values resulted in good output by detecting 3 clusters. However, increasing the value of minimum points beyond 11 will identify one cluster less.
+![c_m_3_10](/uploads/66798d3b1028aaff75e7490ebcbf4920/c_m_3_10.png)
+
+**Dataset Oval Large**
+It detected 3 clusters and slightly better results when we used value of min. points as 25. Furthermore, it stills detects 3 clusters even if we increase its value up till 50 
+![o_l_3_25](/uploads/caa69805271ddbd503801e668520e77e/o_l_3_25.png)
+
+**Dataset Oval Medium**
+It has a similar output as the previous dataset but this time we used value of min. points as 25. Moreover, it is still able to detect 3 clusters for values of it up till 50.
+![o_m_3_29](/uploads/d568b0f4545ebe524e786135678da5cc/o_m_3_29.png)
+
+**Dataset Oval Small**
+We used  19 as the value of minimum points to achieve better clusters and detects 3 correct clusters. It identifies one less cluster for values of min. points beyond 31
+![o_s_3_19](/uploads/933f4a4715fefaba3edcb8fcd35b3185/o_s_3_19.png)
+
 ### References ###
 
 [2] Brecheisen, S., Kriegel, H. P., Krőger, P., Pfeifle, M., Schubert, M., & Zimek, A. (2007). Density-based data analysis and similarity search. In Multimedia Data Mining and Knowledge Discovery (pp. 94-115). Springer London.
