@@ -115,8 +115,46 @@ The changing of the epsilon value doesn’t change the results,
  Changing the minpoints does work. If we take the angle of 129 and minpoints 80, then we can find three clusters, 
 ![Gradient-Dataset2-2](/uploads/21c14db12d535e8a41dbd4c74a3364d7/Gradient-Dataset2-2.png)
 Here we can observe that the eye is mixed at one side with the eye of the other, They smile is also mixed by the two clusters and the outer points are wrong. 
+![Gradient-Dataset2-3](/uploads/8932fc00238ddd1817456a8090d29752/Gradient-Dataset2-3.png)
+With 229 Angle and 55 MinPoints ,the result above can be observed, This gives a close to perfect result, where there are just some of points out of the cluster. There are 5 clusters. And the mixed green points on the left of the smile suggest that something is wrong with the algorithm. 
 
 **Dataset 3**
+The standard settings of Optics Gradient Clustering 
+Min points: 15
+Epsilon: 10
+Angle:120
+The standard cluster settings gave one cluster which is wrong 
+![Gradient-Dataset3-1](/uploads/8020f859555f6ce4c9d7fb6ad1cfa3f9/Gradient-Dataset3-1.png)
+
+The 179 angle looks promising, it finds 11 clusters, the big four clusters are clearly found. Every big cluster has a strange outer point which is detected as a cluster itself and the noise contains lose clusters. If we then increase the number of Min points to 114 we get the 4 big clusters with some less noise on the outside. This gives the five clusters, however some outer points are connected to the clusters.
+129 gives four clusters here the noise is all connected to the clusters. Increasing the minpoints to 70 makes more different noise clusters. Setting the epsilon then to 0.2 gives 11 clusters, but the big clusters are now more detached from the noise. Another observation here is that there are small clusters inside the cluster. 
+![Gradient-Dataset3-2](/uploads/8dc3ed64098cba166dc239b2e269dd67/Gradient-Dataset3-2.png)
+
+Another interesting result can be observed at 242 , here a result occurs similar to 179 angle
+At 262 four clusters are found like in 129 Angle
+
+**Dataset 4**
+The standard settings are:
+Min points: 15
+Epsilon: 10
+Angle:120
+
+The standard settings give again, one cluster. 
+
+At an angle of 179 14 clusters are detected. Here it has the four big strokes and some small cluster points inside.  
+![Gradient-Dataset4-1](/uploads/5f71f832f7ca26f11760f5f1d98ffd40/Gradient-Dataset4-1.png)
+The one on the above shows the standard and the one on the right with 70 min points. Here it can be seen although the outer points are cut out some clusters who were small have grown bigger and overlap the big cluster. 
+![Gradient-Dataset4-2](/uploads/10feaaafc25312e581b809a14edff98b/Gradient-Dataset4-2.png)
+
+**Dataset 5**
+The standard settings of Optics Gradient Clustering 
+Min points: 15
+Epsilon: 10
+Angle:120
+
+The standard gives one cluster. For 179 angle there are 14 clusters. Here the ring is devided in sub clusters and the big two clusters are detected. 
+![Gradient-Dataset5-1](/uploads/ce1a75bff54cf16701dbb28c86ae2d35/Gradient-Dataset5-1.png)
+For the angle 129 the above picture is produced. Here can be seen that the two big clusters grab the ring, and a small part of the ring is recognized as a cluster. 
 
 
 
