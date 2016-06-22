@@ -92,7 +92,7 @@ Rscript optics_gradient_commandline.R [Dataset] [Epsilon] [minPoints] [Angle]
 
 ##Optics Python automatic clustering implementation research results##
 
-**Test dataset 0**
+**Dataset 0**
 
 The python parameter setting for the first run of dataset 0 are:
 MinPoints: 7
@@ -101,7 +101,54 @@ Threshold: 75
 This gives a wrong result of two clusters and the most outer ring completely disappeared, see picture below.  
 ![Python-Dataset0](/uploads/49c61853485f4efec5943636c68c488f/Python-Dataset0.png)
 
+**Dataset 1**
+For the standard settings:
+MinPoints: 7
+Epsilon: 0.5
+Threshold: 75
 
+Optics produces two clusters, this is because the outer noise points are connected to the clusters itself, which is wrong.
+![Python-Dataset1](/uploads/153f3b0fc2fb805a11a5415308ebaa08/Python-Dataset1.png)
+
+**Dataset 2**
+The standard settings are being used,
+MinPoints: 7
+Epsilon: 0.5
+Threshold: 75
+
+We can see here compared to the optics showed above that correctly three clusters are identified, but that some part of the left “eye” is removed. This  was considered as noise. We can therefore see that this algorithm does not work optimal. 
+![Python-Dataset2](/uploads/2433119e9f1a65f3f18c69517f824ab4/Python-Dataset2.png)
+
+**Dataset 3**
+
+The standard settings are being used,
+MinPoints: 7
+Epsilon: 0.5
+Threshold: 75
+
+The python code again removes noise also part of the clusters are removed. Besides this the four correct clusters are detected. 
+
+**Dataset 4**
+The standard parameters for the python code are used. 
+MinPoints: 7
+Epsilon: 0.5
+Threshold: 75
+
+Here it looks like on the top stroke is cut a little of the rest of the result looks good and there are four clusters detected. 
+![Python-Dataset4](/uploads/89436b38dc4b50573de89dbfb56b2361/Python-Dataset4.png)
+
+**Dataset 5**
+
+The standard parameters for the python code are used. 
+MinPoints: 7
+Epsilon: 0.5
+Threshold: 75
+
+This result is completely wrong, the ring is not detected anymore and the upper big circle is also gone.
+![Python-Dataset5](/uploads/247f8963768868947b2c953b9f9a664c/Python-Dataset5.png)
+
+**Flame dataset**
+Python works with the flame dataset  and there is with the standard settings a result with one cluster, this is because one points falls of the cluster because of a wrong epsilon value. 
 
 
 ### References ###
