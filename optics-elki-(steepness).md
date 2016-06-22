@@ -23,8 +23,14 @@ At the higher steepness (0.99) still one cluster is found)
 
 So for an optimal result the steepness lies between 0,07 and 0,17
 
+###  Circle Medium ###
+
+for the circle medium we will first choose the same settings to find the cluster, but a different steepness of 0,11. Here we can see from the reachability plot that epsilon can be a little smaller to 0,31.
 
 
+
+
+##  Takeaways.  ##
 
 
 
