@@ -130,11 +130,11 @@ For this dataset, we used the value of minimum points as 26 to get better result
 
 **Dataset Circle Medium**
 Using  value of minimum points as 27 resulted in better output. It identifies 3 clusters if value of min. points is less than 30, if greater than 30 than it will detect one less cluster. 
-![c_m_3_10](/uploads/a5e964042ab2665e937d5fec9d68388b/c_m_3_10.png)
+![c_m_3_27](/uploads/997990b7fe58e7969c23cb87ddcd0613/c_m_3_27.png)
 
 **Dataset Circle Small**
 The standard parameter values resulted in good output by detecting 3 clusters. However, increasing the value of minimum points beyond 11 will identify one cluster less.
-![c_m_3_10](/uploads/66798d3b1028aaff75e7490ebcbf4920/c_m_3_10.png)
+![c_s_3_10](/uploads/0e898d7a08716e01c3f513247e53bf44/c_s_3_10.png)
 
 **Dataset Oval Large**
 It detected 3 clusters and slightly better results when we used value of min. points as 25. Furthermore, it stills detects 3 clusters even if we increase its value up till 50 
