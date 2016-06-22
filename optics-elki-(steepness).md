@@ -36,6 +36,7 @@ We know try to find the steepness area for which the right clusters are found.
 ##  Takeaways.  ##
 
 **An optimal steepness seems to lie between 0,07 and 0,17**
+
 **The epsilon can be found quick with one look to the reachability points**
 
 
