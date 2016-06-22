@@ -30,15 +30,16 @@ for the circle medium we will first choose the same settings to find the cluster
 We know try to find the steepness area for which the right clusters are found.
 Since last time it was 0,07 we now try for 0,05, here  we find multiple clusters, so this is not optimal. 
 For 0,06 we find the two clusters. Now the assumption is that we will find for 0,16 also two clusters and this is correct. 
-
+For 0,17 we find again 1 cluster. So we can here see that we can find the range after about five tries.
 
 
 
 ##  Takeaways circle  ##
 
-**An optimal steepness seems to lie between 0,07 and 0,17**
+* **An optimal steepness seems to lie between 0,07 and 0,17**
 
-**The epsilon can be found quick with one look to the reachability points**
+* **The epsilon can be found quick with one look to the reachability points**
+* **When a cluster looks similar to a cluster seen before it is easier to find the other clusters**
 
 
 
