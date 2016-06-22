@@ -81,11 +81,18 @@ The maximum number of clusters is not a parameter included in the original paper
 ![3](/uploads/2129e03b608b94787a5722142b68ccd6/3.png)
 
 For the 2 ellipse blobs with small gap the algorithm doesn't work properly. For #MC equal to 10/15/30 the number of clusters returned is always 6:
-[4](/uploads/d6b4ca63a9e668c1750614fa58cbd143/4.png)
+![4](/uploads/d6b4ca63a9e668c1750614fa58cbd143/4.png)
 Even if we "cheat" and we ask the algorithm to cluster the dataset in only two clusters the result is not what expected:
-[5](/uploads/573f2c466e97edb40475c32c8525a1e8/5.png)
+![5](/uploads/573f2c466e97edb40475c32c8525a1e8/5.png)
 
 A guideline to choose this parameter: set it higher than the expected number of clusters. If you get a number of clusters equal to the value setted, you should consider to increase the number of clusters expected to very if the first result was correct. However, if you get  a lower number of cluster and the clustering is wrong, lowering the maximum number of clusters might not fix the problem, as seen in the last example. You should consider working with the K parameter
+
+#### Influence of K ####
+
+K is a much more interesting parameter. In the original paper the authors suggested that the value 7 is a good value for this parameter. From our testing we observe that 7 is actually a good value and it works in most of the cases, even when the boundaries between the clusters are not really clear. Unfortunately there as some cases where the K value has to be adjusted.
+
+Some cases where the value 7 works:
+![6](/uploads/b2f80c04c602635357545bb74ab8320c/6.png)
 
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
