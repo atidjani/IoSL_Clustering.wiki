@@ -85,21 +85,13 @@ We can see here compared to the optics showed above that correctly three cluster
 
 **Dataset 3**
 
-The standard settings are being used,
-MinPoints: 7
-Epsilon: 0.5
-Threshold: 75
-
-The python code again removes noise also part of the clusters are removed. Besides this the four correct clusters are detected. 
+The four clusters are detected with some points that are distant from the dense part of clusters . 
+![ds3_p](/uploads/eff2ce9f9deb777ba335f367344536ae/ds3_p.png)
 
 **Dataset 4**
-The standard parameters for the python code are used. 
-MinPoints: 7
-Epsilon: 0.5
-Threshold: 75
 
 Here it looks like on the top stroke is cut a little of the rest of the result looks good and there are four clusters detected. 
-![Python-Dataset4](/uploads/89436b38dc4b50573de89dbfb56b2361/Python-Dataset4.png)
+![ds4_p](/uploads/1c4d0d1bdc358af219add9d4a7242970/ds4_p.png)
 
 **Dataset 5**
 
