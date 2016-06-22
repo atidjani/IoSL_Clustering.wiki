@@ -40,6 +40,8 @@ Here we try first the same settings as in the medium circle. The observation her
 Second assumption is changing the epsilon. 
 ![Optics-circle-small-reachability](/uploads/edd74c8473e22f7d5dd7ce068ce218c6/Optics-circle-small-reachability.png)
 
+By experimenting we found that it is not possible to make the clusters bigger, but with changing the epsilon it is possible to highlight the cluster centers. By doing this the core of the two different circles can be found. We see in the reachability plot above that the cut of the two circles happens around 0,11 so that is the epsilon we tried. 
+![Optics-circle-small-cluster](/uploads/181e84b5a835c124ec45de4ae6ba1b6f/Optics-circle-small-cluster.png)
 
 ##  Takeaways circle  ##
 
