@@ -6,3 +6,4 @@ Algorithms considered:
 * [Gradient Clustering](Gradient-Clustering)
 * [Visualizer](Visualizer)
 * [Data Sets](Data-sets)
+* [Research approach](Research-approach)
