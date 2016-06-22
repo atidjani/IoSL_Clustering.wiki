@@ -47,36 +47,6 @@ Detect all kinds of subclusters, including narrowing subclusters.
 
 The t value in gradient clustering is easier to choose
 
-
-## Analysis Java Elki txt 5 ##
-
-
-
-
-After testing the optimal settings for Elki to get the best two clusters is:
-
-Settings
-
-Optics steepness: 0.33
-
-Epsilon: 0.09
-
-MinPts: 10
-
-These settings are done by visualized testing. 
-
- ![Elki Cluster look](Images/elkiClusterLook.png)
-
- ![Elki result](IoSL_Clustering/Images/elkiResult.png)
-
-In the result we can see two clusters a surrounding ring of noise. Close to the cluster we can see dot's that are still close to the cluster and therefore included. This means the algorithm does not show a optimal result. The ring is not seen as a cluster, since the points are not dense enough to each other. 
-According to the authors of [3] the result schould like like this:
-
- ![Author result](IoSL_Clustering/Images/ResultSelftuningclusteringtxt5.png)
-
-For the performance we had a quick result that it takes 19 ms to make the database connection. Then 63 ms for the runtime 
-
-
 ###  R ###
 The R script requires the following packages: Rcpp, dbscan, stringr. To install them enter the R environment and do:
 ```
