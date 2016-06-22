@@ -90,6 +90,20 @@ Inside the R directory there is a script to run OPTICS and the Gradient Clusteri
 Rscript optics_gradient_commandline.R [Dataset] [Epsilon] [minPoints] [Angle] 
 ```
 
+##Optics Python automatic clustering implementation research results##
+
+**Test dataset 0**
+
+The python parameter setting for the first run of dataset 0 are:
+MinPoints: 7
+Epsilon: 0.5
+Threshold: 75
+This gives a wrong result of two clusters and the most outer ring completely disappeared, see picture below.  
+![Python-Dataset0](/uploads/49c61853485f4efec5943636c68c488f/Python-Dataset0.png)
+
+
+
+
 ### References ###
 
 [2] Brecheisen, S., Kriegel, H. P., Krőger, P., Pfeifle, M., Schubert, M., & Zimek, A. (2007). Density-based data analysis and similarity search. In Multimedia Data Mining and Knowledge Discovery (pp. 94-115). Springer London.
