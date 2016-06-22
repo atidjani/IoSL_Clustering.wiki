@@ -25,14 +25,18 @@ Optics has the following parameters:
 
 **Step 1**
 
-**Step 2**
-
-**Step 3**
-
 Analyzing blob 2  for different algorithms
 
-**Step 4**
+**Step 2**
 
 Analyzing blob 3 for different algorithms
 
-**Step 5**
+**Step 3**
+
+Analyzing different algorithms with more oval shapes
+
+**Step 4**
+
+Analyzing complex form
+
+
