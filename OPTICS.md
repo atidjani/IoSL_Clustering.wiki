@@ -89,6 +89,8 @@ Inside the R directory there is a script to run OPTICS and the Gradient Clusteri
 ```
 Rscript optics_gradient_commandline.R [Dataset] [Epsilon] [minPoints] [Angle] 
 ```
+### Python ###
+The python script requires the following libraries: numpy, hcluster
 
 ##Optics Python automatic clustering implementation research results##
 
