@@ -7,7 +7,8 @@ Here analysis is done on the Elki implementation of optics with the steepness.
 
 In the beginning we can see everything in one cluster and by the reachability plot we can determine better parameters
 ![Optics-circle-large-reachability](/uploads/5ead73e36bf4ffab5e7ed01deeb69678/Optics-circle-large-reachability.png)
-The first observation we can do is that the epsilon is around 0,35. The 
+
+The first observation we can do is that the epsilon is around 0,35. The Minpoints are put around 15. The steepness we first still have to guess and we choose 0.33 for steepnessxi.
 
 
 
