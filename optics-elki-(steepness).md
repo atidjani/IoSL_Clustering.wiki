@@ -28,12 +28,13 @@ So for an optimal result the steepness lies between 0,07 and 0,17
 for the circle medium we will first choose the same settings to find the cluster, but a different steepness of 0,11. Here we can see from the reachability plot that epsilon can be a little smaller to 0,31.
 
 We know try to find the steepness area for which the right clusters are found.
+Since last time it was 0,07 we now try for 0,05, here  we find multiple clusters, so this is not optimal. 
+For 0,06 we find the two clusters. Now the assumption is that we will find for 0,16 also two clusters and this is correct. 
 
 
 
 
-
-##  Takeaways.  ##
+##  Takeaways circle  ##
 
 **An optimal steepness seems to lie between 0,07 and 0,17**
 
@@ -42,6 +43,15 @@ We know try to find the steepness area for which the right clusters are found.
 
 
 
+## Ovals ##
+
+### Oval small###
+
+
+
+In oval small the optimal reachability plot and cluster seems to be gained for a steepness of 0,02.
+![Optics-oval-small](/uploads/ecb721bf9c05a4560b73680990730579/Optics-oval-small.png)
+ 
 
 
 
