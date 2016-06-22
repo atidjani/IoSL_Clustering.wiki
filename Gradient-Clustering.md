@@ -58,4 +58,68 @@ For the standard settings:
 The epsilon value is also 10 as advised by the authors.
 For the Angle a value of 120 degrees is chosen, this value is chosen, since after long testing this angle delivered the most suitable results. 
 
-   ![picture](/uploads/cb62ab05b8538e67b47009639c1f8ceb/picture.png)
+##Gradient Clustering testing##
+
+**Dataset 0**
+The standard settings are:
+Min points: 15
+Epsilon: 10
+Angle:120
+
+This gives as a result one cluster. Here the right picture can be seen, but the clusters are not good calculated.
+![Gradient-Dataset0](/uploads/198e811261a418f87579de5fff79fc1a/Gradient-Dataset0.png)
+
+
+To get the optimal three clusters the only thing we have to do is changing the angle. An optimal angle is achieved when taking 260 degrees. 
+
+Here we can see three perfect clusters
+![Gradient-Dataset0-1](/uploads/df951fb779a773c521a86d16e22c4fa6/Gradient-Dataset0-1.png)
+
+At 270 or 250 only one cluster is found again. This makes that the angle is highly sensitive.
+A good result of three clusters can be found between an angle of 254 and 261 degrees. 
+
+**Dataset 1**
+
+The standard settings are:
+Min points: 15
+Epsilon: 10
+Angle:120
+
+Here only one cluster is produced and this is wrong. 
+The angle 179 produces six clusters.
+The angle 330 produces six clusters as well. 
+After testing it turns out that the Gradient Clustering algorithm doesn’t produce an optimal value with just changing the angle. 
+
+Changing the amount of min points to 100 changes the clusters to three, but now there will be a small dense cluster in the bottom big cluster and a big cluster with noise separate.  
+The six clusters above contain a better result, they also have the separate cluster inside the dense cluster, the surrounding is being recognized as noise. 
+
+**Dataset 2**
+
+
+The standard settings are:
+Min points: 15
+Epsilon: 10
+Angle:120
+
+The result here is one cluster, The optimal solution is 3 clusters so,
+At an Angle of 129 9 clusters are found.  At a Angle of 160 also 9 clusters are found. 
+At 198 11 clusters are found 
+At an Angle of 210 the best result until now with gradient clustering is found with one eye in a separate cluster and the other eyes together with the smile. At an Angle of 229 7 clusters are detected. Here the smile and the two eyes are clearly detected as can be seen in the picture above. However, there are some small points in between which are for some reason wrongly colored by the algorithm.
+![Gradient-Dataset0-2](/uploads/9461759e2d4df7c8041c877c25239221/Gradient-Dataset0-2.png)
+This event that happens last time happenss also at an angle of 242 and 261, but here more subclusters are found. 	These are only small dots. 	
+At an Angle of 252 and 260, 279 the amount of clusters changes to two. Where there is one eye and a smile with an eye. 
+
+At an Angle of 267 the whole smiley is divided up in clusters and thus 29 clusters are detected. 
+
+The changing of the epsilon value doesn’t change the results,
+ Changing the minpoints does work. If we take the angle of 129 and minpoints 80, then we can find three clusters, 
+![Gradient-Dataset2-2](/uploads/21c14db12d535e8a41dbd4c74a3364d7/Gradient-Dataset2-2.png)
+Here we can observe that the eye is mixed at one side with the eye of the other, They smile is also mixed by the two clusters and the outer points are wrong. 
+
+**Dataset 3**
+
+
+
+**Flame dataset**
+The gradient algorithm does execute it and when changing the angle to 180 it produces a optimal result.  The angle 179 produces here 7 clusters
+181 angle there is 1 cluster
