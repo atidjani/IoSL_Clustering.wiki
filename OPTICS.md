@@ -105,7 +105,7 @@ We used value of minimum points as 25 instead of 10 to achieve better results be
 ![ds_circle_large25](/uploads/a1cf666708653ab5209fa9e737c926ac/ds_circle_large25.png)
 
 **Dataset Circle Medium**
-Again for this dataset, we used the value of minimum points 50 than the standard value to achieve better results.It successfully identifies two clusters with few points as outliers.
+Again for this dataset, we used the value of minimum points 50 to achieve better results.It successfully identified two clusters with a couple of points as outliers.
 ![ds_circle_medium_50](/uploads/a4f4556ef5d2484cecc9ed4584987d78/ds_circle_medium_50.png)
 
 **Dataset Circle Small**
@@ -117,11 +117,11 @@ Again for this data points, it identifies two unique clusters with several point
 ![ds_oval_large](/uploads/8ad141fde6b7d34dbf566117e2688387/ds_oval_large.png)
 
 **Dataset Oval Medium**
-We have a similar output plot as the oval large data sets with numerous points as outliers near the boundary of identified clusters
+This dataset also gave a similar output plot as the oval large data set with numerous points as outliers near the boundary of identified clusters.
 ![ds_oval_medium](/uploads/41f45ea5bdecc3f172fb825fe70085ab/ds_oval_medium.png)
 
 **Dataset Oval Small**
-The clustering plot gave better results when we used value of minimum points as 13 instead of 10 and identifies the two clusters correctly. However, if we increase value of minimum points 14 or beyond then it only identifies only one cluster
+The clustering plot gave better results when we used value of minimum points as 13 and identified the two clusters correctly. However, if we increase value of minimum points 14 or beyond then it only identifies only one cluster.
 ![ds_oval_small](/uploads/a405400669d350676a6b83113b51f1b2/ds_oval_small.png)
 
 **Dataset Circle Large**
@@ -129,7 +129,7 @@ For this dataset, we used the value of minimum points as 26 to get better result
 ![c_l_3_26](/uploads/b8cb13c077609051360aa65dae0b3889/c_l_3_26.png)
 
 **Dataset Circle Medium**
-Using  value of minimum points as 27 resulted in better output. It identifies 3 clusters if value of min. points is less than 30, if greater than 30 than it will detect one less cluster. 
+Using  value of minimum points as 27 resulted in better output. It identified 3 clusters if value of min. points is less than 30, if greater than 30 than it will detect one less cluster. 
 ![c_m_3_27](/uploads/997990b7fe58e7969c23cb87ddcd0613/c_m_3_27.png)
 
 **Dataset Circle Small**
