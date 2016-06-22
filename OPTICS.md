@@ -63,6 +63,7 @@ Rscript optics_gradient_commandline.R [Dataset] [Epsilon] [minPoints] [Angle]
 The python script requires the following libraries: numpy, hcluster
 
 ##Optics Python automatic clustering implementation research results##
+
 For the standard settings:
 MinPoints: 7
 Epsilon: 0.5
