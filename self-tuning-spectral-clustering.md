@@ -71,9 +71,21 @@ This function is responsible of computing the tuning parameter. It does so by co
 
 #### Influence of the maximum number of clusters ####
 
-The maximum number of clusters is not a parameter included in the original paper, however it has been included in our implementation to speedup the execution. The parameter reduces the size of the matrix of eigenvectors that has to be rotate multiple times to find the optimal clusters. As long as the maximum number of cluster is greater that the real number of clusters, this parameter *has no* effect on the clustering of the points. Some experiments to support this thesis.
+The maximum number of clusters is not a parameter included in the original paper, however it has been included in our implementation to speedup the execution. The parameter reduces the size of the matrix of eigenvectors that has to be rotate multiple times to find the optimal clusters. As long as the maximum number of cluster is greater that the real number of clusters, this parameter *has no* effect on the clustering of the points. Some experiments to support this thesis:
 
-![1](/uploads/2cd96fe70f2aa3cf4b8061b66bbc85b6/1.png = 50x50)
+2 circle blobs, small gap (parameters: #MC 10, K 7)
+![1](/uploads/2cd96fe70f2aa3cf4b8061b66bbc85b6/1.png)
+2 circle blobs, small gap (parameters: #MC 15, K 7)
+![Screenshot_from_2016-06-22_18-16-10](/uploads/62c42a6d176ca39680ef05df976cc3ab/Screenshot_from_2016-06-22_18-16-10.png)
+2 circle blobs, small gap (parameters: #MC 30, K 7)
+![3](/uploads/2129e03b608b94787a5722142b68ccd6/3.png)
+
+For the 2 ellipse blobs with small gap the algorithm doesn't work properly. For #MC equal to 10/15/30 the number of clusters returned is always 6:
+![4](/uploads/d6b4ca63a9e668c1750614fa58cbd143/4.png)
+Even if we "cheat" and we ask the algorithm to cluster the dataset in only two clusters the result is not what expected:
+![5](/uploads/573f2c466e97edb40475c32c8525a1e8/5.png)
+
+A guideline to choose this parameter: set it higher than the expected number of clusters. If you get a number of clusters equal to the value setted, you should consider to increase the number of clusters expected to very if the first result was correct. However, if you get  a lower number of cluster and the clustering is wrong, lowering the maximum number of clusters might not fix the problem, as seen in the last example. You should consider working with the K parameter
 
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
