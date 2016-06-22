@@ -3,22 +3,22 @@
 ## Algorithms##
 In the research the following four algorithms will be analyzed:
 
-**Optics(normal) **
+**Optics(normal)**
 
 Optics has the following parameters:
 
 
 
 
-Gradient Clustering
+**Gradient Clustering**
 
 
 
-Optics automatic clustering Python
+**Optics automatic clustering Python**
 
 
 
-Self-tuning spectral clustering
+**Self-tuning spectral clustering**
 
 
 ## Step plan##
