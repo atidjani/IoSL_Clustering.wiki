@@ -3,7 +3,10 @@
 Here analysis is done on the Elki implementation of optics with the steepness.
 
 
-##Analysis step 1 (blob 2 circles)##
+## Analysis step 1 (blob 2 circles)##
+
+
+### Circle Large ###
 
 In the beginning we can see everything in one cluster and by the reachability plot we can determine better parameters
 ![Optics-circle-large-reachability](/uploads/5ead73e36bf4ffab5e7ed01deeb69678/Optics-circle-large-reachability.png)
