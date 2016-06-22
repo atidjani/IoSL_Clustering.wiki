@@ -8,10 +8,27 @@ Here analysis is done on the Elki implementation of optics with the steepness.
 
 ### Circle Large ###
 
-In the beginning we can see everything in one cluster and by the reachability plot we can determine better parameters
+In the beginning we can see everything in one cluster and by the reachability plot we can determine better parameter
 ![Optics-circle-large-reachability](/uploads/5ead73e36bf4ffab5e7ed01deeb69678/Optics-circle-large-reachability.png)
 
-The first observation we can do is that the epsilon is around 0,35. The Minpoints are put around 15. The steepness we first still have to guess and we choose 0.33 for steepnessxi.
+The first observation we can do is that the epsilon is around 0,35. The Minpoints are put around 15. The steepness we first still have to guess and we choose 0.33 for steepnessxi. This turned out to be everything included in one cluster. 
+
+The second attempt is 0,11. Here we can clearly see the two rightly defined clusters. 
+
+Then we try to find for which steepness area the right clusters are found.
+For 0,01 - 0,06 there are a lot of small clusters found. After this the clusters are found. 
+Since we know 0.33 is wrong we try lower and go for 0,2 this gives one cluster. 
+Then we go lower and we find at steepness 0,17 two clusters. 
+At the higher steepness (0.99) still one cluster is found)
+
+So for an optimal result the steepness lies between 0,07 and 0,17
+
+
+
+
+
+
+
 
 
 
