@@ -23,6 +23,9 @@ t = cos(angle)
 
 **Optics automatic clustering Python**
 
+MinPoints
+
+Threshold
 
 
 **Self-tuning spectral clustering**
