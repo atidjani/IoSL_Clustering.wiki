@@ -80,8 +80,8 @@ Optics produces two clusters, this is because some of the outer noise points are
 
 **Dataset 2**
 
-We can see here compared to the optics showed above that correctly three clusters are identified, but that some part of the left “eye” is removed. This  was considered as noise. We can therefore see that this algorithm does not work optimal. 
-![ds2_p](/uploads/da775e165ae5783296daf5f8086cbb6a/ds2_p.png)
+It identifies 3 clusters which are correct but some points of the left eye as considered as noise due to comparatively wide spacing between them. 
+![ds2_p](/uploads/fe943f202d6f4bd1c7a6221e21700a95/ds2_p.png)
 
 **Dataset 3**
 
@@ -95,17 +95,8 @@ Here it looks like on the top stroke is cut a little of the rest of the result l
 
 **Dataset 5**
 
-The standard parameters for the python code are used. 
-MinPoints: 7
-Epsilon: 0.5
-Threshold: 75
-
-This result is completely wrong, the ring is not detected anymore and the upper big circle is also gone.
-![Python-Dataset5](/uploads/247f8963768868947b2c953b9f9a664c/Python-Dataset5.png)
-
-**Flame dataset**
-Python works with the flame dataset  and there is with the standard settings a result with one cluster, this is because one points falls of the cluster because of a wrong epsilon value. 
-
+This result is partially correct, the ring is not detected anymore and points in the outer ring are part of the two inner clusters as well. Reducing the value of minimum point lower the total number of two clusters points in the outer ring.
+![ds5_p](/uploads/d27fc8bc8345e74dc1c5e3fa13f8631c/ds5_p.png)
 
 ### References ###
 
