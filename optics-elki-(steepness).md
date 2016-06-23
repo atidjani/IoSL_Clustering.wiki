@@ -68,6 +68,15 @@ To test the ovals we now know some results from the last oval test and we can us
 
 ![Optics-oval-medium-reachability](/uploads/4091724f52db476b4ad43e410ad6ca05/Optics-oval-medium-reachability.png)
 
+We know take a higher Minpoint number. The first try will be Minpoints 40. Here we can see less smaller clusters and the first valley is completely one cluster, which is good.  Increasing the number of minpoints to 60 makes the cluster the bottom left and right merge, so we choose minpoints 50. Here there are however still some polishments There are some outer points clustered wrong in between the last two valleys (the points with highest epsilon) and the blue and orange cluster try to merge together. 
+
+![Optics-oval-medium-reachability2](/uploads/81a52a74f69a34fc832301f840af18dc/Optics-oval-medium-reachability2.png)
+
+![Optics-oval-medium-cluster](/uploads/df47f9187d6a906cec1218979f080c5f/Optics-oval-medium-cluster.png)
+
+Changing the epsilon adds some noise, but it doesn't improve the results much.  When we change the steepness, making it higher makes everything noise. If we make it lower it creates between the bottom right and high cluster a small cluster, which seems somewhat better, but it also creates two more separate clusters in the bottom left, which doesn't look better.
+![Optics-oval-medium-cluster2](/uploads/497c3e92f9388a49bbe80dc50704fee0/Optics-oval-medium-cluster2.png)
+
 
 ### Oval small###
 
