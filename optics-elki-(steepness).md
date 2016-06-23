@@ -80,6 +80,8 @@ Changing the epsilon adds some noise, but it doesn't improve the results much.  
 
 ### Oval small###
 
+For the oval small we start with the settings 0,04 steepness, epsilon 0,5 and minpoints 15. 
+
 In oval small the optimal reachability plot and cluster seems to be gained for a steepness of 0,02.
 
 ![Optics-oval-small](/uploads/ecb721bf9c05a4560b73680990730579/Optics-oval-small.png)
