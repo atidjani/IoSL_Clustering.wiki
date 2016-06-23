@@ -85,6 +85,8 @@ The best oval small seems to be gained for a steepness of 0,02.
 
 ![Optics-oval-small](/uploads/ecb721bf9c05a4560b73680990730579/Optics-oval-small.png)
 
+When the amount of minpoints here is increased the result doesn't improve. There are some bigger clusters found, but at 30 min points most still have smaller clusters in them. Making it to 40 let's one cluster dissappear. With 36 minpoints as well, so the best result here seems to be 35 min points. 
+
 With a steepness of 0,01 and an amount of 50 minpoints to reduce the amount of clusters there also seems to be a good result. 
 ![Optics-oval-small-cluster001](/uploads/f04b1e1363b4e361eca7954215576458/Optics-oval-small-cluster001.png)
 Increasing the minpoints or lowering them makes the result worse. 
