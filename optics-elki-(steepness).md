@@ -54,6 +54,16 @@ By experimenting we found that it is not possible to make the clusters bigger, b
 
 ## Ovals ##
 
+### Ovals Large###
+To test the ovals we first take the settings from the previous circle test. Here we take as Steepness 0,11, MinPoints 15 and Epsilon 0,5, with this epsilon value we most of the time get the whole reachability.
+![Optics-circle-large-reachability](/uploads/a5cc9210ea3389dfa271c302ecf42636/Optics-circle-large-reachability.png)
+Here we see in the reachability plot that the steepness value does not catch all the clusters. So we try a different steepness value of 0,04, here we detect many clusters and we detect the three big shapes of clusters. 
+![Optics-oval-large-cluster](/uploads/656e80e5e02709b6346224f3effd3bce/Optics-oval-large-cluster.png)
+
+When we try 0,05 the upper two clusters are blended together. So we need to optimise this, this can be achieved by increasing the min points. When we increased the minpoints to 40. Three perfect clusters where found. The strange thing here is that in the red cluster there is at the corner a blue point. If we look to the yellow cluster we also see two orange points. For us it is unclear how this is possible. 
+![Optics-oval-large-perfect](/uploads/326d9b700f4c524f8c3ef7f9fed150c4/Optics-oval-large-perfect.png)
+
+### Ovals medium###
 ### Oval small###
 
 
@@ -61,3 +71,6 @@ By experimenting we found that it is not possible to make the clusters bigger, b
 In oval small the optimal reachability plot and cluster seems to be gained for a steepness of 0,02.
 ![Optics-oval-small](/uploads/ecb721bf9c05a4560b73680990730579/Optics-oval-small.png)
  
+##  Takeaways ovals  ##
+* **when you try a low steepness like 0,02 you are likely to find many clusters**
+
