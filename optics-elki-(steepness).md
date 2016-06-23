@@ -88,4 +88,4 @@ In oval small the optimal reachability plot and cluster seems to be gained for a
 ##  Takeaways ovals  ##
 * **when you try a low steepness like 0,02 you are likely to find many clusters**
 * **The optimal steepness for ovals  seems to lie  between 0,02 and 0,04, the steepness thus becomes more sensitive when using ovals and there is also no range for the steepness**
-* **The increasing of the minpoints can optimise the cluster results, this by decreasing the amount of clusters in the bigger cluster, however when chosen to big everything will become one and then noise. 
+* **The increasing of the minpoints can optimise the cluster results, this by decreasing the amount of clusters in the bigger cluster, however when chosen to big everything will become one and then noise.**
