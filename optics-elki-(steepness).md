@@ -64,6 +64,11 @@ When we try 0,05 the upper two clusters are blended together. So we need to opti
 ![Optics-oval-large-perfect](/uploads/326d9b700f4c524f8c3ef7f9fed150c4/Optics-oval-large-perfect.png)
 
 ### Ovals medium###
+To test the ovals we now know some results from the last oval test and we can use it, so we adjust the steepness to 0,05 and still use the MinPoints 15 and Epsilon 0,5, with this epsilon value we most of the time get the whole reachability.
+
+![Optics-oval-medium-reachability](/uploads/4091724f52db476b4ad43e410ad6ca05/Optics-oval-medium-reachability.png)
+
+
 ### Oval small###
 
 
