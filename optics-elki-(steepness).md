@@ -3,7 +3,7 @@
 Here analysis is done on the Elki implementation of optics with the steepness.
 
 
-## Analysis step 1 (blob 2 circles)##
+## Analysis step 1 (blob 2 circles/ovals)##
 
 
 ### Circle Large ###
@@ -95,3 +95,25 @@ Increasing the minpoints or lowering them makes the result worse.
 * **when you try a low steepness like 0,02 you are likely to find many clusters**
 * **The optimal steepness for ovals  seems to lie  between 0,02 and 0,04, the steepness thus becomes more sensitive when using ovals and there is also no range for the steepness**
 * **The increasing of the minpoints can optimise the cluster results, this by decreasing the amount of clusters in the bigger cluster, however when chosen to big everything will become one and then noise.**
+
+## Step 2 blob 3 circles/ovals ##
+
+## Circles ##
+
+### Large circle ###
+
+### Medium circle ###
+
+### Small circle ###
+
+## Takeaway circles ##
+
+## Ovals ##
+
+### Large oval ###
+
+### Medium oval ###
+
+### Small oval ###
+
+## Takeaway ovals ##
