@@ -58,7 +58,33 @@ For the standard settings:
 The epsilon value is also 10 as advised by the authors.
 For the Angle a value of 120 degrees is chosen, this value is chosen, since after long testing this angle delivered the most suitable results. 
 
-##Gradient Clustering testing##
+## Gradient Clustering testing##
+
+## Analysis step 1 (2 blobs)##
+
+## Circles##
+
+### Large Circle###
+
+### medium Circle###
+
+### small Circle###
+
+## Takeaway Circles##
+
+## Ovals##
+
+### Large ovals###
+
+### Medium ovals###
+
+### small ovals ###
+
+## Takeaway ovals##
+
+
+
+
 
 **Dataset 0**
 The standard settings are:
