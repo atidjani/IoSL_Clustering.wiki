@@ -77,14 +77,19 @@ The amount of clusters shown by the output print is three. The upper cluster has
 
 We are now going to find the clusters for the right angle range. Here we try at 1. This gives only one cluster, which is everything together. This stays until 117 angle. 
 At 118-119 two clusters get detected, but the points from 1 cluster are also in the other cluster. 
+From 120-155 the same result is produced. After this more small points in the cluster are found.
 
+At 179 a lot of small clusters are found, but at 180 three clusters are detected again.  
+
+
+For the large circle the gradient cluster produces a good result the two clusters are clearly good recognized. , all are there sometimes some small points that shouldn't be in a separate cluster. This because the amount of min points is 15 and the separate points are only a few or even 1.
 ### medium Circle###
 
 ### small Circle###
 
 ## Takeaway Circles##
 
-* **The angle for even a 
+* **There are angles where a huge amount of small clusters is found**
 
 
 ## Ovals##
