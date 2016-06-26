@@ -66,11 +66,26 @@ For the Angle a value of 120 degrees is chosen, this value is chosen, since afte
 
 ### Large Circle###
 
+The standard parameters here are:
+Min Points: 15
+Epsilon: 10
+Angle: 120
+
+![Gradient-circle-large](/uploads/f51f2aa3b12751a339609a96a419d8b8/Gradient-circle-large.png)
+
+The amount of clusters shown by the output print is three. The upper cluster has some points as a third cluster, besides this the two clusters are separated which is good.  
+
+We are now going to find the clusters for the right angle range. Here we try at 1. This gives only one cluster, which is everything together. This stays until 117 angle. 
+At 118-119 two clusters get detected, but the points from 1 cluster are also in the other cluster. 
+
 ### medium Circle###
 
 ### small Circle###
 
 ## Takeaway Circles##
+
+* **The angle for even a 
+
 
 ## Ovals##
 
