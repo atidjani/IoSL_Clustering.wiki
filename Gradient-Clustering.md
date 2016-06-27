@@ -103,9 +103,13 @@ At an angle of 204-208 also two perfect clusters are found. After that only one 
 
 ### small Circle###
 
-The assumption is that for a small circle a perfect cluster can be found at 179 and 400 min points by looking to the size of the dataset. Here however the server takes to long to calculate at 380 a lot of small  clusters and two big circles appear. The small clusters are all the outer points of both circles. 
+The assumption is that for a small circle a perfect cluster can be found at 179 and 400 min points by looking to the size of the dataset. Here however the server takes to long to calculate at 380 a lot of small  clusters and two big circles appear. The small clusters are all the outer points of both circles. At 178 less small clusters are found. 
+At 177 there is one cluster found the other cluster still consists of smaller clusters. 
 
-Between 0 and 179 only one cluster is found. 
+![Gradient-circle-small-1](/uploads/94dfb8e8b52b5d26fe8847904d7d0c00/Gradient-circle-small-1.png)
+
+
+Between 0 and 176 only one cluster is found. 
 
 
 ## Takeaway Circles##
