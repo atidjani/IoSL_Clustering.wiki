@@ -66,12 +66,12 @@ Here we see in the reachability plot that the steepness value does not catch all
 
 ![Optics-oval-large-cluster](/uploads/656e80e5e02709b6346224f3effd3bce/Optics-oval-large-cluster.png)
 
-When we try 0,05 the upper two clusters are blended together. So we need to optimise this, this can be achieved by increasing the min points. When we increased the minpoints to 40. Three perfect clusters where found. The strange thing here is that in the red cluster there is at the corner a blue point. If we look to the yellow cluster we also see two orange points. For us it is unclear how this is possible. 
+When we try 0.05 the upper two clusters are blended together. So we need to optimise this, this can be achieved by increasing the min points. When we increased the minpoints to 40. Three perfect clusters where found. The strange thing here is that in the red cluster there is at the corner a blue point. If we look to the yellow cluster we also see two orange points. For us it is unclear how this is possible. 
 
 ![Optics-oval-large-perfect](/uploads/326d9b700f4c524f8c3ef7f9fed150c4/Optics-oval-large-perfect.png)
 
 ### Ovals medium###
-To test the ovals we now know some results from the last oval test and we can use it, so we adjust the steepness to 0,05 and still use the MinPoints 15 and Epsilon 0,5, with this epsilon value we most of the time get the whole reachability.
+To test the ovals we now know some results from the last oval test and we can use it, so we adjust the steepness to 0.05 and still use the MinPoints 15 and Epsilon 0.5, with this epsilon value we most of the time get the whole reachability.
 
 ![Optics-oval-medium-reachability](/uploads/4091724f52db476b4ad43e410ad6ca05/Optics-oval-medium-reachability.png)
 
