@@ -83,9 +83,30 @@ At 179 a lot of small clusters are found, but at 180 three clusters are detected
 
 
 For the large circle the gradient cluster produces a good result the two clusters are clearly good recognized. , all are there sometimes some small points that shouldn't be in a separate cluster. This because the amount of min points is 15 and the separate points are only a few or even 1.
+
+At 241,242 also two clusters are detected. 
+
+Between 243 and 320 only one cluster is detected.
+
 ### medium Circle###
+For the medium Circle we again use the standard data settings. This gave one cluster. So we experience further. And higher the Angle. At 153 almost two perfect circles can be found as can be seen in the picture below. 
+![Gradient-circle-medium](/uploads/90f8b173e9fdcf4fb4a63a315276b1c6/Gradient-circle-medium.png)
+
+There are two outer points that seem to be in the wrong cluster, but besides that the result looks good. Looking from this we can also see that in the small clusters the 2 cluster result is quiet similar and the there outer points in the wrong are the same as here. When hiring the number of min points to 30  these outer points are put in different clusters and by that make the big circles better identifiable. When hiring these number of outer points to 60 they are located in the same cluster. 
+
+At 154-157 also two clusters are identified and at 158 three. 
+Between 175 and 185 the amount of clusters highly increases. To get the center the minpoints can be increased. The outer points will then all form small clusters and the center will be bigger. When increasing the minpoints the circles will be found with the outer points in seperate small clusters. 
+At degree 179 and 500 minpoints the perfect circles are found.
+![Gradient-circle-medium-1](/uploads/2367fd9d30e047250bf92e8690cab6a8/Gradient-circle-medium-1.png)
+
+At an angle of 204-208 also two perfect clusters are found. After that only one cluster is found.
 
 ### small Circle###
+
+The assumption is that for a small circle a perfect cluster can be found at 179 and 400 min points by looking to the size of the dataset. Here however the server takes to long to calculate at 380 a lot of small  clusters and two big circles appear. The small clusters are all the outer points of both circles. 
+
+Between 0 and 179 only one cluster is found. 
+
 
 ## Takeaway Circles##
 
