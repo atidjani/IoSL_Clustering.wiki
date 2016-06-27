@@ -9,6 +9,7 @@ Here analysis is done on the Elki implementation of optics with the steepness.
 ### Circle Large ###
 
 In the beginning we can see everything in one cluster and by the reachability plot we can determine better parameter
+
 ![Optics-circle-large-reachability](/uploads/5ead73e36bf4ffab5e7ed01deeb69678/Optics-circle-large-reachability.png)
 
 The first observation we can do is that the epsilon is around 0,35. The Minpoints are put around 15. The steepness we first still have to guess and we choose 0.33 for steepnessxi. This turned out to be everything included in one cluster. 
@@ -38,9 +39,11 @@ For 0,17 we find again 1 cluster. So we can here see that we can find the range 
 
 Here we try first the same settings as in the medium circle. The observation here is that the clusters aren't recognized and there is one big cluster. When we try to put the steepness lower to 0,09 we still find no cluster. At 0,05 two clusters are found, but not the two big noise clusters. 0,02 until 0,04 give a lot of small clusters. So we are now assuming that playing with steepness 0,05 will make a better result. Our first assumption would be to increase the amount of minpoints. So we increased it to 50 and the result is only one cluster. Just as with 20 minpoints. Now with 10 min points we find a lot of clusters.
 Second assumption is changing the epsilon. 
+
 ![Optics-circle-small-reachability](/uploads/edd74c8473e22f7d5dd7ce068ce218c6/Optics-circle-small-reachability.png)
 
 By experimenting we found that it is not possible to make the clusters bigger, but with changing the epsilon it is possible to highlight the cluster centers. By doing this the core of the two different circles can be found. We see in the reachability plot above that the cut of the two circles happens around 0,11 so that is the epsilon we tried. 
+
 ![Optics-circle-small-cluster](/uploads/181e84b5a835c124ec45de4ae6ba1b6f/Optics-circle-small-cluster.png)
 
 ##  Takeaways circle  ##
@@ -56,11 +59,15 @@ By experimenting we found that it is not possible to make the clusters bigger, b
 
 ### Ovals Large###
 To test the ovals we first take the settings from the previous circle test. Here we take as Steepness 0,11, MinPoints 15 and Epsilon 0,5, with this epsilon value we most of the time get the whole reachability.
+
 ![Optics-circle-large-reachability](/uploads/a5cc9210ea3389dfa271c302ecf42636/Optics-circle-large-reachability.png)
+
 Here we see in the reachability plot that the steepness value does not catch all the clusters. So we try a different steepness value of 0,04, here we detect many clusters and we detect the three big shapes of clusters. 
+
 ![Optics-oval-large-cluster](/uploads/656e80e5e02709b6346224f3effd3bce/Optics-oval-large-cluster.png)
 
 When we try 0,05 the upper two clusters are blended together. So we need to optimise this, this can be achieved by increasing the min points. When we increased the minpoints to 40. Three perfect clusters where found. The strange thing here is that in the red cluster there is at the corner a blue point. If we look to the yellow cluster we also see two orange points. For us it is unclear how this is possible. 
+
 ![Optics-oval-large-perfect](/uploads/326d9b700f4c524f8c3ef7f9fed150c4/Optics-oval-large-perfect.png)
 
 ### Ovals medium###
@@ -88,7 +95,9 @@ The best oval small seems to be gained for a steepness of 0,02.
 When the amount of minpoints here is increased the result doesn't improve. There are some bigger clusters found, but at 30 min points most still have smaller clusters in them. Making it to 40 let's one cluster dissappear. With 36 minpoints as well, so the best result here seems to be 35 min points. 
 
 With a steepness of 0,01 and an amount of 50 minpoints to reduce the amount of clusters there also seems to be a good result. 
+
 ![Optics-oval-small-cluster001](/uploads/f04b1e1363b4e361eca7954215576458/Optics-oval-small-cluster001.png)
+
 Increasing the minpoints or lowering them makes the result worse. 
  
 ##  Takeaways ovals  ##
@@ -115,8 +124,10 @@ For the circle medium we tried first a steepness of 0.11 and min points 15. Here
 At 0.04 -0.02 more small clusters are found. With steepness 0.02 and min points 30 the following reachability plot is created. 
 
 ![Optics-circle-medium-blob3-reachability](/uploads/ad4670d510f7fc27f396a1b3734aed78/Optics-circle-medium-blob3-reachability.png)
+
 At 38 then only the yellow cluster appears and at 39 the blue and yellow appears again. Concluding from this we can say that everytime a new steepness cut is done, and this can be everytime different and in creasing the minpoints does not always decrease the amount of clusters. 
 At minpoints 40 the yellow cluster even changed from valley. 
+
 ![Optics-circle-medium-blob3-reachability-2](/uploads/65b391e7a44746963353a412fd71ea1f/Optics-circle-medium-blob3-reachability-2.png)
 
 ### Small circle ###
