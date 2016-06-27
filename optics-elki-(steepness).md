@@ -101,10 +101,32 @@ Increasing the minpoints or lowering them makes the result worse.
 ## Circles ##
 
 ### Large circle ###
+At the settings of 0,33 for steepness and min points 15 everything is in one cluster. 
+At a steepness of 0,15 there is one circle separate from the other two.
+For a steepness of 0,11 there are three clusters are identified.
+![Optics-circle-large-cluster-blob3](/uploads/a43b9c9811309fd9959e0bed8b72c7fa/Optics-circle-large-cluster-blob3.png)
+At 0,01 many clusters are identified. At 0,02-0,03 the big clusters are identified with some smaller in them. At 0,04 we see that one cluster identifies its outer points and one identifies its inner clusters. Here we see that the steepness influences both the core as the outer points. 
+![Optics-circle-large-circles-cluster-blob3-outer_and_inner_points](/uploads/db5444f46b39456064ae12210c08ccdf/Optics-circle-large-circles-cluster-blob3-outer_and_inner_points.png)
+At 0,01 many clusters are identified. At 0,02-0,03 the big clusters are identified with some smaller in them. At 0,04 we see that one cluster identifies its outer points and one identifies its inner clusters. Here we see that the steepness influences both the core as the outer points. 
 
 ### Medium circle ###
 
+For the circle medium we tried first a steepness of 0.11 and min points 15. Here the result is everything in one cluster. Just as 0.10-0.07. At 0.06 and 0.05 two small cluster are found. 
+At 0.04 -0.02 more small clusters are found. With steepness 0.02 and min points 30 the following reachability plot is created. 
+
+![Optics-circle-medium-blob3-reachability](/uploads/ad4670d510f7fc27f396a1b3734aed78/Optics-circle-medium-blob3-reachability.png)
+At 38 then only the yellow cluster appears and at 39 the blue and yellow appears again. Concluding from this we can say that everytime a new steepness cut is done, and this can be everytime different and in creasing the minpoints does not always decrease the amount of clusters. 
+At minpoints 40 the yellow cluster even changed from valley. 
+![Optics-circle-medium-blob3-reachability-2](/uploads/65b391e7a44746963353a412fd71ea1f/Optics-circle-medium-blob3-reachability-2.png)
+
+We start with the standard setting of 0.11 steepness and min points 15. Here we find only one cluster. At 0.06 the first small cluster inside all the points appears. 
+At 0.02 more small clusters appear. When then increasing the min points to 30 all these clusters disappear, but there is no big cluster found. At min points 20 one circle can kinda be detected. 
+
+![Optics-circle-small-cluster-blob3](/uploads/336ce633ee9bf14060008c4b035e5117/Optics-circle-small-cluster-blob3.png)
+
 ### Small circle ###
+
+
 
 ## Takeaway circles ##
 
