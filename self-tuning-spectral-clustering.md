@@ -119,5 +119,6 @@ For Oval 3 Medium. 7 doesn't work, however 8 does.
 ![7](/uploads/f97951e7a14a6592a4e314ac1785e70f/7.png)
 ![8](/uploads/e061fe2bca429935756399ce4d63f63b/8.png)
 
+In general the 7 works fine with the circle shapes, even when the boundaries are not clear. When the algorithm is applied to an oval shape with the value 7, the algorithm stops working fine. In some cases as the first one, changing the parameters doesn't help, or as in the second case, *increasing* the value of K helps
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
