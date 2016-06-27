@@ -108,9 +108,7 @@ At 177 there is one cluster found the other cluster still consists of smaller cl
 
 ![Gradient-circle-small-1](/uploads/94dfb8e8b52b5d26fe8847904d7d0c00/Gradient-circle-small-1.png)
 
-
-Between 0 and 176 only one cluster is found. 
-
+At 175 the 
 
 ## Takeaway Circles##
 
