@@ -82,6 +82,7 @@ We know take a higher Minpoint number. The first try will be Minpoints 40. Here 
 ![Optics-oval-medium-cluster](/uploads/df47f9187d6a906cec1218979f080c5f/Optics-oval-medium-cluster.png)
 
 Changing the epsilon adds some noise, but it doesn't improve the results much.  When we change the steepness, making it higher makes everything noise. If we make it lower it creates between the bottom right and high cluster a small cluster, which seems somewhat better, but it also creates two more separate clusters in the bottom left, which doesn't look better.
+
 ![Optics-oval-medium-cluster2](/uploads/497c3e92f9388a49bbe80dc50704fee0/Optics-oval-medium-cluster2.png)
 
 
