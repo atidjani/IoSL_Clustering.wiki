@@ -142,8 +142,26 @@ At 0.11 steepness and 15 min points no clusters appear, everything is one cluste
 
 First we tried 0.08 this gives the upper two ovals together and the bottom one. At 0.07 with min points 15 the bottom one has two small outer clusters and the upper two ovals are now separate a cluster. When increasing the min points to 20 one can be removed. With 20 min points we can see something interesting, the points that look outer points are actually the main clusters and the three ovals are inside of it. 
 
+![Optics-oval-medium-blob3-clusters](/uploads/8e9069196b9e174dfd11d979cff8f367/Optics-oval-medium-blob3-clusters.png)
+
+With 22 the upper clusters are together again.
+
+For 0.06 and 0.05 and 25 min points we have the three clusters.
+
+![Optics-oval-blob3-medium](/uploads/eb51dbb89532bc67cb0f4fa1d87cac50/Optics-oval-blob3-medium.png)
+
+At 0.03 the clusters are detected and the few outer points that can be seen at the blue cluster are above have this time a separate cluster.  Also inbetween the two upper ovals are these outer points.
+The same result is for 0.02
+
 ### Small oval ###
 
+With the small oval at steepness 0.09 the first small cluster is detected. 
+At 0.06 more clusters are detected.  The increasing of min points so far does not seem to help by doing this only the amount of clusters reduces. 
 
+![Optics-circle-small-cluster-blob3](/uploads/abd15d3050f99c71773543723298476e/Optics-circle-small-cluster-blob3.png)
+
+At 0.02 with a amount of min points of 35 the best two big clusters seen here above can be visualized. At a min points of 70 three bigger clusters appear with their other three clusters in it. 
+
+![Optics-oval-blob3-small-2](/uploads/9cf34b03993595668020dc01734eb595/Optics-oval-blob3-small-2.png)
 
 ## Takeaway ovals ##
