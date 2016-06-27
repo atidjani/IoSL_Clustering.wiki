@@ -114,6 +114,10 @@ Oval 3 with Small Gap. Haven't figured out a parameters setting to have this sam
 
 ![7](/uploads/d53db9de3e90c09231773201e609ae35/7.png)
 
+For Oval 3 Medium. 7 doesn't work, however 8 does.
+
+![7](/uploads/f97951e7a14a6592a4e314ac1785e70f/7.png)
+![8](/uploads/e061fe2bca429935756399ce4d63f63b/8.png)
 
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
