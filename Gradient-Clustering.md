@@ -108,7 +108,11 @@ At 177 there is one cluster found the other cluster still consists of smaller cl
 
 ![Gradient-circle-small-1](/uploads/94dfb8e8b52b5d26fe8847904d7d0c00/Gradient-circle-small-1.png)
 
-At 175 the 
+At 175 there are many small clusters. When we increase the amount of min points we can make a better result. 
+
+![Optics-oval-blob3-small-2](/uploads/60292475166f572aa14aea1fea74263a/Optics-oval-blob3-small-2.png)
+
+When the amount of min points is too high bigger cluster tries to swallow the other cluster. At higher then 240 point.s 
 
 ## Takeaway Circles##
 
