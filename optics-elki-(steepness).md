@@ -113,9 +113,13 @@ Increasing the minpoints or lowering them makes the result worse.
 At the settings of 0,33 for steepness and min points 15 everything is in one cluster. 
 At a steepness of 0,15 there is one circle separate from the other two.
 For a steepness of 0,11 there are three clusters are identified.
+
 ![Optics-circle-large-cluster-blob3](/uploads/a43b9c9811309fd9959e0bed8b72c7fa/Optics-circle-large-cluster-blob3.png)
+
 At 0,01 many clusters are identified. At 0,02-0,03 the big clusters are identified with some smaller in them. At 0,04 we see that one cluster identifies its outer points and one identifies its inner clusters. Here we see that the steepness influences both the core as the outer points. 
+
 ![Optics-circle-large-circles-cluster-blob3-outer_and_inner_points](/uploads/db5444f46b39456064ae12210c08ccdf/Optics-circle-large-circles-cluster-blob3-outer_and_inner_points.png)
+
 At 0,01 many clusters are identified. At 0,02-0,03 the big clusters are identified with some smaller in them. At 0,04 we see that one cluster identifies its outer points and one identifies its inner clusters. Here we see that the steepness influences both the core as the outer points. 
 
 ### Medium circle ###
