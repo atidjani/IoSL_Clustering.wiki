@@ -123,6 +123,8 @@ When the amount of min points is too high bigger cluster tries to swallow the ot
 
 ### Large ovals###
 
+![Gradient-oval-large-1](/uploads/4e57bb19c27b3b07de3040ef597d794a/Gradient-oval-large-1.png)
+
 ### Medium ovals###
 
 ### small ovals ###
