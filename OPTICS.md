@@ -121,7 +121,7 @@ This dataset also gave a similar output plot as the oval large data set with num
 ![ds_oval_medium](/uploads/41f45ea5bdecc3f172fb825fe70085ab/ds_oval_medium.png)
 
 **Dataset Oval Small**
-The clustering plot gave better results when we used value of minimum points as 13 and identified the two clusters correctly. However, if we increase value of minimum points 14 or beyond then it only identifies only one cluster.
+The clustering plot gave better results when we used value of minimum points as 13 and identified the two clusters correctly. However, if we increase value of minimum points 14 or beyond then it identifies only one cluster.
 ![ds_oval_small](/uploads/a405400669d350676a6b83113b51f1b2/ds_oval_small.png)
 
 **Dataset Circle Large**
