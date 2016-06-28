@@ -22,7 +22,7 @@ In the figure above you can see the Inflexion points  and the difference between
 ## Decision Java or R Gradient Clustering ##
 We discussed that it would take to much time after trying a day of implementing for both environments. This because we walked in some issues regarding both the interface and using the environment like ELKI or R. The R environment seemed to have a little less overhead and easier to understand. Also it is here possible to use Sets like proposed in the algorithm which turned out to be not possible in ELKI. 
 
-Therefore the decision was made to go for R this also based on that the results for OPTICSXi are the same.
+Therefore the decision was made to go for R this also based on that the results for OPTICSXi are the same in both environments.
 
 
 ## Using Gradient Clustering in R##
