@@ -125,8 +125,64 @@ Some cases when the value 7 works:
 
 ![oval_medium](/uploads/0892c5ab33e0681d25cdbcf02503c929/oval_medium.png)
 
-It's interesting to note as, if 7 works, also increasing the value of K works fine as well.
-![7](/uploads/a610b4de0342d00b673a1250f2eb988c/7.png)![8](/uploads/346e2987a38e829402f895141538ad7f/8.png)![9](/uploads/945fcc9e5ab0fc598c73898def81d90f/9.png)![10](/uploads/e3a74baeaeef873618fd6ed1291fcb56/10.png)![15](/uploads/ea7f6d300b03e8e37121b7f7019f1729/15.png)![20](/uploads/21975dd5c89e212d9dc845ea2d8df711/20.png)![50](/uploads/0fa763698fb035a4f0663ebeafe747b4/50.png)![100](/uploads/8de61063287c2c4349919c621181c71a/100.png)
+It's interesting to note as, if 7 works, also increasing the value of K works fine as well (Maybe with some changes in the boundaries).
+![7](/uploads/a610b4de0342d00b673a1250f2eb988c/7.png)
+
+8
+
+![8](/uploads/346e2987a38e829402f895141538ad7f/8.png)
+
+9
+
+![9](/uploads/945fcc9e5ab0fc598c73898def81d90f/9.png)
+
+10
+
+![10](/uploads/e3a74baeaeef873618fd6ed1291fcb56/10.png)
+
+15
+
+![15](/uploads/ea7f6d300b03e8e37121b7f7019f1729/15.png)
+
+20
+
+![20](/uploads/21975dd5c89e212d9dc845ea2d8df711/20.png)
+
+50 
+
+![50](/uploads/0fa763698fb035a4f0663ebeafe747b4/50.png)
+
+100
+
+![100](/uploads/8de61063287c2c4349919c621181c71a/100.png)
+
+Increasing too much, however, can screw the clustering.
+
+![7](/uploads/cb959cf3f4b77605b717c14e18c98e5a/7.png)
+
+8
+
+![8](/uploads/a27d4ecc6fa47b025ecc1cba83ad7913/8.png)
+
+9
+
+![9](/uploads/356c07ed8e477176c2f44b1b7089bfeb/9.png)
+
+10
+
+![10](/uploads/f8aa90610406804e8ff08a1dc03c42cb/10.png)
+
+15
+
+![15](/uploads/d4e9f19ed103607cd06b3d4b316b0602/15.png)
+
+20
+
+![20](/uploads/fc88f72b3f6fba138bd7512dc705f7c9/20.png)
+
+50
+
+![50](/uploads/d9f00d04386b72bcc115c8d3a7f24b24/50.png)
 
 Some cases when the value 7 *doesn't* work.
 Oval 3 with Small Gap. Haven't figured out a parameters setting to have this sample working
@@ -138,6 +194,6 @@ For Oval 3 large. 7 doesn't work, however 8 does.
 ![7](/uploads/f97951e7a14a6592a4e314ac1785e70f/7.png)
 ![8](/uploads/e061fe2bca429935756399ce4d63f63b/8.png)
 
-In general the 7 works fine with the circle shapes, even when the boundaries are not clear. When the algorithm is applied to an oval shape with the value 7, the algorithm stops working fine. In some cases as the first one, changing the parameters doesn't help, or as in the second case, *increasing* the value of K helps
+In general the 7 works fine with the circle shapes, even when the boundaries are not clear. When the algorithm is applied to an oval shape with the value 7, the algorithm stops working fine. In some cases as teneral the 7 works fine with the circle shapes, even when the boundaries are not clear. When the algorithm is applied to an oval shape with the value 7, the algorithm stops working fine. In some cases as the first one, changing the parameters doesn't help, or as in the second case, *increasing* the value of K helpshe first one, changing the parameters doesn't help, or as in the second case, *increasing* the value of K helps
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
