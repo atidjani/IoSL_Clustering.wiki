@@ -21,10 +21,6 @@ By experimenting we found that it is not possible to make the clusters bigger, b
 
 ![Optics-circle-small-cluster](/uploads/181e84b5a835c124ec45de4ae6ba1b6f/Optics-circle-small-cluster.png)
 
-### Min Points ###
-
-The minpoints can reduce the amount of clusters. Once you however found multiple clusters in a circle it isn't possible to find an optimal cluster anymore unless the steepness will be changed. 
-
 ## SteepnessXi ## 
 
 A steepness approach
@@ -43,6 +39,32 @@ At the higher steepness (0.99) still one cluster is found)
 
 
 So for an optimal result the steepness lies between 0.07 and 0.17
+
+For finding an optimal for a then smaller circle or larger we can now make a better assumption. 
+The reasoning here is to choose a steepness value between 0.07 and 0.17  for a little smaller or larger circles.  
+Then a good result will be found again. 
+
+When the shapes are overlapping no perfect result can be found. With the epsilon then the core of the cluster can be found. 
+
+### Min Points ###
+
+The minpoints can reduce the amount of clusters. At the ovals this seemed to be extremely beneficial 
+Large oval steepness 0.04
+
+![Optics-oval-large-cluster](/uploads/656e80e5e02709b6346224f3effd3bce/Optics-oval-large-cluster.png)
+
+When we increased the minpoints to 40. Three perfect clusters where found. The strange thing here is that in the red cluster there is at the corner a blue point. If we look to the yellow cluster we also see two orange points. For us it is unclear how this is possible. 
+
+![Optics-oval-large-perfect](/uploads/326d9b700f4c524f8c3ef7f9fed150c4/Optics-oval-large-perfect.png)
+
+For the optics oval medium we know as well take a higher Minpoint number. The first try will be Minpoints 40. Here we can see less smaller clusters and the first valley is completely one cluster, which is good.  Increasing the number of minpoints to 60 makes the cluster the bottom left and right merge, so we choose minpoints 50. Here there are however still some polishments There are some outer points clustered wrong in between the last two valleys (the points with highest epsilon) and the blue and orange cluster try to merge together. 
+
+![Optics-oval-medium-reachability2](/uploads/81a52a74f69a34fc832301f840af18dc/Optics-oval-medium-reachability2.png)
+
+![Optics-oval-medium-cluster](/uploads/df47f9187d6a906cec1218979f080c5f/Optics-oval-medium-cluster.png)
+
+When increasing the minpoints to much the result gets worse. In general we can assume this happens when you take more minpoints than are inside a specific shape. How many points are in a shape can only be defined by trail and error. 
+
 
 
 ## Analysis step 1 (blob 2 circles/ovals)##
@@ -63,18 +85,18 @@ Since we know 0.33 is wrong we try lower and go for 0.20 this gives one cluster.
 Then we go lower and we find at steepness 0.17 two clusters. 
 At the higher steepness (0.99) still one cluster is found)
 
-So for an optimal result the steepness lies between 0.07 and 0.17
+So for an optimal result the steepness lies between 0.07 and 0.17. 
 
 ###  Circle Medium ###
 
-for the circle medium we will first choose the same settings to find the cluster, but a different steepness of 0,11. Here we can see from the reachability plot that epsilon can be a little smaller to 0,31.
+for the circle medium we will first choose the same settings to find the cluster, but a different steepness of 0.11. Here we can see from the reachability plot that epsilon can be a little smaller to 0.31.
 
 ![Optics-circle-medium](/uploads/1616b91ec90e4cb0bca70448e21bce37/Optics-circle-medium.png)
 
 We know try to find the steepness area for which the right clusters are found.
-Since last time it was 0,07 we now try for 0,05, here  we find multiple clusters, so this is not optimal. 
-For 0,06 we find the two clusters. Now the assumption is that we will find for 0,16 also two clusters and this is correct. 
-For 0,17 we find again 1 cluster. So we can here see that we can find the range after about five tries.
+Since last time it was 0.07 we now try for 0.05, here  we find multiple clusters, so this is not optimal. 
+For 0.06 we find the two clusters. Now the assumption is that we will find for 0,16 also two clusters and this is correct. 
+For 0.17 we find again 1 cluster. So we can here see that we can find the range after about five tries.
 
 ### Circle small ###
 
@@ -94,8 +116,6 @@ By experimenting we found that it is not possible to make the clusters bigger, b
 * **When a cluster looks similar to a cluster seen before it is easier to find the other clusters**
 * **When circles overlap it is not possible to find the clusters again, but by optimizing the epsilon and steepness the core of the cluster can be found**
 
-
-
 ## Ovals ##
 
 ### Ovals Large###
@@ -112,6 +132,7 @@ When we try 0.05 the upper two clusters are blended together. So we need to opti
 ![Optics-oval-large-perfect](/uploads/326d9b700f4c524f8c3ef7f9fed150c4/Optics-oval-large-perfect.png)
 
 ### Ovals medium###
+
 To test the ovals we now know some results from the last oval test and we can use it, so we adjust the steepness to 0.05 and still use the MinPoints 15 and Epsilon 0.5, with this epsilon value we most of the time get the whole reachability.
 
 ![Optics-oval-medium-reachability](/uploads/4091724f52db476b4ad43e410ad6ca05/Optics-oval-medium-reachability.png)
