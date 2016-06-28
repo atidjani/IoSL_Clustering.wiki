@@ -125,6 +125,9 @@ Some cases when the value 7 works:
 
 ![oval_medium](/uploads/0892c5ab33e0681d25cdbcf02503c929/oval_medium.png)
 
+It's interesting to note as, if 7 works, also increasing the value of K works fine as well.
+![7](/uploads/a610b4de0342d00b673a1250f2eb988c/7.png)![8](/uploads/346e2987a38e829402f895141538ad7f/8.png)![9](/uploads/945fcc9e5ab0fc598c73898def81d90f/9.png)![10](/uploads/e3a74baeaeef873618fd6ed1291fcb56/10.png)![15](/uploads/ea7f6d300b03e8e37121b7f7019f1729/15.png)![20](/uploads/21975dd5c89e212d9dc845ea2d8df711/20.png)![50](/uploads/0fa763698fb035a4f0663ebeafe747b4/50.png)![100](/uploads/8de61063287c2c4349919c621181c71a/100.png)
+
 Some cases when the value 7 *doesn't* work.
 Oval 3 with Small Gap. Haven't figured out a parameters setting to have this sample working
 
