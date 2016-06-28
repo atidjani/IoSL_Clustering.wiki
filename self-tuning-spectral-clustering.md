@@ -194,6 +194,44 @@ For Oval 3 large. 7 doesn't work, however 8 does.
 ![7](/uploads/f97951e7a14a6592a4e314ac1785e70f/7.png)
 ![8](/uploads/e061fe2bca429935756399ce4d63f63b/8.png)
 
-In general the 7 works fine with the circle shapes, even when the boundaries are not clear. When the algorithm is applied to an oval shape with the value 7, the algorithm stops working fine. In some cases as teneral the 7 works fine with the circle shapes, even when the boundaries are not clear. When the algorithm is applied to an oval shape with the value 7, the algorithm stops working fine. In some cases as the first one, changing the parameters doesn't help, or as in the second case, *increasing* the value of K helpshe first one, changing the parameters doesn't help, or as in the second case, *increasing* the value of K helps
+Sometimes, changing the K value doesn't help
+
+![8](/uploads/3b4b598a135efb99d0b17b155f32cc57/8.png)
+
+8
+
+![7](/uploads/804176a73221a6ec212cb0e75cf7e409/7.png)
+
+9
+
+![9](/uploads/f6b93742b2d4aba4cc1ebb84f41e9853/9.png)
+
+10
+
+![10](/uploads/14eb77ec87d1c013a52465f09e7d273f/10.png)
+
+15
+
+![15](/uploads/695c886e2457d9898c8d89801b3cc0a6/15.png)
+
+20
+
+![20](/uploads/c1e004eca82b6bf4f70582b20a7b1cf6/20.png)
+
+25
+
+![25](/uploads/dcc95080cb51edf8f47b9cbd45913962/25.png)
+
+30
+
+![30](/uploads/3385964cfbb28440daf2a2d1ac80d1eb/30.png)
+
+50
+
+![50](/uploads/598c0c9ae398de5f6e6ef3d8939403ad/50.png)
+
+In general 7 works fine for several dataset. In case that 7 doesn't work a slightly increase of the value *should* fix the problem. If the clustering isn't fixed for a K value <= 10, it is highly likely that no K value is going to fix the problem. 
+A standard approach to determine the right value of K is to execute the same algorithm with different values of K in the range 7<= K <= 15. If the algorithms returns the right clustering with K = 7 then increasing the value up to 15 doesn't produce bis shifts in the clustering (just the borders might change). On the contrary, if the algorithm doesn't give the right result for K = 7, running the algorithm with K in the range 7 <= K <= 15 will help to determine for which K the clustering doesn't have big shifts anymore. 
+
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
