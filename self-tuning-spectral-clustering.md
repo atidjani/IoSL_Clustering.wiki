@@ -85,6 +85,22 @@ The maximum number of clusters is not a parameter included in the original paper
 
 ![3](/uploads/2129e03b608b94787a5722142b68ccd6/3.png)
 
+2 ellipse blobs with medium gap  - Max # Clusters 10 
+
+![10](/uploads/f5b19ba6fe81b33ff4c1ed8c2e21876f/10.png)
+
+Max # Clusters: 15
+
+![15](/uploads/2d065e717f3be65359107d353cb93747/15.png)
+
+Max # Clusters: 30
+
+![30](/uploads/68df60d584450ea40576be36ecdb0e7c/30.png)
+
+Max # Clusters: 50
+
+![50](/uploads/a268550851e76a104d486ba90cc0959a/50.png)
+
 For the 2 ellipse blobs with small gap the algorithm doesn't work properly. For #MC equal to 10/15/30 the number of clusters returned is always 6:
 
 ![4](/uploads/d6b4ca63a9e668c1750614fa58cbd143/4.png)
@@ -114,7 +130,7 @@ Oval 3 with Small Gap. Haven't figured out a parameters setting to have this sam
 
 ![7](/uploads/d53db9de3e90c09231773201e609ae35/7.png)
 
-For Oval 3 Medium. 7 doesn't work, however 8 does.
+For Oval 3 large. 7 doesn't work, however 8 does.
 
 ![7](/uploads/f97951e7a14a6592a4e314ac1785e70f/7.png)
 ![8](/uploads/e061fe2bca429935756399ce4d63f63b/8.png)
