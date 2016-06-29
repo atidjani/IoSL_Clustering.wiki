@@ -72,16 +72,15 @@ Threshold: 75
 
 **Dataset 0**
 
-All the 3 clusters are detected correctly with only two points as outliers, see picture below.  
-![ds0_p](/uploads/4ba1817f868753f19d0559ee4fa83ab3/ds0_p.png)
-
+All the 3 clusters are detected correctly with only two points as outliers, see picture below.  For lower min. points value, the total number of clusters were increased.
+![ds0](/uploads/9a93eba47526bcab62fe5407d356f6b4/ds0.png)  
 **Dataset 1**
 
 The value of minimum points used is 7 to get the optimal output. It produces two clusters, and this is because some of the outer noise points are connected to the clusters itself, which is not totally correct.
 ![ds1](/uploads/d49e8102fb76f8a50d6c02d021ec9789/ds1.png)   
 **Dataset 2**
 
-Value of minimum points is fine tuned to 20 for best results. It identifies 3 clusters and one point of the outer smiley is part of the two individual eyes . 
+Value of minimum points is fine tuned to 20 for best results. It identifies 3 clusters and one point of the outer smiley is part of the two individual eyes .  For lower min. points value, the left shaped cluster was split into two clusters, which is not correct.
 ![ds2](/uploads/e3ccff42dd16e58b9bd40a94b8a7e86d/ds2.png)  
 **Dataset 3**
 
