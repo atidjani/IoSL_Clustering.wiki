@@ -145,7 +145,9 @@ We used  19 as the value of minimum points to achieve better clusters and detect
 ![o_s_3_19](/uploads/933f4a4715fefaba3edcb8fcd35b3185/o_s_3_19.png)
 
 ### Take aways ###
-- If the clusters are widely spaced apart compared to the spacing of points within the cluster than normally higher value of minium points gives better results
+- If the clusters are widely spaced apart compared to the spacing of points within the cluster than normally higher value of minium points gives better results 
+- If the spacing between the clusters are not wide enough then value of minimum points should not be too high nor too low, between 15 and 25 works most of the time
+
 ### References ###
 
 [2] Brecheisen, S., Kriegel, H. P., Krőger, P., Pfeifle, M., Schubert, M., & Zimek, A. (2007). Density-based data analysis and similarity search. In Multimedia Data Mining and Knowledge Discovery (pp. 94-115). Springer London.
