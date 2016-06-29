@@ -21,7 +21,7 @@ By experimenting we found that it is not possible to make the clusters bigger, b
 
 ![Optics-circle-small-cluster](/uploads/181e84b5a835c124ec45de4ae6ba1b6f/Optics-circle-small-cluster.png)
 
-### SteepnessXi ### 
+### SteepnessXi 
 
 A steepness approach
 The steepness we first still have to guess and we choose 0.33 for steepnessxi. This turned out to be everything included in one cluster. 
