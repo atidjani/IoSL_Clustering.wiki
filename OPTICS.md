@@ -81,9 +81,8 @@ The value of minimum points used is 7 to get the optimal output. It produces two
 ![ds1](/uploads/d49e8102fb76f8a50d6c02d021ec9789/ds1.png)   
 **Dataset 2**
 
-It identifies 3 clusters which are correct but some points of the left eye as considered as noise due to comparatively wide spacing between them. 
-![ds2_p](/uploads/fe943f202d6f4bd1c7a6221e21700a95/ds2_p.png)
-
+Value of minimum points is fine tuned to 20 for best results. It identifies 3 clusters and one point of the outer smiley is part of the two individual eyes . 
+![ds2](/uploads/e3ccff42dd16e58b9bd40a94b8a7e86d/ds2.png)  
 **Dataset 3**
 
 The four clusters are detected with some points that are distant from the dense part of clusters . 
