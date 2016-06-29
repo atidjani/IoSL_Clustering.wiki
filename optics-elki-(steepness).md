@@ -165,19 +165,6 @@ When we try 0.05 the upper two clusters are blended together. So we need to opti
 
 ### Ovals medium###
 
-To test the ovals we now know some results from the last oval test and we can use it, so we adjust the steepness to 0.05 and still use the MinPoints 15 and Epsilon 0.5, with this epsilon value we most of the time get the whole reachability.
-
-![Optics-oval-medium-reachability](/uploads/4091724f52db476b4ad43e410ad6ca05/Optics-oval-medium-reachability.png)
-
-We know take a higher Minpoint number. The first try will be Minpoints 40. Here we can see less smaller clusters and the first valley is completely one cluster, which is good.  Increasing the number of Minpoints to 60 makes the cluster the bottom left and right merge, so we choose minpoints 50. Here there are however still some things to improve. There are some outer points clustered wrong in between the last two valleys (the points with highest epsilon) and the blue and orange cluster try to merge together. 
-
-![Optics-oval-medium-reachability2](/uploads/81a52a74f69a34fc832301f840af18dc/Optics-oval-medium-reachability2.png)
-
-![Optics-oval-medium-cluster](/uploads/df47f9187d6a906cec1218979f080c5f/Optics-oval-medium-cluster.png)
-
-Changing the epsilon adds some noise, but it doesn't improve the results much.  When we change the steepness, making it higher makes everything noise. If we make it lower it creates between the bottom right and high cluster a small cluster, which seems somewhat better, but it also creates two more separate clusters in the bottom left, which doesn't look better.
-
-![Optics-oval-medium-cluster2](/uploads/497c3e92f9388a49bbe80dc50704fee0/Optics-oval-medium-cluster2.png)
 
 ### Oval small###
 
@@ -237,7 +224,7 @@ At 0.02 more small clusters appear. When then increasing the min points to 30 al
 
 ## Takeaway circles ##
 
-
+* ** In a small circle no good results are detected. Only the core can be detected by elki at a very low steepness and a low minpoints. This depends on the size on the cluster, but in our case with a size of 70 for a circle the minpoints where put at 20. **
 
 ## Ovals ##
 
@@ -248,6 +235,21 @@ At 0.11 steepness and 15 min points no clusters appear, everything is one cluste
 ![Optics-Oval-large-cluster-blob3](/uploads/7bae6079a944e838bf17c346b59fa679/Optics-Oval-large-cluster-blob3.png)
 
 ### Medium oval ###
+
+To test the ovals we now know some results from the last oval test and we can use it, so we adjust the steepness to 0.05 and still use the MinPoints 15 and Epsilon 0.5, with this epsilon value we most of the time get the whole reachability.
+
+![Optics-oval-medium-reachability](/uploads/4091724f52db476b4ad43e410ad6ca05/Optics-oval-medium-reachability.png)
+
+We know take a higher Minpoint number. The first try will be Minpoints 40. Here we can see less smaller clusters and the first valley is completely one cluster, which is good.  Increasing the number of Minpoints to 60 makes the cluster the bottom left and right merge, so we choose minpoints 50. Here there are however still some things to improve. There are some outer points clustered wrong in between the last two valleys (the points with highest epsilon) and the blue and orange cluster try to merge together. 
+
+![Optics-oval-medium-reachability2](/uploads/81a52a74f69a34fc832301f840af18dc/Optics-oval-medium-reachability2.png)
+
+![Optics-oval-medium-cluster](/uploads/df47f9187d6a906cec1218979f080c5f/Optics-oval-medium-cluster.png)
+
+Changing the epsilon adds some noise, but it doesn't improve the results much.  When we change the steepness, making it higher makes everything noise. If we make it lower it creates between the bottom right and high cluster a small cluster, which seems somewhat better, but it also creates two more separate clusters in the bottom left, which doesn't look better.
+
+![Optics-oval-medium-cluster2](/uploads/497c3e92f9388a49bbe80dc50704fee0/Optics-oval-medium-cluster2.png)
+
 
 First we tried 0.08 this gives the upper two ovals together and the bottom one. At 0.07 with min points 15 the bottom one has two small outer clusters and the upper two ovals are now separate a cluster. When increasing the min points to 20 one can be removed. With 20 min points we can see something interesting, the points that look outer points are actually the main clusters and the three ovals are inside of it. 
 
@@ -267,10 +269,14 @@ The same result is for 0.02
 With the small oval at steepness 0.09 the first small cluster is detected. 
 At 0.06 more clusters are detected.  The increasing of min points so far does not seem to help by doing this only the amount of clusters reduces. 
 
-![Optics-circle-small-cluster-blob3](/uploads/abd15d3050f99c71773543723298476e/Optics-circle-small-cluster-blob3.png)
+![Optics-oval-blob3-small](/uploads/ce921ca8905bd38b69f3d26cf47bc75d/Optics-oval-blob3-small.png)
 
 At 0.02 with a amount of min points of 35 the best two big clusters seen here above can be visualized. At a min points of 70 three bigger clusters appear with their other three clusters in it. 
 
 ![Optics-oval-blob3-small-2](/uploads/9cf34b03993595668020dc01734eb595/Optics-oval-blob3-small-2.png)
 
 ## Takeaway ovals ##
+
+* **For the small and the medium perfect ovals can be found.**
+
+
