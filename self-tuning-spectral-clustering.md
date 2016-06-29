@@ -233,5 +233,57 @@ Sometimes, changing the K value doesn't help
 In general 7 works fine for several dataset. In case that 7 doesn't work a slightly increase of the value *should* fix the problem. If the clustering isn't fixed for a K value <= 10, it is highly likely that no K value is going to fix the problem. 
 A standard approach to determine the right value of K is to execute the same algorithm with different values of K in the range 7<= K <= 15. If the algorithms returns the right clustering with K = 7 then increasing the value up to 15 doesn't produce bis shifts in the clustering (just the borders might change). On the contrary, if the algorithm doesn't give the right result for K = 7, running the algorithm with K in the range 7 <= K <= 15 will help to determine for which K the clustering doesn't have big shifts anymore. 
 
+#### Influence of the similarity cut  ####
+
+Setting the similarity between points to 0 if the distance is higher than a given threshold doesn't solve the problems of the algorithm if it fails to return the correct clustering. In addition, setting the threshold too low (0.1 for instance) increase dramatically the computation time. 
+
+#### Influence of the stop criteria ####
+
+As can be seen in the following examples changing the Stop criteria doesn't change or improve the quality of the clustering. 
+
+0.01
+![circle0.01](/uploads/d23fe2fe9acbf99cdd0a6c922c8699bd/circle0.01.png)
+
+0.001
+
+![circle0.001](/uploads/89b4bba99e555064d40a4aaeddcd8a19/circle0.001.png)
+
+0.0001
+
+![circle0.0001](/uploads/b19bd1239847354e9b3a68ac286197c5/circle0.0001.png)
+
+0.00001
+
+![circle0.00001](/uploads/75c4f45526699e1650abf0d9e84ca247/circle0.00001.png)
+
+0.01
+
+![large_0.01](/uploads/913793a2546368e07ae90e0f347faeb1/large_0.01.png)
+
+0.001
+
+![large_0.001](/uploads/356abc67abcf1bd51ec50d123c5b59e9/large_0.001.png)
+
+0.0001
+
+![large_0.0001](/uploads/9429a02a1416bf53680f746c1850fb41/large_0.0001.png)
+
+0.00001
+
+![large_0.00001](/uploads/535d5f3b32d3a63742f28e797d9986cb/large_0.00001.png) 
+
+However in some cases, decreasing the stopping criteria can lead to a complete wrong clustering.
+0.01
+
+![0.01](/uploads/71841d14f7ff73ddc94b8b198c766829/0.01.png)
+
+0.001
+
+![0.001](/uploads/168fabdc768577d9d362b652423fee8b/0.001.png)
+
+0.0001 - This generates 17 different clusters
+
+![0.0001](/uploads/690d6379116547226980e4a023d7dd4c/0.0001.png)
+
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
