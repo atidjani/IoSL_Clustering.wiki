@@ -85,8 +85,7 @@ Value of minimum points is fine tuned to 20 for best results. It identifies 3 cl
 **Dataset 3**
 
 The values of min points between 9 and 18 gave somehow similar results. For the given output graph, value used was The four clusters are detected but with some points supposedly outliers are also part of the clusters themselves . 
-![ds3_p](/uploads/eff2ce9f9deb777ba335f367344536ae/ds3_p.png)
-
+![ds3](/uploads/63f0c3cb51b6c6eeecdbf834c0a0fc0c/ds3.png)  
 **Dataset 4**
 
 Here it looks like on the top stroke is cut a little of the rest of the result looks good and there are four clusters detected. 
