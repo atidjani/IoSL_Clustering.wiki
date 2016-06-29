@@ -21,7 +21,7 @@ By experimenting we found that it is not possible to make the clusters bigger, b
 
 ![Optics-circle-small-cluster](/uploads/181e84b5a835c124ec45de4ae6ba1b6f/Optics-circle-small-cluster.png)
 
-## SteepnessXi## 
+### SteepnessXi### 
 
 A steepness approach
 The steepness we first still have to guess and we choose 0.33 for steepnessxi. This turned out to be everything included in one cluster. 
@@ -44,6 +44,15 @@ Then a good result will be found again.
 
 When the shapes are overlapping no perfect result can be found. With the epsilon then the core of the cluster can be found. 
 
+#### Three circles steepness####
+For a steepness of 0.11 there are three clusters are identified.
+
+![Optics-circle-large-cluster-blob3](/uploads/a43b9c9811309fd9959e0bed8b72c7fa/Optics-circle-large-cluster-blob3.png)
+
+ At 0,04 we see that one cluster identifies its outer points and one identifies its inner clusters. Here we see that the steepness influences both the core as the outer points. 
+
+![Optics-circle-large-circles-cluster-blob3-outer_and_inner_points](/uploads/db5444f46b39456064ae12210c08ccdf/Optics-circle-large-circles-cluster-blob3-outer_and_inner_points.png)
+
 ### Min Points ###
 
 The minpoints can reduce the amount of clusters. At the ovals this seemed to be extremely beneficial 
@@ -62,6 +71,17 @@ For the optics oval medium we know as well take a higher Minpoint number. The fi
 ![Optics-oval-medium-cluster](/uploads/df47f9187d6a906cec1218979f080c5f/Optics-oval-medium-cluster.png)
 
 When increasing the minpoints to much the result gets worse. In general we can assume this happens when you take more minpoints than are inside a specific shape. How many points are in a shape can only be defined by trail and error. 
+
+#### Min points three circles ####
+##### Medium Circle #####
+With steepness 0.02 and min points 30 the following reachability plot is created. 
+
+![Optics-circle-medium-blob3-reachability](/uploads/ad4670d510f7fc27f396a1b3734aed78/Optics-circle-medium-blob3-reachability.png)
+
+At 38 then only the yellow cluster appears and at 39 the blue and yellow appears again. Concluding from this we can say that everytime a new steepness cut is done, and this can be everytime different and in creasing the minpoints does not always decrease the amount of clusters. 
+At minpoints 40 the yellow cluster even changed from valley. 
+
+![Optics-circle-medium-blob3-reachability-2](/uploads/65b391e7a44746963353a412fd71ea1f/Optics-circle-medium-blob3-reachability-2.png)
 
 ##  Takeaways circle  ##
 
@@ -180,9 +200,9 @@ Increasing the Minpoints or lowering them makes the result worse.
 ## Circles ##
 
 ### Large circle ###
-At the settings of 0,33 for steepness and min points 15 everything is in one cluster. 
-At a steepness of 0,15 there is one circle separate from the other two.
-For a steepness of 0,11 there are three clusters are identified.
+At the settings of 0.33 for steepness and min points 15 everything is in one cluster. 
+At a steepness of 0.15 there is one circle separate from the other two.
+For a steepness of 0.11 there are three clusters are identified.
 
 ![Optics-circle-large-cluster-blob3](/uploads/a43b9c9811309fd9959e0bed8b72c7fa/Optics-circle-large-cluster-blob3.png)
 
