@@ -97,8 +97,8 @@ This result is partially correct, the ring is not detected anymore and points in
 ![ds5_p](/uploads/d27fc8bc8345e74dc1c5e3fa13f8631c/ds5_p.png)
 
 **Dataset Circle Large**
-We used value of minimum points as 25 instead of 10 to achieve better results because of more spacing at the boundary points which are considered as outliers.  Moreover, it was able to detect two different clusters
-![ds_circle_large25](/uploads/a1cf666708653ab5209fa9e737c926ac/ds_circle_large25.png)
+We used value of minimum points as 60 instead of 10 to achieve better results because of more spacing at the boundary points which are considered as outliers. For lower values, it detected 3 clusters.  Moreover, it was able to detect two different clusters
+![c_l](/uploads/a31e820d5547cc0557a0d85d0903a6d9/c_l.png)
 
 **Dataset Circle Medium**
 Again for this dataset, we used the value of minimum points 50 to achieve better results.It successfully identified two clusters with a couple of points as outliers.
