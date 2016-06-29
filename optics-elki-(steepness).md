@@ -83,6 +83,10 @@ At minpoints 40 the yellow cluster even changed from valley.
 
 ![Optics-circle-medium-blob3-reachability-2](/uploads/65b391e7a44746963353a412fd71ea1f/Optics-circle-medium-blob3-reachability-2.png)
 
+With a steepness of 0.01 and minpoints 100 we can find the following clusters
+
+![optic-blob3-medium-low-steepness](/uploads/80a7edd79b9481c709f95c8bdde84890/optic-blob3-medium-low-steepness.png)
+
 ##  Takeaways circle  ##
 
 * **An optimal steepness seems to lie between 0,07 and 0,17**
