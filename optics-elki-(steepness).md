@@ -21,7 +21,7 @@ By experimenting we found that it is not possible to make the clusters bigger, b
 
 ![Optics-circle-small-cluster](/uploads/181e84b5a835c124ec45de4ae6ba1b6f/Optics-circle-small-cluster.png)
 
-## SteepnessXi ## 
+## SteepnessXi## 
 
 A steepness approach
 The steepness we first still have to guess and we choose 0.33 for steepnessxi. This turned out to be everything included in one cluster. 
@@ -35,8 +35,6 @@ Since we know 0.33 is wrong we try lower and go for 0.20 this gives one cluster.
 Then we go lower and we find at steepness 0.17 two clusters. 
 
 At the higher steepness (0.99) still one cluster is found)
-
-
 
 So for an optimal result the steepness lies between 0.07 and 0.17
 
@@ -57,7 +55,7 @@ When we increased the minpoints to 40. Three perfect clusters where found. The s
 
 ![Optics-oval-large-perfect](/uploads/326d9b700f4c524f8c3ef7f9fed150c4/Optics-oval-large-perfect.png)
 
-For the optics oval medium we know as well take a higher Minpoint number. The first try will be Minpoints 40. Here we can see less smaller clusters and the first valley is completely one cluster, which is good.  Increasing the number of minpoints to 60 makes the cluster the bottom left and right merge, so we choose minpoints 50. Here there are however still some polishments There are some outer points clustered wrong in between the last two valleys (the points with highest epsilon) and the blue and orange cluster try to merge together. 
+For the optics oval medium we know as well take a higher Minpoint number. The first try will be Minpoints 40. Here we can see less smaller clusters and the first valley is completely one cluster, which is good.  Increasing the number of minpoints to 60 makes the cluster the bottom left and right merge, so we choose minpoints 50. Here there are however still some improvements. There are some outer points clustered wrong in between the last two valleys (the points with highest epsilon) and the blue and orange cluster try to merge together. 
 
 ![Optics-oval-medium-reachability2](/uploads/81a52a74f69a34fc832301f840af18dc/Optics-oval-medium-reachability2.png)
 
@@ -65,7 +63,17 @@ For the optics oval medium we know as well take a higher Minpoint number. The fi
 
 When increasing the minpoints to much the result gets worse. In general we can assume this happens when you take more minpoints than are inside a specific shape. How many points are in a shape can only be defined by trail and error. 
 
+##  Takeaways circle  ##
 
+* **An optimal steepness seems to lie between 0,07 and 0,17**
+* **The epsilon can be found quick with one look to the reachability points**
+* **When a cluster looks similar to a cluster seen before it is easier to find the other clusters**
+* **When circles overlap it is not possible to find the clusters again, but by optimizing the epsilon and steepness the core of the cluster can be found**
+
+##  Takeaways ovals ##
+* **when you try a low steepness like 0,02 you are likely to find many clusters**
+* **The optimal steepness for ovals  seems to lie  between 0,02 and 0,04, the steepness thus becomes more sensitive when using ovals and there is also no range for the steepness**
+* **The increasing of the minpoints can optimise the cluster results, this by decreasing the amount of clusters in the bigger cluster, however when chosen to big everything will become one and then noise.**
 
 ## Analysis step 1 (blob 2 circles/ovals)##
 
@@ -127,7 +135,7 @@ Here we see in the reachability plot that the steepness value does not catch all
 
 ![Optics-oval-large-cluster](/uploads/656e80e5e02709b6346224f3effd3bce/Optics-oval-large-cluster.png)
 
-When we try 0.05 the upper two clusters are blended together. So we need to optimise this, this can be achieved by increasing the min points. When we increased the minpoints to 40. Three perfect clusters where found. The strange thing here is that in the red cluster there is at the corner a blue point. If we look to the yellow cluster we also see two orange points. For us it is unclear how this is possible. 
+When we try 0.05 the upper two clusters are blended together. So we need to optimize this, this can be achieved by increasing the min points. When we increased the minpoints to 40. Three perfect clusters where found. The strange thing here is that in the red cluster there is at the corner a blue point. If we look to the yellow cluster we also see two orange points. For us it is unclear how this is possible. 
 
 ![Optics-oval-large-perfect](/uploads/326d9b700f4c524f8c3ef7f9fed150c4/Optics-oval-large-perfect.png)
 
@@ -137,7 +145,7 @@ To test the ovals we now know some results from the last oval test and we can us
 
 ![Optics-oval-medium-reachability](/uploads/4091724f52db476b4ad43e410ad6ca05/Optics-oval-medium-reachability.png)
 
-We know take a higher Minpoint number. The first try will be Minpoints 40. Here we can see less smaller clusters and the first valley is completely one cluster, which is good.  Increasing the number of minpoints to 60 makes the cluster the bottom left and right merge, so we choose minpoints 50. Here there are however still some polishments There are some outer points clustered wrong in between the last two valleys (the points with highest epsilon) and the blue and orange cluster try to merge together. 
+We know take a higher Minpoint number. The first try will be Minpoints 40. Here we can see less smaller clusters and the first valley is completely one cluster, which is good.  Increasing the number of Minpoints to 60 makes the cluster the bottom left and right merge, so we choose minpoints 50. Here there are however still some things to improve. There are some outer points clustered wrong in between the last two valleys (the points with highest epsilon) and the blue and orange cluster try to merge together. 
 
 ![Optics-oval-medium-reachability2](/uploads/81a52a74f69a34fc832301f840af18dc/Optics-oval-medium-reachability2.png)
 
@@ -147,7 +155,6 @@ Changing the epsilon adds some noise, but it doesn't improve the results much.  
 
 ![Optics-oval-medium-cluster2](/uploads/497c3e92f9388a49bbe80dc50704fee0/Optics-oval-medium-cluster2.png)
 
-
 ### Oval small###
 
 For the oval small we start with the settings 0,04 steepness, epsilon 0,5 and minpoints 15. This produces the one cluster with a lot of smaller clusters inside, so we take a lower steepness of 0,03. This produces the same result. 
@@ -155,15 +162,15 @@ The best oval small seems to be gained for a steepness of 0,02.
 
 ![Optics-oval-small](/uploads/ecb721bf9c05a4560b73680990730579/Optics-oval-small.png)
 
-When the amount of minpoints here is increased the result doesn't improve. There are some bigger clusters found, but at 30 min points most still have smaller clusters in them. Making it to 40 let's one cluster dissappear. With 36 minpoints as well, so the best result here seems to be 35 min points. 
+When the amount of minpoints here is increased the result doesn't improve. There are some bigger clusters found, but at 30 min points most still have smaller clusters in them. Making it to 40 let's one cluster disappear. With 36 Minpoints as well, so the best result here seems to be 35 min points. 
 
-With a steepness of 0,01 and an amount of 50 minpoints to reduce the amount of clusters there also seems to be a good result. 
+With a steepness of 0.01 and an amount of 50 Minpoints to reduce the amount of clusters there also seems to be a good result. 
 
 ![Optics-oval-small-cluster001](/uploads/f04b1e1363b4e361eca7954215576458/Optics-oval-small-cluster001.png)
 
-Increasing the minpoints or lowering them makes the result worse. 
+Increasing the Minpoints or lowering them makes the result worse. 
  
-##  Takeaways ovals  ##
+##  Takeaways ovals ##
 * **when you try a low steepness like 0,02 you are likely to find many clusters**
 * **The optimal steepness for ovals  seems to lie  between 0,02 and 0,04, the steepness thus becomes more sensitive when using ovals and there is also no range for the steepness**
 * **The increasing of the minpoints can optimise the cluster results, this by decreasing the amount of clusters in the bigger cluster, however when chosen to big everything will become one and then noise.**
