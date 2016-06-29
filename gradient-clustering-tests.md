@@ -25,9 +25,9 @@ The second one(MinPts = 5) contains a lot of small valleys and the algorithm det
 
 If you chose a small value to Epsilon we risk that a lot of points of the dataset would have infinite reachability distance(not reachable) and the gradient clustering gives a bad result in this case.
 
-![ovallarge30min10eps120angle](/uploads/3b23f37f8ab2e82aa8c7113bb5dbc6c5/ovallarge30min10eps120angle.png)
-![ovallarge30min100eps120angle](/uploads/ee538190ef451fac91da2cf428e5d990/ovallarge30min100eps120angle.png)
-![ovallarge30min06eps120angle](/uploads/cf62c2d6172d473ccfcedde675885680/ovallarge30min06eps120angle.png)
+![ovallarg06](/uploads/52a224a57b46482ef8fef6e392c3623c/ovallarg06.png)
+![ovallarg10](/uploads/8ec806df209286611d2b68cc845c30d8/ovallarg10.png)
+![ovallarg100](/uploads/89643609b3da9466b4ddf329f6cc2d4b/ovallarg100.png)
 
 ## W(width)
 **Reminder:** W is the width between to adjacent point in the reachability plot. 
@@ -49,11 +49,11 @@ If you chose a small value to Epsilon we risk that a lot of points of the datase
 
 By choosing a small value for w(0.025) we arrived to minimize the sensitivity of the algorithm in regard of the change of the angle value but still the angle plays a major role in the end result of the clustering
 
-![circle3large120angle](/uploads/8226bd6e817024de8183cf88da30167e/circle3large120angle.png)
+![circle3large120angle](/uploads/30ad21e92d15532339ebaf5aac1aa3d5/circle3large120angle.png)
 **W = 0.025, MinPts = 80, Epsilon = 10, Angle = 120**
-![circle3large130angle](/uploads/8310f720845af88e05bb5064304757ad/circle3large130angle.png)
+![circle3large130angle](/uploads/0ec2cf386236c970099a492623bb2af2/circle3large130angle.png)
 **W = 0.025, MinPts = 80, Epsilon = 10, Angle = 130**
-![circle3large150](/uploads/6109346d49a0cb9beba65dfa04966827/circle3large150.png)
+![circle3large150angle](/uploads/3b638fd224c0bdd2c548fa29d693baa9/circle3large150angle.png)
 **W = 0.025, MinPts = 80, Epsilon = 10, Angle = 150**
-![cirlce3large175](/uploads/41a761115e5e8086545cd6e163d82ece/cirlce3large175.png) 
+![circle3large175angle](/uploads/90920e52cce78f091ac8c30ddc38d281/circle3large175angle.png)
 **W = 0.025, MinPts = 80, Epsilon = 10, Angle = 175**
