@@ -77,9 +77,8 @@ All the 3 clusters are detected correctly with only two points as outliers, see 
 
 **Dataset 1**
 
-Optics produces two clusters, this is because some of the outer noise points are connected to the clusters itself, which is wrong.
-![ds_1](/uploads/ea332ab6bf8b30024f00436a219b61a2/ds_1.png)
-
+The value of minimum points used is 7 to get the optimal output. It produces two clusters, and this is because some of the outer noise points are connected to the clusters itself, which is not totally correct.
+![ds1](/uploads/d49e8102fb76f8a50d6c02d021ec9789/ds1.png)   
 **Dataset 2**
 
 It identifies 3 clusters which are correct but some points of the left eye as considered as noise due to comparatively wide spacing between them. 
