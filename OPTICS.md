@@ -147,6 +147,7 @@ We used  19 as the value of minimum points to achieve better clusters and detect
 ### Take aways ###
 - If the clusters are widely spaced apart compared to the spacing of points within the cluster than normally higher value of minium points gives better results 
 - If the spacing between the clusters are not wide enough then value of minimum points should not be too high nor too low, between 15 and 25 works most of the time
+- If we use a greater value of min points then the total number of detected clusters decrease
 
 ### References ###
 
