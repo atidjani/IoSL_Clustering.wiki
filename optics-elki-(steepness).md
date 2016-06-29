@@ -87,6 +87,16 @@ With a steepness of 0.01 and minpoints 100 we can find the following clusters
 
 ![optic-blob3-medium-low-steepness](/uploads/80a7edd79b9481c709f95c8bdde84890/optic-blob3-medium-low-steepness.png)
 
+With the small oval at steepness 0.09 the first small cluster is detected. 
+At 0.06 more clusters are detected.  The increasing of min points so far does not seem to help by doing this only the amount of clusters reduces. 
+
+![Optics-oval-blob3-small](/uploads/ce921ca8905bd38b69f3d26cf47bc75d/Optics-oval-blob3-small.png)
+
+At 0.02 with a amount of min points of 35 the best two big clusters seen here above can be visualized. At a min points of 70 three bigger clusters appear with their other three clusters in it. 
+
+![Optics-oval-blob3-small-2](/uploads/9cf34b03993595668020dc01734eb595/Optics-oval-blob3-small-2.png)
+
+
 ##  Takeaways circle  ##
 
 * **An optimal steepness seems to lie between 0,07 and 0,17**
