@@ -239,7 +239,7 @@ Setting the similarity between points to 0 if the distance is higher than a give
 
 #### Influence of the stop criteria ####
 
-As can be seen in the following examples changing the Stop criteria doesn't change or improve the quality of the clustering. 
+As can be seen in the following examples sometimes, changing the Stop criteria doesn't change or improve the quality of the clustering. 
 
 0.01
 ![circle0.01](/uploads/d23fe2fe9acbf99cdd0a6c922c8699bd/circle0.01.png)
@@ -272,6 +272,23 @@ As can be seen in the following examples changing the Stop criteria doesn't chan
 
 ![large_0.00001](/uploads/535d5f3b32d3a63742f28e797d9986cb/large_0.00001.png) 
 
+Sometimes, it can increase the quality of the clustering
+
+0.01
+
+![0.01](/uploads/db4dcdc639a07299b99b84c6afef075c/0.01.png)
+
+0.001
+
+![0.001](/uploads/4cc16ccbe3953992bf4466df4a002611/0.001.png)
+
+0.0001
+
+![0.0001](/uploads/f8df633655e214a44047d3a0e22a2afc/0.0001.png)
+
+0.00001
+
+![0.00001](/uploads/2589e29298f1b03c638d7a551f698ed6/0.00001.png)
 
 However in some cases, decreasing the stopping criteria can lead to a complete wrong clustering.
 
@@ -290,6 +307,15 @@ However in some cases, decreasing the stopping criteria can lead to a complete w
 0.00001 - This generates >= 30 different clusters
 
 ![0.00001](/uploads/9252d56a1d6c8bc3b5698a37566f144c/0.00001.png)
+
+### Complex Datasets ###
+
+`0.txt` -> Works fine with K = 7, Stop 0.001
+`1.txt` -> Works fine with K = 7, Stop 0.001
+`2.txt` -> Works fine with K = 7, Stop 0.001
+`3.txt` -> Doesn't work fine with K = 7, Stop 0.001 (Can be fixed by setting the K to 8 or Stopping to 0.0001)
+`4.txt` ->  Works fine with K = 7, Stop 0.001
+`5.txt` -> Works fine with K = 7, Stop 0.001
 
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
