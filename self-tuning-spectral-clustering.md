@@ -272,7 +272,9 @@ As can be seen in the following examples changing the Stop criteria doesn't chan
 
 ![large_0.00001](/uploads/535d5f3b32d3a63742f28e797d9986cb/large_0.00001.png) 
 
+
 However in some cases, decreasing the stopping criteria can lead to a complete wrong clustering.
+
 0.01
 
 ![0.01](/uploads/71841d14f7ff73ddc94b8b198c766829/0.01.png)
@@ -284,6 +286,10 @@ However in some cases, decreasing the stopping criteria can lead to a complete w
 0.0001 - This generates 17 different clusters
 
 ![0.0001](/uploads/690d6379116547226980e4a023d7dd4c/0.0001.png)
+
+0.00001 - This generates >= 30 different clusters
+
+![0.00001](/uploads/9252d56a1d6c8bc3b5698a37566f144c/0.00001.png)
 
 ## References ##
 \[1\]: [Zelnik-Manor, Lihi, and Pietro Perona https://www.facebook.com/googlecz/videos/1170229826344915/?pnref=story. "Self-tuning spectral clustering." Advances in neural information processing systems. 2004.](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/blob/a3035d525fbfb3ceef56b1f372b20600d8ad5df1/Papers/SelfTuningClustering.pdf)
