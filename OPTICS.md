@@ -88,7 +88,7 @@ The values of min points between 9 and 18 produced somehow similar results. For 
 ![ds3](/uploads/63f0c3cb51b6c6eeecdbf834c0a0fc0c/ds3.png)  
 **Dataset 4**
 
-It produced similar output for values of clusters between 10 and 30. One points 
+It produced similar output for values of clusters between 10 and 30. One or two points of each cluster is considered as noise. For values higher than 30, there are no noise points but one point of any cluster is becomes part of the another cluster
 ![ds4_p](/uploads/1c4d0d1bdc358af219add9d4a7242970/ds4_p.png)
 
 **Dataset 5**
