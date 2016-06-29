@@ -155,7 +155,7 @@ To test the ovals we first take the settings from the previous circle test. Here
 
 ![Optics-circle-large-reachability](/uploads/a5cc9210ea3389dfa271c302ecf42636/Optics-circle-large-reachability.png)
 
-Here we see in the reachability plot that the steepness value does not catch all the clusters. So we try a different steepness value of 0,04, here we detect many clusters and we detect the three big shapes of clusters. 
+Here we see in the reachability plot that the steepness value does not catch all the clusters. So we try a different steepness value of 0.04, here we detect many clusters and we detect the three big shapes of clusters. 
 
 ![Optics-oval-large-cluster](/uploads/656e80e5e02709b6346224f3effd3bce/Optics-oval-large-cluster.png)
 
@@ -165,6 +165,9 @@ When we try 0.05 the upper two clusters are blended together. So we need to opti
 
 ### Ovals medium###
 
+For the ovals medium we again started with 0.04 and we could detect  the two perfect shapes. 
+
+![optics-blob2-medium-oval](/uploads/896e14e765c786f803d37796c7008350/optics-blob2-medium-oval.png)
 
 ### Oval small###
 
