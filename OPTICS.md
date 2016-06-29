@@ -93,7 +93,7 @@ It produced similar output for values of clusters between 10 and 30. One or two 
 
 **Dataset 5**
 
-This result is partially correct, the ring is not detected anymore and points in the outer ring are part of the two inner clusters as well. Reducing the value of minimum point lower the total number of two clusters points in the outer ring.
+This result is partially correct, the ring is not detected anymore and points in the outer ring are part of the two inner clusters as well. Reducing the value of minimum point lower the total number of two clusters points in the outer ring. For larger value of min. points then outer rings points were added to one inner cluster or the other.
 ![ds5_p](/uploads/d27fc8bc8345e74dc1c5e3fa13f8631c/ds5_p.png)
 
 **Dataset Circle Large**
