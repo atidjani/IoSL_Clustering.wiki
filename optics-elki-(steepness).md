@@ -227,7 +227,8 @@ At 0.02 more small clusters appear. When then increasing the min points to 30 al
 
 ## Takeaway circles ##
 
-* ** In a small circle no good results are detected. Only the core can be detected by elki at a very low steepness and a low minpoints. This depends on the size on the cluster, but in our case with a size of 70 for a circle the minpoints where put at 20. **
+* ** In a small circle no good results are detected. Only the core can be detected by elki at a very low steepness and a low minpoints. This depends on the size on the cluster, but in our case with a size of 70 for a circle the minpoints where put at 20.**
+* **The min points can influence the circles found, but a strange thing here is that a cluster detected can also change from valley, this is something that we before did not expect.**
 
 ## Ovals ##
 
