@@ -25,9 +25,16 @@ The second one(MinPts = 5) contains a lot of small valleys and the algorithm det
 
 If you chose a small value to Epsilon we risk that a lot of points of the dataset would have infinite reachability distance(not reachable) and the gradient clustering gives a bad result in this case.
 
-![ovallarg06](/uploads/52a224a57b46482ef8fef6e392c3623c/ovallarg06.png)
-![ovallarg10](/uploads/8ec806df209286611d2b68cc845c30d8/ovallarg10.png)
 ![ovallarg100](/uploads/89643609b3da9466b4ddf329f6cc2d4b/ovallarg100.png)
+**Epsilon = 100**
+![ovallarg10](/uploads/8ec806df209286611d2b68cc845c30d8/ovallarg10.png)
+**Epsilon = 10**
+![ovallarg06](/uploads/52a224a57b46482ef8fef6e392c3623c/ovallarg06.png)
+**Epsilon = 0.6**
+In this example, choosing the value of Epsilon lower than 0.6 would degrade the quality of the reachability plot and in case of Epsilon = 0.5, more then 50% of the dataset are unreachable points(infinite reachability distance)
+The gradient clustering algorithm fails in this case because it's not possible to calculate the Inflexion Index for points with infinite reachability distances. Not to mention that it uses a hierarchical approach to cluster the dataset which would not be possible in this case because the reachability plot is not continuous anymore.
+![ovallarge05](/uploads/3d0b7af8425a501386737ab201949b9e/ovallarge05.png)
+**Epsilon = 0.5**
 
 ## W(width)
 **Reminder:** W is the width between to adjacent point in the reachability plot. 
