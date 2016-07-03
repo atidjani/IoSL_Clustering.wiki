@@ -12,12 +12,31 @@ The first group of datasets contains two oval clusters with different distances 
 ![ovallarge15_120](/uploads/16a3b7ed236eea9a6d1780d86ac3e121/ovallarge15_120.png)
 **MinPts=15, Angle=120**
 
-The first group of datasets contains two circular clusters with different distances between them(small, medium and large).
+The second group of datasets contains two circular clusters with different distances between them(small, medium and large).
 
 ![circlesmall30_150](/uploads/0a63e9fa3ef336b8b2922eee9488f921/circlesmall30_150.png)
 **MinPts=30, Angle=150**
 ![circlemedium15_130](/uploads/06c11501d91290328cba99e58b6df805/circlemedium15_130.png)
 **MinPts=15, Angle=130**
 ![circlelarge15_120](/uploads/46bdd82a703d355ba67df6b667ef6871/circlelarge15_120.png)
-**MinPts=15, Angle=1120**
+**MinPts=15, Angle=120**
+
+The third group of datasets contain three oval clusters with different distances between them(small, medium and large).
+
+![oval3small50_150](/uploads/fcff3c55f23796a1523fffc3598d2128/oval3small50_150.png)
+**MinPts=50, Angle=150**
+![oval3medium30_130](/uploads/d1d578e91b02c3524d14d5fb913298b7/oval3medium30_130.png)
+**MinPts=30, Angle=130**
+![oval3large15_120](/uploads/22c3a230e56da21cc25a174826eee453/oval3large15_120.png)
+**MinPts=15, Angle=120**
+
+The fourth group of datasets contain three circular clusters with different distances between them(small, medium and large).
+
+![circle3small30_145](/uploads/61e3408eee5425e7db343033f3ba456b/circle3small30_145.png)
+**MinPts=30, Angle=145**
+![circle3medium30_145](/uploads/cfc834df4b8faccf67877e56596115e2/circle3medium30_145.png)
+**MinPts=30, Angle=145**
+![circle3large15_130](/uploads/df30957738f722e5ed0fb842404e4f68/circle3large15_130.png)
+**MinPts=15, Angle=130**
+
 
