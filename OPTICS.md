@@ -79,7 +79,7 @@ When minimum number of points are 6
 
 **Dataset 1**
 
-The value of minimum points used is 7 to get the optimal output. It produces two clusters, and this is because some of the outer noise points are connected to the clusters itself, which is not totally correct.
+The value of minimum points used is 7 to get the optimal output, value as 6 also resulted in similar output. It produces two clusters, and this is because some of the outer noise points are connected to the clusters itself, which is not totally correct.
 ![ds1](/uploads/d49e8102fb76f8a50d6c02d021ec9789/ds1.png)   
 **Dataset 2**
 
@@ -91,12 +91,12 @@ The values of min points between 9 and 18 produced somehow similar results. For 
 ![ds3](/uploads/63f0c3cb51b6c6eeecdbf834c0a0fc0c/ds3.png)  
 **Dataset 4**
 
-It produced similar output for values of clusters between 10 and 30. One or two points of each cluster is considered as noise. For values higher than 30, there are no noise points but one point of any cluster is becomes part of the another cluster
+It produced similar output for values of clusters between 10 and 35. One or two points of each cluster is considered as noise. For values higher than 30, there are no noise points but one point of any cluster is becomes part of the another cluster
 ![ds4_p](/uploads/1c4d0d1bdc358af219add9d4a7242970/ds4_p.png)
 
 **Dataset 5**
 
-This result is partially correct, the ring is not detected anymore and points in the outer ring are part of the two inner clusters as well. Reducing the value of minimum point lower the total number of two clusters points in the outer ring. For larger value of min. points then outer rings points were added to one inner cluster or the other.
+This result is partially correct, the ring is not detected anymore and points in the outer ring are part of the two inner clusters as well. Value of minimum points in the current graph is 10. Decreasing its value reduces the total number of two clusters points in the outer ring. For larger value of min. points then outer rings points were added to one inner cluster or the other.
 ![ds5_p](/uploads/d27fc8bc8345e74dc1c5e3fa13f8631c/ds5_p.png)
 
 **Dataset Circle Large**
@@ -110,6 +110,9 @@ Again for this dataset, we used the value of minimum points 50 to achieve better
 **Dataset Circle Small**
 It detects two different clusters with numerous points as outliers, which are distant from the cluster boundary. Changing the value of minimum points did not change the output much.
 ![ds_circle_small](/uploads/15c354e2c3a0956354d0a5058f23c4bf/ds_circle_small.png)
+When minimum number of points are 6
+
+When minimum number of points are 60
 
 **Dataset Oval Large**
 Again for this data points, it identifies two unique clusters with several points as outliers, which are farther from the cluster boundary. Despite, increasing the value of minimum points did not give us the optimal results.
