@@ -143,11 +143,11 @@ When minimum number of points is set to 60
 
 **Dataset Circle Small**
 It detects two different clusters with numerous points as outliers, which are distant from the cluster boundary and value of min point used is 48. Changing the value of minimum points did not change the output much.
-![c_s_3_10](/uploads/0b1b02b2e78fe0ee82dad3dcda6dc14d/c_s_3_10.png)
+![c_s_48](/uploads/06eac2f438ba298c449c2b4dbf6cc58b/c_s_48.png)
 When minimum number of points is set to 5, there are few sub-cluster and more outliers as well
-![c_s_3_5](/uploads/922c95634ef00f2fa6ee2907073e30b8/c_s_3_5.png)
+![c_s_5](/uploads/fe1befd20fe86d138bb0a18817ae8902/c_s_5.png)
 When minimum number of points are 30, there are no sub-clusters but few outliers
-![c_s_3_30](/uploads/8d18e03c4ee99692dfbc6d7c913ecf56/c_s_3_30.png)
+![c_s_80](/uploads/19bef3405f9d5f3b5fb4b792670d3255/c_s_80.png)
 
 **Dataset Oval Large**
 Again for this data points, it identifies two unique clusters with several points as outliers, which are farther from the cluster boundary. Despite, increasing the value of minimum points did not give us the optimal results.
