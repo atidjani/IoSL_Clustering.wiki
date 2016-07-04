@@ -74,49 +74,89 @@ Threshold: 75
 
 Optimal results were observed  when we tried minimum points value between 13 and 17. For the given output graph, the value used was 13. All the 3 clusters are detected correctly, moreover one point of the outer most cluster is considered part of the middle cluster.  For lower min. points value, the total number of clusters were increased and for higher values, the total number of clusters were decreased
 ![ds0](/uploads/9a93eba47526bcab62fe5407d356f6b4/ds0.png) 
-When minimum number of points are 6
-
+When minimum number of points is set to 6, then more sub-clusters are observed
+![ds0_6](/uploads/1d89754d8163a534f55b4f05dfed7da7/ds0_6.png)
+When minimum number of points is set to 30, then two outer clusters are taken as one cluster
+![ds0_30](/uploads/e2bd0325717ecc2844dc8886a9521175/ds0_30.png)
 
 **Dataset 1**
 
 The value of minimum points used is 7 to get the optimal output, value as 6 also resulted in similar output. It produces two clusters, and this is because some of the outer noise points are connected to the clusters itself, which is not totally correct.
 ![ds1](/uploads/d49e8102fb76f8a50d6c02d021ec9789/ds1.png)   
+When minimum number of points is set to 6
+![ds1_6](/uploads/2ae72af2c6834787acba91505993d9b6/ds1_6.png)
+When minimum number of points is set to 20,
+![ds1_20](/uploads/639056f3a72f33a804d4e353e34a2e3f/ds1_20.png)
+
 **Dataset 2**
 
 Value of minimum points is fine tuned to 20 for best results. It identifies 3 clusters and one point of the outer smiley is part of the two individual eyes .  For lower min. points value, the left shaped cluster was split into two clusters, which is not correct.
 ![ds2](/uploads/e3ccff42dd16e58b9bd40a94b8a7e86d/ds2.png)  
+When minimum number of points is set to 6, then there are 5 sub-clusters
+![ds2_5](/uploads/d0b1b908491877708a8edb029ba135c5/ds2_5.png)
+When minimum number of points is set to 30,  then few points of the smiley shape are part of the right eye shape cluster
+![ds2_30](/uploads/c410752da7f755af2f87a429989bfe26/ds2_30.png)
+
 **Dataset 3**
 
-The values of min points between 9 and 18 produced somehow similar results. For the given output graph, value used was The four clusters are detected but with some points supposedly outliers are also part of the clusters themselves . 
+The values of min points between 9 and 18 produced somehow similar results. For the given output graph, value used was The four clusters are detected but with some points supposedly outliers are also part of the clusters themselves. 
 ![ds3](/uploads/63f0c3cb51b6c6eeecdbf834c0a0fc0c/ds3.png)  
+
+When minimum number of points is set to 6, then there are 6 sub-clusters
+![ds3_5](/uploads/f5ab3861f6b3b63546e2796eb93b709d/ds3_5.png)
+When minimum number of points is set to 30,
+![ds3_30](/uploads/352f8caff75271e8563e3646b9980d1a/ds3_30.png)
+
 **Dataset 4**
 
 It produced similar output for values of clusters between 10 and 35. One or two points of each cluster is considered as noise. For values higher than 30, there are no noise points but one point of any cluster is becomes part of the another cluster
 ![ds4_p](/uploads/1c4d0d1bdc358af219add9d4a7242970/ds4_p.png)
+When minimum number of points is set to 5
+![ds4_5](/uploads/aa1c7b6a97972938e6348fca5004860e/ds4_5.png)
+When minimum number of points is set to 40
+![ds4_40](/uploads/96b19da6b8a145830bf3a7d6d7ab5144/ds4_40.png)
 
 **Dataset 5**
 
 This result is partially correct, the ring is not detected anymore and points in the outer ring are part of the two inner clusters as well. Value of minimum points in the current graph is 10. Decreasing its value reduces the total number of two clusters points in the outer ring. For larger value of min. points then outer rings points were added to one inner cluster or the other.
 ![ds5_p](/uploads/d27fc8bc8345e74dc1c5e3fa13f8631c/ds5_p.png)
+When minimum number of points is set to 5
+![ds5_5](/uploads/399ac0da169c79b5bd5a93e10344175a/ds5_5.png)
+When minimum number of points is set to 30
+![ds5_30](/uploads/f1047c2e127e21a7540171e689c49984/ds5_30.png)
 
 **Dataset Circle Large**
 We used value of minimum points as 60 instead of 10 to achieve better results because of more spacing at the boundary points which are considered as outliers. For lower values, it detected 3 clusters.  Moreover, it was able to detect two different clusters
-![c_l](/uploads/a31e820d5547cc0557a0d85d0903a6d9/c_l.png)
+![c_l_3_50](/uploads/ff3b8cb6c4e185e6e19193c57bb0e280/c_l_3_50.png)
+When minimum number of points is set to 5
+![c_l_5](/uploads/e96bde42765016571b45e4c7ef378076/c_l_5.png)
+When minimum number of points is set to 70
+![c_l_70](/uploads/999f057b8abb1e77c55c3d3520ec8040/c_l_70.png)
 
 **Dataset Circle Medium**
 Again for this dataset, we used the value of minimum points 50 to achieve better results.It successfully identified two clusters with a couple of points as outliers.
 ![ds_circle_medium_50](/uploads/a4f4556ef5d2484cecc9ed4584987d78/ds_circle_medium_50.png)
+When minimum number of points is set to 5
+![c_m_5](/uploads/f9fb8e9f4e3704acb7129a0a83fd27fe/c_m_5.png)
+When minimum number of points is set to 60
+![c_m_60](/uploads/d81bf6ffc84ddd0b1a2bf7d66489c950/c_m_60.png)
+
 
 **Dataset Circle Small**
-It detects two different clusters with numerous points as outliers, which are distant from the cluster boundary. Changing the value of minimum points did not change the output much.
-![ds_circle_small](/uploads/15c354e2c3a0956354d0a5058f23c4bf/ds_circle_small.png)
-When minimum number of points are 6
-
-When minimum number of points are 60
+It detects two different clusters with numerous points as outliers, which are distant from the cluster boundary and value of min point used is 48. Changing the value of minimum points did not change the output much.
+![c_s_48](/uploads/d6f5c1c71c6f5a906cc3058c7006d74b/c_s_48.png)
+When minimum number of points is set to 5
+![c_s_5](/uploads/646e98019a1904394cf44790c16d1dc5/c_s_5.png)
+When minimum number of points are 80
+![c_s_80](/uploads/7ba2a14a1b01e42e6a4479af154d06b6/c_s_80.png)
 
 **Dataset Oval Large**
 Again for this data points, it identifies two unique clusters with several points as outliers, which are farther from the cluster boundary. Despite, increasing the value of minimum points did not give us the optimal results.
 ![ds_oval_large](/uploads/8ad141fde6b7d34dbf566117e2688387/ds_oval_large.png)
+When minimum number of points is set to 5
+![o_l_5](/uploads/cb7acdcd8ff71a228dbe06692476dd6f/o_l_5.png)
+When minimum number of points is set to 5
+![o_l_60](/uploads/631908cce17be0f886ef2a7cb0f790f5/o_l_60.png)
 
 **Dataset Oval Medium**
 This dataset also gave a similar output plot as the oval large data set with numerous points as outliers near the boundary of identified clusters.
