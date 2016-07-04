@@ -73,7 +73,10 @@ Threshold: 75
 **Dataset 0**
 
 Optimal results were observed  when we tried minimum points value between 13 and 17. For the given output graph, the value used was 13. All the 3 clusters are detected correctly, moreover one point of the outer most cluster is considered part of the middle cluster.  For lower min. points value, the total number of clusters were increased and for higher values, the total number of clusters were decreased
-![ds0](/uploads/9a93eba47526bcab62fe5407d356f6b4/ds0.png)   
+![ds0](/uploads/9a93eba47526bcab62fe5407d356f6b4/ds0.png) 
+When minimum number of points are 6
+
+
 **Dataset 1**
 
 The value of minimum points used is 7 to get the optimal output. It produces two clusters, and this is because some of the outer noise points are connected to the clusters itself, which is not totally correct.
