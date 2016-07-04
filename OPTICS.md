@@ -191,11 +191,11 @@ When minimum number of points is set to 60
 ![c_m_3_60](/uploads/3898492cfb937c87fd9ad7fdcad96165/c_m_3_60.png)
 
 **Dataset Circle Small**
-Minimum points is set to 48 and it resulted in good output by detecting 3 clusters. 
+Minimum points is set to 10 and it resulted in good output by detecting 3 clusters. 
 ![c_s_48](/uploads/905bd1f0815512b4a595faefc3007731/c_s_48.png)
-When minimum number of points is set to 5
+When minimum number of points is set to 5, many sub-clusters appeared
 ![c_s_5](/uploads/34e1703307042cd7b701ad42d39cf036/c_s_5.png)
-When minimum number of points is set to 80
+When minimum number of points is set to 80, there is one less cluster
 ![c_s_80](/uploads/74589ae999a1a6a835557fbd8c662f95/c_s_80.png)
 
 **Dataset Oval Large**
@@ -209,7 +209,7 @@ When minimum number of points is set to 70
 **Dataset Oval Medium**
 It has a similar output as the previous dataset but this time we used value of min. points as 25. Moreover, it is still able to detect 3 clusters for values of it up till 50.
 ![o_m_3_29](/uploads/d568b0f4545ebe524e786135678da5cc/o_m_3_29.png)
-When minimum number of points is set to 5
+When minimum number of points is set to 5, there are few sub-clusters
 ![o_m_3_5](/uploads/510d419cf5983952f4076548d1c28b6f/o_m_3_5.png)
 When minimum number of points is set to 70
 ![o_m_3_70](/uploads/9fe233e40bc550dbf834dc71dbe3e9c5/o_m_3_70.png)
@@ -217,7 +217,7 @@ When minimum number of points is set to 70
 **Dataset Oval Small**
 We used  19 as the value of minimum points to achieve better clusters and detects 3 correct clusters. It identifies one less cluster for values of min. points beyond 31
 ![o_s_3_19](/uploads/933f4a4715fefaba3edcb8fcd35b3185/o_s_3_19.png)
-When minimum number of points is set to 5
+When minimum number of points is set to 5, there are few sub-clusters
 ![o_s_3_5](/uploads/c561bd8f828c72e0996f230c125e2b94/o_s_3_5.png)
 When minimum number of points is set to 50
 ![o_s_3_50](/uploads/58ccd9edecff85fcf1e38bfea65ded45/o_s_3_50.png)
