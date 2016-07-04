@@ -199,9 +199,9 @@ When minimum number of points is set to 80, there is one less cluster
 ![c_s_3_30](/uploads/4092967a388eb89304051ee0ff3b30dc/c_s_3_30.png)
 
 **Dataset Oval Large**
-It detected 3 clusters and slightly better results when we used value of min. points as 25. Furthermore, it stills detects 3 clusters even if we increase its value up till 50 
+It detected 3 clusters and slightly better results when we used value of min. points as 25. Furthermore, it stills detects 3 clusters even if we increase its value to 70 
 ![o_l_3_25](/uploads/caa69805271ddbd503801e668520e77e/o_l_3_25.png)
-When minimum number of points is set to 5
+When minimum number of points is set to 5, again we have more sub-clusters
 ![o_l_3_5](/uploads/994a9d9370cae1cfa9d28f321caf23d9/o_l_3_5.png)
 When minimum number of points is set to 70
 ![o_l_3_70](/uploads/0ab24132ebd8e8019ca5fe4e76e8f955/o_l_3_70.png)
@@ -211,15 +211,15 @@ It has a similar output as the previous dataset but this time we used value of m
 ![o_m_3_29](/uploads/d568b0f4545ebe524e786135678da5cc/o_m_3_29.png)
 When minimum number of points is set to 5, there are few sub-clusters
 ![o_m_3_5](/uploads/510d419cf5983952f4076548d1c28b6f/o_m_3_5.png)
-When minimum number of points is set to 70
+When minimum number of points is set to 70, it still detects 3 clusters with few points as outliers
 ![o_m_3_70](/uploads/9fe233e40bc550dbf834dc71dbe3e9c5/o_m_3_70.png)
 
 **Dataset Oval Small**
 We used  19 as the value of minimum points to achieve better clusters and detects 3 correct clusters. It identifies one less cluster for values of min. points beyond 31
 ![o_s_3_19](/uploads/933f4a4715fefaba3edcb8fcd35b3185/o_s_3_19.png)
-When minimum number of points is set to 5, there are few sub-clusters
+When minimum number of points is set to 5, there are few sub-clusters within the 3 primary clusters
 ![o_s_3_5](/uploads/c561bd8f828c72e0996f230c125e2b94/o_s_3_5.png)
-When minimum number of points is set to 50
+When minimum number of points is set to 50, then the 3 clusters are merged to one and there are also numerous outliers
 ![o_s_3_50](/uploads/58ccd9edecff85fcf1e38bfea65ded45/o_s_3_50.png)
 
 ### Take aways ###
