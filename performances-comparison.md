@@ -9,4 +9,4 @@ All the tests have been run on a DigitalOcean Machine  [Get the specifications o
 #### STSC and Max # Clusters ####
 The first experiment regards the performances of Self-Tuning Spectral Clustering with different dataset sizes and different values for the max number of clusters
 
-[STSC_Performances.pdf](/uploads/a06c72b4cc2e4625433dc5e8e85f222d/STSC_Performances.pdf)
+![STSC_MaxClusterPerformances](/uploads/3127b726d2e215690457ec34d6da79c6/STSC_MaxClusterPerformances.png)
