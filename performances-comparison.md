@@ -16,6 +16,8 @@ As expected, the computation time increases when the size of the dataset grows. 
 
 ### OPTICS ###
 
+#### R ####
+
 In the first test we can see the performances of the algorithm on  datasets of different sizes with different values of minPts. 
 
 ![RPerformances_minPts](/uploads/4270590cfb713163e2c052841aa9c23e/RPerformances_minPts.png)
