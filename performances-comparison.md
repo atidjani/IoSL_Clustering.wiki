@@ -32,5 +32,12 @@ The second test analyzes the performances with different values of eps. If fails
 
 (eps: GREEN: 0.1, BLUE: 0.5, RED: 1, YELLOW: 5)
 
+#### Python ####
+
+Min Points
+
+![Python_eps](/uploads/5b31787f7d59284b7ed401bc43bb69f2/Python_eps.png)
+
+(minPts: GREEN: 5, BLUE: 10, RED: 20, YELLOW: 30)
 ### Notes ###
 * If compared with STSC, OPTICS has lower computational time. However, it takes a lot of time (don't how much) to compute with datasets bigger or equals to 2000 points.
