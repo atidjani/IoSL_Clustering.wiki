@@ -1,8 +1,8 @@
 In this chapter the performances of the different algorithms are analyzed. 
 
 ### Testing Environment ###
-All the tests have been run on a DigitalOcean Machine  [Get the specifications of the machine is quite tricky, but I'll try to do my best]
-Intel(R) Xeon(R) CPU E5-2630L 0 @ 2.00GHz  -> 2 cores 2Gb memory
+All the tests have been run on a DigitalOcean Machine  Intel(R) Xeon(R) CPU E5-2630L 0 @ 2.00GHz  -> 2 cores, 2Gb memory, SSD disks.
+In the following tests, only the time was considered and not the quality of the clustering.
 
 ### Experiments ###
 
@@ -18,7 +18,7 @@ As expected, the computation time increases when the size of the dataset grows. 
 
 #### R ####
 
-In the first test we can see the performances of the algorithm on  datasets of different sizes with different values of minPts. 
+In the first test we can see the performances of the algorithm on  datasets of different sizes with different values of minPts.  For this execution eps was fixed to 10.
 
 ![RPerformances_minPts](/uploads/4270590cfb713163e2c052841aa9c23e/RPerformances_minPts.png)
 
@@ -26,6 +26,11 @@ In the first test we can see the performances of the algorithm on  datasets of d
 
 As can be seen from the plot, the number of minPts has no significant influence on the computation time. 
 
+The second test analyzes the performances with different values of eps. If fails to give a result in a reasonable amount of time for 1750 dataset.
+
+![RPerfomances_eps](/uploads/83a788b32b4126fbde178d222f8cb9d5/RPerfomances_eps.png)
+
+(eps: GREEN: 0.1, BLUE: 0.5, RED: 1, YELLOW: 5)
 
 ### Notes ###
 * If compared with STSC, OPTICS has lower computational time. However, it takes a lot of time (don't how much) to compute with datasets bigger or equals to 2000 points.
