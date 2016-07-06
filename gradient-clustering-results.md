@@ -39,4 +39,15 @@ The fourth group of datasets contain three circular clusters with different dist
 ![circle3large15_130](/uploads/df30957738f722e5ed0fb842404e4f68/circle3large15_130.png)
 **MinPts=15, Angle=130**
 
+Some more complex datasets
+![ds0_15_120](/uploads/c2028ff96b4b2fc90ddb3554c926a4d9/ds0_15_120.png)
+**MinPts=15, Angle=120**
+![ds1_15_110](/uploads/8843f9b9ab2e2702f5efb1ac68114187/ds1_15_110.png)
+**MinPts=15, Angle=110**
+![ds2_15_120](/uploads/bc4bfad26befd52dd78c09565c76494f/ds2_15_120.png)
+**MinPts=15, Angle=120**
+![ds3_20_145](/uploads/d084101e0deb80e23f20f6258f1e82b1/ds3_20_145.png)
+**MinPts=15, Angle=145**
+![ds4_15_130](/uploads/6de231282905c9346f60c3c2285743ea/ds4_15_130.png)
+**MinPts=15, Angle=130**
 
