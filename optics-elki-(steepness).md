@@ -291,6 +291,6 @@ At 0.02 with a amount of min points of 35 the best two big clusters seen here ab
 
 ## Takeaway ovals ##
 
-* **For the small and the medium perfect ovals can be found.**
+* **For the large and the medium perfect ovals can be found.**
 
 
