@@ -1,8 +1,7 @@
 In this chapter the performances of the different algorithms are analyzed. 
 
 ### Testing Environment ###
-All the tests have been run on a DigitalOcean Machine  Intel(R) Xeon(R) CPU E5-2630L 0 @ 2.00GHz  -> 2 cores, 2Gb memory, SSD disks.
-In the following tests, only the time was considered and not the quality of the clustering.
+All tests have been executed on an Amazon EC2 VM of type c4.large. 
 
 ### Experiments ###
 
@@ -16,28 +15,20 @@ As expected, the computation time increases when the size of the dataset grows. 
 
 ### OPTICS ###
 
-#### R ####
+#### EPSILON ####
 
-In the first test we can see the performances of the algorithm on  datasets of different sizes with different values of minPts.  For this execution eps was fixed to 10.
+Epsilon effects the performances of the algorithms. As can be seen from both a performance analysis of R (first image) and Java (second image). The blu points represent epsilon 10, yellow 5, red 1.
 
-![RPerformances_minPts](/uploads/4270590cfb713163e2c052841aa9c23e/RPerformances_minPts.png)
+![R_eps](/uploads/ebbdf35ca270dbdada709a9fecc86481/R_eps.png)
 
-(minPts: GREEN: 5, BLUE: 10, RED: 20, YELLOW: 30)
+![J_eps](/uploads/ce2b8c81d0ddfa6328ffb316945dcb4e/J_eps.png)
 
-As can be seen from the plot, the number of minPts has no significant influence on the computation time. 
+#### MinPts ###
 
-The second test analyzes the performances with different values of eps. If fails to give a result in a reasonable amount of time for 1750 dataset.
+In order Java, R and Python
 
-![RPerfomances_eps](/uploads/83a788b32b4126fbde178d222f8cb9d5/RPerfomances_eps.png)
+![J_minPts](/uploads/2916207c89427eee2706c7590f6f81b5/J_minPts.png)
 
-(eps: GREEN: 0.1, BLUE: 0.5, RED: 1, YELLOW: 5)
+![R_minPts](/uploads/cad6ac125dc492425e100cb473765f94/R_minPts.png)
 
-#### Python ####
-
-Min Points
-
-![Python_eps](/uploads/5b31787f7d59284b7ed401bc43bb69f2/Python_eps.png)
-
-(minPts: GREEN: 5, BLUE: 10, RED: 20, YELLOW: 30)
-### Notes ###
-* If compared with STSC, OPTICS has lower computational time. However, it takes a lot of time (don't how much) to compute with datasets bigger or equals to 2000 points.
+![P_minPts](/uploads/c95b81de92a8ef4853c79d2196b95e89/P_minPts.png)
