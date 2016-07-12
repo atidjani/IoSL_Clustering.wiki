@@ -39,5 +39,10 @@ For these plots we can see how there is a neat difference between 5 minPts and 3
 #### Number of clusters in the Dataset ####
 
 We have generated some synthetical with a predefined number of clusters (X axis) to see if this influences the performances of the algorithms.
-
+In order: Java, R, Python. Number of Points 5000, eps 10, minPts 10
  
+![J_numClusters](/uploads/0cdb9b2e6edeeac13ce4bfba24903627/J_numClusters.png)
+
+![R_numClusters](/uploads/26d0492260b6f000b80f1038cc1defea/R_numClusters.png)
+
+![P_numClusters](/uploads/a5ff7fffe40788866a54e5e655931a40/P_numClusters.png)
