@@ -17,18 +17,27 @@ As expected, the computation time increases when the size of the dataset grows. 
 
 #### EPSILON ####
 
-Epsilon effects the performances of the algorithms. As can be seen from both a performance analysis of R (first image) and Java (second image). The blu points represent epsilon 10, yellow 5, red 1.
+Epsilon effects the performances of the algorithms. As can be seen from both a performance analysis of Java (first image) and R (second image). The blu points represent epsilon 10, yellow 5, red 1.
 
-![R_eps](/uploads/ebbdf35ca270dbdada709a9fecc86481/R_eps.png)
+![J_eps](/uploads/e128f3f299f4efef99a706a108a861e0/J_eps.png)
 
-![J_eps](/uploads/ce2b8c81d0ddfa6328ffb316945dcb4e/J_eps.png)
+![R_eps](/uploads/0ce00e7124a1a94e771a81b19e02693f/R_eps.png)
 
 #### MinPts ###
 
-In order Java, R and Python
+In order R, Java and Python
 
-![J_minPts](/uploads/2916207c89427eee2706c7590f6f81b5/J_minPts.png)
+![R_minPts](/uploads/d54a613eee6bee063896db50740979c8/R_minPts.png)
 
-![R_minPts](/uploads/cad6ac125dc492425e100cb473765f94/R_minPts.png)
+![J_minPts](/uploads/bbe60fa278e9f86043bd54e4dd15967b/J_minPts.png)
 
-![P_minPts](/uploads/c95b81de92a8ef4853c79d2196b95e89/P_minPts.png)
+![P_minPts](/uploads/e3f3e3b0ca2e71087e5e200668dc333b/P_minPts.png)
+
+Green 5, Blue 10, Red 20, Yellow 30. 
+For these plots we can see how there is a neat difference between 5 minPts and 30. However, there isn't a clear patter for what concerns 10 and 20
+
+#### Number of clusters in the Dataset ####
+
+We have generated some synthetical with a predefined number of clusters (X axis) to see if this influences the performances of the algorithms.
+
+ 
