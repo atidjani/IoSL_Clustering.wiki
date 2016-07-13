@@ -52,3 +52,10 @@ In order: Java, R, Python. Number of Points 5000, eps 10, minPts 10
 ![R_numClusters](/uploads/26d0492260b6f000b80f1038cc1defea/R_numClusters.png)
 
 ![P_numClusters](/uploads/a5ff7fffe40788866a54e5e655931a40/P_numClusters.png)
+
+#### R Angle ###
+
+RED 120, YELLOW 140, BLUE 160
+Eps 10, minpts 10
+
+![R_angle](/uploads/5118b9da9bdfb574c41e545fce160079/R_angle.png)
