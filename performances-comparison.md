@@ -59,3 +59,10 @@ RED 120, YELLOW 140, BLUE 160
 Eps 10, minpts 10
 
 ![R_angle](/uploads/5118b9da9bdfb574c41e545fce160079/R_angle.png)
+
+#### Java Xi ####
+
+RED 0.05, YELLOW 0.075, BLUE 0.1
+Eps 10, minpts 10 
+
+![J_xi](/uploads/503de5cf6222c97bb86a766ba21b4e2e/J_xi.png)
