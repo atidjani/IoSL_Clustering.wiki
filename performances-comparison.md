@@ -15,9 +15,13 @@ As expected, the computation time increases when the size of the dataset grows. 
 
 ### OPTICS ###
 
+Java Elki is clever and exploits multithreading
+
 #### EPSILON ####
 
 Epsilon effects the performances of the algorithms. As can be seen from both a performance analysis of Java (first image) and R (second image). The blu points represent epsilon 10, yellow 5, red 1.
+min_pts = 10 
+angle = -0.5  / xi = 0.10
 
 ![J_eps](/uploads/e128f3f299f4efef99a706a108a861e0/J_eps.png)
 
@@ -26,6 +30,8 @@ Epsilon effects the performances of the algorithms. As can be seen from both a p
 #### MinPts ###
 
 In order R, Java and Python
+eps = 10
+angle = -0.5/ xi = 0.10/ threshold = 0.75
 
 ![R_minPts](/uploads/d54a613eee6bee063896db50740979c8/R_minPts.png)
 
