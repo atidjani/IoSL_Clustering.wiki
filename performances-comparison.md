@@ -66,3 +66,10 @@ RED 0.05, YELLOW 0.075, BLUE 0.1
 Eps 10, minpts 10 
 
 ![J_xi](/uploads/503de5cf6222c97bb86a766ba21b4e2e/J_xi.png)
+
+#### Python Threshold ####
+
+RED 0.5, YELLOW 0.75, BLUE 0.9
+minpts 10
+
+![P_threshold](/uploads/633d6df89cf214ffe421a85d390861d3/P_threshold.png)
