@@ -8,10 +8,30 @@ All tests have been executed on an Amazon EC2 VM of type c4.large.
 #### STSC and Max number of Clusters ####
 The first experiment regards the performances of Self-Tuning Spectral Clustering with different dataset sizes and different values for the max number of clusters
 
-![STSC_MaxClusterPerformances](/uploads/3127b726d2e215690457ec34d6da79c6/STSC_MaxClusterPerformances.png)
+![C_maxClusters](/uploads/3b961f651a5dc9b8b4a76413f9149798/C_maxClusters.png)
 
 (Max Number of clusters: GREEN: 10, BLUE: 15, RED: 30)
 As expected, the computation time increases when the size of the dataset grows. The plot confirms the idea that increasing the Max number of clusters the computation time increases as well. 
+
+#### STSC and Similarity Cut ####
+
+![C_similarity](/uploads/dd50db4db68ecb2730f7405a653b1b45/C_similarity.png)
+
+There is no difference between a similarity cut of 1, 2.5 and 5.  However, if the similarity cut is too low, the software doesn't give a result in a reasonable amount of time (example 1500 pts, similarity cut 0.8, more than 30 minutes of execution and still not result). Ana suggests that cutting the similarity for distance points and set it to zero can create a singular matrix and then it's impossible to rotate the matrix.  - Max number of clusters 10, K 7, stop 0.001 (default)
+
+#### STSC and Stop Criteria ####
+
+![C_stop](/uploads/b2448995150fdd6e175c49da602f5af8/C_stop.png)
+
+If the stop criteria is set to 0.0001 (RED) there is a slightly degradation of the performance, especially for large datasets. There is however no significant difference between 0.01 (Green) and 0.001 (Blue) - Max number of clusters 10, K 7, sim cut 5
+
+#### STSC and number of clusters ####
+
+![C_numClusters](/uploads/45a03ae5add0840dc1a7e7c0f321d867/C_numClusters.png)
+
+Max number of clusters 15, dataset size 1500, K 7, similarity cut 10, stop criteria 0.001.
+
+As can be seen, there is no clear relation between the number of clusters in the dataset and the time that the algorithm takes to compute.
 
 ### OPTICS ###
 
