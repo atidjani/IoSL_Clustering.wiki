@@ -8,4 +8,4 @@ Algorithms considered:
 * [Data Sets](Data-sets)
 * [Research approach](Research-approach)
 * [Optics Elki (steepness)](optics-elki-(steepness))
-*[Performance](performances-comparison)
+* [Performance](performances-comparison)
