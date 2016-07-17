@@ -297,4 +297,5 @@ At 0.02 with a amount of min points of 35 the best two big clusters seen here ab
 The smiley gave for a epsilon of 1 a  steepness of 0.04 and minpoints of 32
 ![smiley](/uploads/cef32a2a482f0ebb948a884d026b7ba6/smiley.png)
 
-
+For four dense clusters the best result could be reached with epsilon 1 steepness 0.06 and minpoints 40
+![dense4](/uploads/1f53a295645c85b61894d7d33d2391f6/dense4.png)
