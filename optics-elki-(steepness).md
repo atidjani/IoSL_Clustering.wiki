@@ -293,4 +293,8 @@ At 0.02 with a amount of min points of 35 the best two big clusters seen here ab
 
 * **For the large and the medium perfect ovals can be found.**
 
+##Complex dataset##
+The smiley gave for a epsilon of 1 a  steepness of 0.04 and minpoints of 32
+![smiley](/uploads/cef32a2a482f0ebb948a884d026b7ba6/smiley.png)
+
 
