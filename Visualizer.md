@@ -1,6 +1,6 @@
 # Visualizer #
 
-The visualizer is a tool build to execute and visualize the results of the executions of the different algorithms used in this project. The tool allows to easily execute the algorithms with different parameters and to add noise points in the datasets.
+The visualizer is a tool build to execute and visualize the results of the executions of the different algorithms used in this project. The tool allows to easily execute the algorithms with different parameters and to add noise points in the datasets. An overview of the tool and its components is offered on this page, more detailed comments can be found in the source code itself.
 
 ##  Docker ##
 The visualizer is build using Docker and Docker compose. In particular the system is composed by two containers, one called `db` running an image of PostgresSQL that is used to store the datasets uploaded by the users, and the second one to run all the code called `web`. On the web container a JVM  is running to execute the Elki code, a R interpreter to execute the R implementation of OPTICS and a Python2 interpreter to run the visualizer itself and the code for the Python implementation.
