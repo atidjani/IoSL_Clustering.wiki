@@ -71,3 +71,11 @@ To keep the database clean, the systems checks, at every page request, for entri
 * `views.py `: This module contains the different views of our apps. Passing data between one view and another (such as the key of the dataset used) is done through a sessions. The view is responsible of the rendering of the html files with the dynamic part of the page: the points and the reachability distances of the algorithm execution, the form to change the parameters, and a list of the points on which the algorithm has been run. The list can then be copied and used for future tests. 
 * `templates`: In this directory you will find all the html files that compose the App. Of particular interest are the `ResultTemplate{OPTICS, STSC}.html` that are responsible of plotting the results given by the view. To do so they use the Javascript library D3.js. 
 * `static`: In this directory  can be found all the .css files for the html in the /templates directory and the images. In general static files are files that are not manipulated by Django and they should be placed in this directory. To call them from a template use ` {% load staticfiles %} ' at the beginning of the file, and then, when you need to call a file, use {% static '[File Name]' %}.
+
+## Demo ##
+
+A short video demo of the visualizer tool is available here: https://www.youtube.com/watch?v=wKfX6T4Gl7Y
+
+## Others ##
+
+Sper
