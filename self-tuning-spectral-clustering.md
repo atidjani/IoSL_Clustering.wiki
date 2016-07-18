@@ -117,7 +117,7 @@ Even if we "cheat" and we ask the algorithm to cluster the dataset in only two c
 
 ![5](/uploads/573f2c466e97edb40475c32c8525a1e8/5.png)
 
-A guideline to choose this parameter: set it higher than the expected number of clusters. If you get a number of clusters equal to the value setted, you should consider to increase the number of clusters expected to very if the first result was correct. However, if you get  a lower number of cluster and the clustering is wrong, lowering the maximum number of clusters might not fix the problem, as seen in the last example. You should consider working with the K parameter
+A guideline to choose this parameter: set it higher than the expected number of clusters. If you get a number of clusters equal to the value setted, you should consider to increase the number of clusters expected to verify if the first result was correct. However, if you get  a lower number of cluster and the clustering is wrong, lowering the maximum number of clusters might not fix the problem, as seen in the last example. You should consider working with the K parameter
 
 #### Influence of K ####
 
@@ -238,7 +238,7 @@ Sometimes, changing the K value doesn't help
 
 ![50](/uploads/598c0c9ae398de5f6e6ef3d8939403ad/50.png)
 
-In general 7 works fine for several dataset. In case that 7 doesn't work a slightly increase of the value *should* fix the problem. If the clustering isn't fixed for a K value <= 10, it is highly likely that no K value is going to fix the problem. 
+In general 7 works fine for several datasets. In case that 7 doesn't work a slightly increase of the value *should* fix the problem. If the clustering isn't fixed for a K value <= 10, it is highly likely that no K value is going to fix the problem. 
 A standard approach to determine the right value of K is to execute the same algorithm with different values of K in the range 7<= K <= 15. If the algorithms returns the right clustering with K = 7 then increasing the value up to 15 doesn't produce bis shifts in the clustering (just the borders might change). On the contrary, if the algorithm doesn't give the right result for K = 7, running the algorithm with K in the range 7 <= K <= 15 will help to determine for which K the clustering doesn't have big shifts anymore. 
 
 #### Influence of the similarity cut  ####
