@@ -43,15 +43,23 @@ $ make
 * Run the runner
 ```
 $ cd /runner/build
-$ ./runner [Path to the dataset] [Max Number of Cluster Expected]
+$ ./runner [Dataset] [# Exp. Clusters] [K Value] [Similarity Cut] [Stop Criteria]
 ```
 
-If the execution completes the output with the clustering will be in the `output` file. The format of the output is `feature_1,...,feature_n,#Cluster`. Run the visualizer script to plot the output.
+The parameters to give in input to the runner are:
+* `Dataset`: A txt file containing all the points of the dataset. The dataset should respect the following format:`feature_1,feature_2`, one point for each line. Each point should be a bi-dimensional point. 
+*  `# Exp. Clusters`: The maximum number of expected clusters. Please bare in mind that the higher is this value, the higher is the computational time. (For more info see the Performance Analysis in the Pdf documentation).
+* `K Value`: The K value to use as scaling parameter during the building of the affinity matrix.
+* `Similarity Cut`: If 2 points have a distance (Euclidean Distance) greater than the Similarity Cut then the similarity in the affinity matrix will be 0.
+* `Stop Criteria`: To compute the cluster assignment, the matrix X (See original paper) is rotated several time. After each rotation a "cost function" is computed to evaluate the quality of the rotation. The algorithm terminates when the difference of the cost function between two iterations is lower than the Stop Criteria. 
+
+
+The output will be in a file called  `output`. The format of the output is `feature_1,feature_2,#Cluster`. 
 
 #### Implementation details ####
 
 ##### Number of cluster expected #####
-The runner requires in input as parameter the maximum number of expected cluster. In the original implementation of the runner this is not require and this parameter is set equal to the number of points. This however increases the computation time required to find the rotation matrix needed to find the optimal number of clusters and the assignment of each point to its cluster. The less the number of clusters expected, the smaller is the R matrix and so the faster is the execution of the algorithm.
+The runner requires in input as parameter the maximum number of expected cluster. In the original implementation of the runner this is not require and the parameter is set equal to the number of points. This however increases the computation time required to find the rotation matrix needed to find the optimal number of clusters and the assignment of each point to its cluster. The lower the number of clusters expected, the smaller is the X matrix and so the faster is the execution of the algorithm.
 
 ##### Affinity Matrix computation #####
 
