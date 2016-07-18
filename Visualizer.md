@@ -1,9 +1,9 @@
 # Visualizer #
 
-The visualizer is a tool build to execute and visualizer the results of the executions of the different algorithms used in this project. The tool allows to easily execute the algorithms with different parameters and to add noise points in the datasets.
+The visualizer is a tool build to execute and visualize the results of the executions of the different algorithms used in this project. The tool allows to easily execute the algorithms with different parameters and to add noise points in the datasets.
 
 ##  Docker ##
-The visualizer is build using Docker and Docker compose. In particular the system is composed by two containers, one called `db` running an image of PostgresSQL that is used to store the datasets uploaded by the users, and the second one to run all the code called `web`. On the web container run a JVM to execute the Elki code, a R interpreter to execute the R implementation of OPTICS, a Python2 interpreter to run the visualizer itself and the code for the Python implementation.
+The visualizer is build using Docker and Docker compose. In particular the system is composed by two containers, one called `db` running an image of PostgresSQL that is used to store the datasets uploaded by the users, and the second one to run all the code called `web`. On the web container a JVM  is running to execute the Elki code, a R interpreter to execute the R implementation of OPTICS and a Python2 interpreter to run the visualizer itself and the code for the Python implementation.
 
 ### Install Docker ###
 If you are using a Linux distribution there should be a Docker package in the standard repository.  For Ubuntu run the following commands: 
@@ -21,7 +21,7 @@ If the build is unkown or the build is not installed do the following:
 
 ```chmod +x /usr/local/bin/docker-compose```
 
-There is a Docker version also with Windows, but it is still under development and causes a lot of troubles.
+There is a Docker version also with Windows, but it is still under development and causes a lot of troubles for this project.
 
 ## Run ##
 
@@ -39,7 +39,7 @@ Every result page has a  `Noise Functions` field to do so. The format to add one
 The x value of each point is chosen randomly (with uniform distribution) among all the points between _x lower limit_ and _x upper limit_. To choose the y value, the system evaluates the function on the point x, and will chose randomly (with normal distribution mean: f(x) and sigma the sigma given in input) a value for y.
 
 Particular focus should be place on the function . It accepts only single parameter function and the parameter is x. There is a limited set of operator + - * / ** (exponential). There is no sqrt, to do it just use **0.5. You can use as many parenthesis as you wish, as long as you stick just with the normal ones (). 
-To add the noise points to the plot, mark the field `Generate new noise`. Every time that the button `Recompute` is clicked a new set of noise point is generated. To change the other parameters without generating new noise points deselect `Generate new noise`.
+To add the noise points to the plot, mark the field `Generate new noise`. Everytime that the button `Recompute` is clicked a new set of noise point is generated. To change the other parameters without generating new noise points deselect `Generate new noise`.
 To remove the noise points from the plot, just delete the field `Noise Functions` and click on `Recompute`.
 
 ## Components ##
