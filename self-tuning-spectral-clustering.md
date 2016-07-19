@@ -12,8 +12,6 @@ The affinity matrix is build with the formula A_ij = e^(-d^2(s_i, s_j) / sigma_i
 
 To find the optimal number of clusters the algorithm exploits the structure of the eigenvectors of the Affinity Matrix. The algorithm requires the maximum number of clusters expected (C). From this it calculates the first C egivenvectors with the highest eigenvalues. Then it groups these eigenvectors in a matrix and tries to find a rotation matrix that minimize a cost function. By doing so it finds the best number of clusters and assign each point to its cluster. 
 
-//Need improvements
-
 ## Implementations ##
 
 ### C++ ###
