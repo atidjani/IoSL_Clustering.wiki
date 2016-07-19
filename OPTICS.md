@@ -61,6 +61,10 @@ Rscript optics_gradient_commandline.R [Dataset] [Epsilon] [minPoints] [Angle]
 ```
 ### Python ###
 The python script requires the following libraries: numpy, hcluster
+```
+sudo apt-get install numpy
+sudo apt-get install hcluster
+```
 
 ##Optics Python automatic clustering implementation research results##
 
