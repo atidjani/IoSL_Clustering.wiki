@@ -2,7 +2,15 @@ In this chapter the performances of the different algorithms are analyzed.
 
 ### Code##
 
-TODO
+The tool box for the performance analysis is composed by several Python Scripts and are contained in the `Scripts` directory. The scripts require the following libraries: Numpy, SciPy, Sklearn. The directory contains:
+* `DatasetGenerator.py`: The Python script generate several synthetic datasets of the sizes specified in the `sizes` list. It possible to modify the number of "blobls" by changing the `centers` parameter in the `make_blobls` function
+* `Executors`: The scripts contained in this directory are responsible of running the tests and print the different times in an output file. The structure of the scripts is similar for all the algorithms. The script, using the Python _subprocess_ library creates another process and runs the algorithm on that process. The datasets for the experiments have to be placed in the `/tmp` directory. A timer is started before that the script invokes the algorithm and stopped when the algorithm returns. The difference is saved in a list and printed out to a file. For every configuration of the parameters the script runs the algorithm three times. The scripts have to be invoked form the parent directory of the project otherwise there could be some path errors. The function to compute the time used by the script is `time.time()`. To measure the performances in Python it is suggested the using of the function `time.ctime()`, however, this functions measures only the time spent executing python instructions. The algorithms are executed by another process and in the meanwhile the Python script is idle. This means that `time.ctime()` returns a value that does not take into account the time that the algorithms took to elaborate the result, but only the time taken by the script to invoke the algorithm. `time.time()` is therefore an obligated choice to measure the performance of the different algorithms.
+Particular focus has to be placed on the scripts that runs the R tests. Because the command line script that runs the Gradient Clustering compiles at every invocation the C++ source code, we modified the R script in a way that it starts a timer before the invocation of the OPTICS function, but after the compilation of the c++ code, and stops it after that the gradient clustering function has returned. The time is the returned to the Python scripts that collects all of them and print them on the output file. The R script modified can be found in `Script/Executors/R`.
+* `Plotters`:  This directory contains four scripts. All the scripts use the Python library `Matplotlib`. They take in input a text file produced by the executor and plot the plot on a Pdf file.
+* * `CppPlotPerformance.py`: The script is responsible for  the plotting of the results of performance test of the STSC code. STSC has a different set of datasets than OPTICS because it can't handle large datasets.
+* * `Eps.py`: This script plots can be used to plot the results for the epsilon/xi/angle/threshold tests
+* * `MinPts.py`: This script plots the performance tests with the min points
+* * `numClusters.py`. This script plots the performance test with the different number of clusters in the dataset.
 
 ### Testing Environment ###
 All tests have been executed on an Amazon EC2 VM of type c4.large. 
