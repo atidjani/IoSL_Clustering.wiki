@@ -8,7 +8,7 @@ The tool box for the performance analysis is composed by several Python Scripts 
 Particular focus has to be placed on the scripts that runs the R tests. Because the command line script that runs the Gradient Clustering compiles at every invocation the C++ source code, we modified the R script in a way that it starts a timer before the invocation of the OPTICS function, but after the compilation of the c++ code, and stops it after that the gradient clustering function has returned. The time is the returned to the Python scripts that collects all of them and print them on the output file. The R script modified can be found in `Script/Executors/R`.
 * `Plotters`:  This directory contains four scripts. All the scripts use the Python library `Matplotlib`. They take in input a text file produced by the executor and plot the plot on a Pdf file.
 * * `CppPlotPerformance.py`: The script is responsible for  the plotting of the results of performance test of the STSC code. STSC has a different set of datasets than OPTICS because it can't handle large datasets.
-* * `Eps.py`: This script plots can be used to plot the results for the epsilon/xi/angle/threshold tests
+* * `Eps.py`: This script plots  the results for the epsilon/xi/angle/threshold tests
 * * `MinPts.py`: This script plots the performance tests with the min points
 * * `numClusters.py`. This script plots the performance test with the different number of clusters in the dataset.
 
