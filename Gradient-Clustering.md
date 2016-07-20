@@ -71,7 +71,7 @@ Min Points: 15
 Epsilon: 10
 Angle: 120
 
-![Gradient-circle-large](/uploads/f51f2aa3b12751a339609a96a419d8b8/Gradient-circle-large.png)
+![Gradient-circle-large](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/f51f2aa3b12751a339609a96a419d8b8/Gradient-circle-large.png)
 
 The amount of clusters shown by the output print is three. The upper cluster has some points as a third cluster, besides this the two clusters are separated which is good.  
 
@@ -90,14 +90,14 @@ Between 243 and 320 only one cluster is detected.
 
 ### medium Circle###
 For the medium Circle we again use the standard data settings. This gave one cluster. So we experience further. And higher the Angle. At 153 almost two perfect circles can be found as can be seen in the picture below. 
-![Gradient-circle-medium](/uploads/90f8b173e9fdcf4fb4a63a315276b1c6/Gradient-circle-medium.png)
+![Gradient-circle-medium](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/90f8b173e9fdcf4fb4a63a315276b1c6/Gradient-circle-medium.png)
 
 There are two outer points that seem to be in the wrong cluster, but besides that the result looks good. Looking from this we can also see that in the small clusters the 2 cluster result is quiet similar and the there outer points in the wrong are the same as here. When hiring the number of min points to 30  these outer points are put in different clusters and by that make the big circles better identifiable. When hiring these number of outer points to 60 they are located in the same cluster. 
 
 At 154-157 also two clusters are identified and at 158 three. 
 Between 175 and 185 the amount of clusters highly increases. To get the center the minpoints can be increased. The outer points will then all form small clusters and the center will be bigger. When increasing the minpoints the circles will be found with the outer points in seperate small clusters. 
 At degree 179 and 500 minpoints the perfect circles are found.
-![Gradient-circle-medium-1](/uploads/2367fd9d30e047250bf92e8690cab6a8/Gradient-circle-medium-1.png)
+![Gradient-circle-medium-1](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/2367fd9d30e047250bf92e8690cab6a8/Gradient-circle-medium-1.png)
 
 At an angle of 204-208 also two perfect clusters are found. After that only one cluster is found.
 
@@ -106,11 +106,11 @@ At an angle of 204-208 also two perfect clusters are found. After that only one 
 The assumption is that for a small circle a perfect cluster can be found at 179 and 400 min points by looking to the size of the dataset. Here however the server takes to long to calculate at 380 a lot of small  clusters and two big circles appear. The small clusters are all the outer points of both circles. At 178 less small clusters are found. 
 At 177 there is one cluster found the other cluster still consists of smaller clusters. 
 
-![Gradient-circle-small-1](/uploads/94dfb8e8b52b5d26fe8847904d7d0c00/Gradient-circle-small-1.png)
+![Gradient-circle-small-1](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/94dfb8e8b52b5d26fe8847904d7d0c00/Gradient-circle-small-1.png)
 
 At 175 there are many small clusters. When we increase the amount of min points we can make a better result. 
 
-![Optics-oval-blob3-small-2](/uploads/60292475166f572aa14aea1fea74263a/Optics-oval-blob3-small-2.png)
+![Optics-oval-blob3-small-2](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/60292475166f572aa14aea1fea74263a/Optics-oval-blob3-small-2.png)
 
 When the amount of min points is too high bigger cluster tries to swallow the other cluster. At higher then 240 point.s 
 
@@ -123,7 +123,7 @@ When the amount of min points is too high bigger cluster tries to swallow the ot
 
 ### Large ovals###
 
-![Gradient-oval-large-1](/uploads/4e57bb19c27b3b07de3040ef597d794a/Gradient-oval-large-1.png)
+![Gradient-oval-large-1](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/4e57bb19c27b3b07de3040ef597d794a/Gradient-oval-large-1.png)
 
 ### Medium ovals###
 
@@ -142,13 +142,13 @@ Epsilon: 10
 Angle:120
 
 This gives as a result one cluster. Here the right picture can be seen, but the clusters are not good calculated.
-![Gradient-Dataset0](/uploads/198e811261a418f87579de5fff79fc1a/Gradient-Dataset0.png)
+![Gradient-Dataset0](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/198e811261a418f87579de5fff79fc1a/Gradient-Dataset0.png)
 
 
 To get the optimal three clusters the only thing we have to do is changing the angle. An optimal angle is achieved when taking 260 degrees. 
 
 Here we can see three perfect clusters
-![Gradient-Dataset0-1](/uploads/df951fb779a773c521a86d16e22c4fa6/Gradient-Dataset0-1.png)
+![Gradient-Dataset0-1](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/df951fb779a773c521a86d16e22c4fa6/Gradient-Dataset0-1.png)
 
 At 270 or 250 only one cluster is found again. This makes that the angle is highly sensitive.
 A good result of three clusters can be found between an angle of 254 and 261 degrees. 
@@ -180,7 +180,7 @@ The result here is one cluster, The optimal solution is 3 clusters so,
 At an Angle of 129 9 clusters are found.  At a Angle of 160 also 9 clusters are found. 
 At 198 11 clusters are found 
 At an Angle of 210 the best result until now with gradient clustering is found with one eye in a separate cluster and the other eyes together with the smile. At an Angle of 229 7 clusters are detected. Here the smile and the two eyes are clearly detected as can be seen in the picture above. However, there are some small points in between which are for some reason wrongly colored by the algorithm.
-![Gradient-Dataset0-2](/uploads/9461759e2d4df7c8041c877c25239221/Gradient-Dataset0-2.png)
+![Gradient-Dataset0-2](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/9461759e2d4df7c8041c877c25239221/Gradient-Dataset0-2.png)
 This event that happens last time happenss also at an angle of 242 and 261, but here more subclusters are found. 	These are only small dots. 	
 At an Angle of 252 and 260, 279 the amount of clusters changes to two. Where there is one eye and a smile with an eye. 
 
@@ -188,9 +188,9 @@ At an Angle of 267 the whole smiley is divided up in clusters and thus 29 cluste
 
 The changing of the epsilon value doesn’t change the results,
  Changing the minpoints does work. If we take the angle of 129 and minpoints 80, then we can find three clusters, 
-![Gradient-Dataset2-2](/uploads/21c14db12d535e8a41dbd4c74a3364d7/Gradient-Dataset2-2.png)
+![Gradient-Dataset2-2](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/21c14db12d535e8a41dbd4c74a3364d7/Gradient-Dataset2-2.png)
 Here we can observe that the eye is mixed at one side with the eye of the other, They smile is also mixed by the two clusters and the outer points are wrong. 
-![Gradient-Dataset2-3](/uploads/8932fc00238ddd1817456a8090d29752/Gradient-Dataset2-3.png)
+![Gradient-Dataset2-3](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/8932fc00238ddd1817456a8090d29752/Gradient-Dataset2-3.png)
 With 229 Angle and 55 MinPoints ,the result above can be observed, This gives a close to perfect result, where there are just some of points out of the cluster. There are 5 clusters. And the mixed green points on the left of the smile suggest that something is wrong with the algorithm. 
 
 **Dataset 3**
@@ -199,11 +199,11 @@ Min points: 15
 Epsilon: 10
 Angle:120
 The standard cluster settings gave one cluster which is wrong 
-![Gradient-Dataset3-1](/uploads/8020f859555f6ce4c9d7fb6ad1cfa3f9/Gradient-Dataset3-1.png)
+![Gradient-Dataset3-1](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/8020f859555f6ce4c9d7fb6ad1cfa3f9/Gradient-Dataset3-1.png)
 
 The 179 angle looks promising, it finds 11 clusters, the big four clusters are clearly found. Every big cluster has a strange outer point which is detected as a cluster itself and the noise contains lose clusters. If we then increase the number of Min points to 114 we get the 4 big clusters with some less noise on the outside. This gives the five clusters, however some outer points are connected to the clusters.
 129 gives four clusters here the noise is all connected to the clusters. Increasing the minpoints to 70 makes more different noise clusters. Setting the epsilon then to 0.2 gives 11 clusters, but the big clusters are now more detached from the noise. Another observation here is that there are small clusters inside the cluster. 
-![Gradient-Dataset3-2](/uploads/8dc3ed64098cba166dc239b2e269dd67/Gradient-Dataset3-2.png)
+![Gradient-Dataset3-2](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/8dc3ed64098cba166dc239b2e269dd67/Gradient-Dataset3-2.png)
 
 Another interesting result can be observed at 242 , here a result occurs similar to 179 angle
 At 262 four clusters are found like in 129 Angle
@@ -217,9 +217,9 @@ Angle:120
 The standard settings give again, one cluster. 
 
 At an angle of 179 14 clusters are detected. Here it has the four big strokes and some small cluster points inside.  
-![Gradient-Dataset4-1](/uploads/5f71f832f7ca26f11760f5f1d98ffd40/Gradient-Dataset4-1.png)
+![Gradient-Dataset4-1](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/5f71f832f7ca26f11760f5f1d98ffd40/Gradient-Dataset4-1.png)
 The one on the above shows the standard and the one on the right with 70 min points. Here it can be seen although the outer points are cut out some clusters who were small have grown bigger and overlap the big cluster. 
-![Gradient-Dataset4-2](/uploads/10feaaafc25312e581b809a14edff98b/Gradient-Dataset4-2.png)
+![Gradient-Dataset4-2](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/10feaaafc25312e581b809a14edff98b/Gradient-Dataset4-2.png)
 
 **Dataset 5**
 The standard settings of Optics Gradient Clustering 
@@ -228,7 +228,7 @@ Epsilon: 10
 Angle:120
 
 The standard gives one cluster. For 179 angle there are 14 clusters. Here the ring is devided in sub clusters and the big two clusters are detected. 
-![Gradient-Dataset5-1](/uploads/ce1a75bff54cf16701dbb28c86ae2d35/Gradient-Dataset5-1.png)
+![Gradient-Dataset5-1](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/ce1a75bff54cf16701dbb28c86ae2d35/Gradient-Dataset5-1.png)
 For the angle 129 the above picture is produced. Here can be seen that the two big clusters grab the ring, and a small part of the ring is recognized as a cluster. 
 
 

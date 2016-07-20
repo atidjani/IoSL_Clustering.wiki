@@ -81,39 +81,39 @@ The maximum number of clusters is not a parameter included in the original paper
 
 2 circle blobs, small gap (parameters: #MC 10, K 7)
 
-![1](/uploads/2cd96fe70f2aa3cf4b8061b66bbc85b6/1.png)
+![1](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/2cd96fe70f2aa3cf4b8061b66bbc85b6/1.png)
 
 2 circle blobs, small gap (parameters: #MC 15, K 7)
 
-![Screenshot_from_2016-06-22_18-16-10](/uploads/62c42a6d176ca39680ef05df976cc3ab/Screenshot_from_2016-06-22_18-16-10.png)
+![Screenshot_from_2016-06-22_18-16-10](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/62c42a6d176ca39680ef05df976cc3ab/Screenshot_from_2016-06-22_18-16-10.png)
 
 2 circle blobs, small gap (parameters: #MC 30, K 7)
 
-![3](/uploads/2129e03b608b94787a5722142b68ccd6/3.png)
+![3](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/2129e03b608b94787a5722142b68ccd6/3.png)
 
 2 ellipse blobs with medium gap  - Max # Clusters 10 
 
-![10](/uploads/f5b19ba6fe81b33ff4c1ed8c2e21876f/10.png)
+![10](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/f5b19ba6fe81b33ff4c1ed8c2e21876f/10.png)
 
 Max # Clusters: 15
 
-![15](/uploads/2d065e717f3be65359107d353cb93747/15.png)
+![15](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/2d065e717f3be65359107d353cb93747/15.png)
 
 Max # Clusters: 30
 
-![30](/uploads/68df60d584450ea40576be36ecdb0e7c/30.png)
+![30](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/68df60d584450ea40576be36ecdb0e7c/30.png)
 
 Max # Clusters: 50
 
-![50](/uploads/a268550851e76a104d486ba90cc0959a/50.png)
+![50](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/a268550851e76a104d486ba90cc0959a/50.png)
 
 For the 2 ellipse blobs with small gap the algorithm doesn't work properly. For #MC equal to 10/15/30 the number of clusters returned is always 6:
 
-![4](/uploads/d6b4ca63a9e668c1750614fa58cbd143/4.png)
+![4](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/d6b4ca63a9e668c1750614fa58cbd143/4.png)
 
 Even if we "cheat" and we ask the algorithm to cluster the dataset in only two clusters the result is not what expected:
 
-![5](/uploads/573f2c466e97edb40475c32c8525a1e8/5.png)
+![5](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/573f2c466e97edb40475c32c8525a1e8/5.png)
 
 A guideline to choose this parameter: set it higher than the expected number of clusters. If you get a number of clusters equal to the value setted, you should consider to increase the number of clusters expected to verify if the first result was correct. However, if you get  a lower number of cluster and the clustering is wrong, lowering the maximum number of clusters might not fix the problem, as seen in the last example. You should consider working with the K parameter
 
@@ -123,118 +123,118 @@ K is a much more interesting parameter. In the original paper the authors sugges
 
 Some cases when the value 7 works:
 
-![6](/uploads/b2f80c04c602635357545bb74ab8320c/6.png)
+![6](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/b2f80c04c602635357545bb74ab8320c/6.png)
 
-![7](/uploads/3e6a6d58c4936a29fc194651708ad2f8/7.png)
+![7](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/3e6a6d58c4936a29fc194651708ad2f8/7.png)
 
-![Screenshot_from_2016-06-22_18-16-10](/uploads/d5a296b0536738ce9608215e76c6cf79/Screenshot_from_2016-06-22_18-16-10.png)
+![Screenshot_from_2016-06-22_18-16-10](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/d5a296b0536738ce9608215e76c6cf79/Screenshot_from_2016-06-22_18-16-10.png)
 
-![oval_medium](/uploads/0892c5ab33e0681d25cdbcf02503c929/oval_medium.png)
+![oval_medium](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/0892c5ab33e0681d25cdbcf02503c929/oval_medium.png)
 
 It's interesting to note as, if 7 works, also increasing the value of K works fine as well (Maybe with some changes in the boundaries).
-![7](/uploads/a610b4de0342d00b673a1250f2eb988c/7.png)
+![7](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/a610b4de0342d00b673a1250f2eb988c/7.png)
 
 8
 
-![8](/uploads/346e2987a38e829402f895141538ad7f/8.png)
+![8](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/346e2987a38e829402f895141538ad7f/8.png)
 
 9
 
-![9](/uploads/945fcc9e5ab0fc598c73898def81d90f/9.png)
+![9](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/945fcc9e5ab0fc598c73898def81d90f/9.png)
 
 10
 
-![10](/uploads/e3a74baeaeef873618fd6ed1291fcb56/10.png)
+![10](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/e3a74baeaeef873618fd6ed1291fcb56/10.png)
 
 15
 
-![15](/uploads/ea7f6d300b03e8e37121b7f7019f1729/15.png)
+![15](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/ea7f6d300b03e8e37121b7f7019f1729/15.png)
 
 20
 
-![20](/uploads/21975dd5c89e212d9dc845ea2d8df711/20.png)
+![20](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/21975dd5c89e212d9dc845ea2d8df711/20.png)
 
 50 
 
-![50](/uploads/0fa763698fb035a4f0663ebeafe747b4/50.png)
+![50](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/0fa763698fb035a4f0663ebeafe747b4/50.png)
 
 100
 
-![100](/uploads/8de61063287c2c4349919c621181c71a/100.png)
+![100](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/8de61063287c2c4349919c621181c71a/100.png)
 
 Increasing too much, however, can screw the clustering.
 
-![7](/uploads/cb959cf3f4b77605b717c14e18c98e5a/7.png)
+![7](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/cb959cf3f4b77605b717c14e18c98e5a/7.png)
 
 8
 
-![8](/uploads/a27d4ecc6fa47b025ecc1cba83ad7913/8.png)
+![8](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/a27d4ecc6fa47b025ecc1cba83ad7913/8.png)
 
 9
 
-![9](/uploads/356c07ed8e477176c2f44b1b7089bfeb/9.png)
+![9](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/356c07ed8e477176c2f44b1b7089bfeb/9.png)
 
 10
 
-![10](/uploads/f8aa90610406804e8ff08a1dc03c42cb/10.png)
+![10](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/f8aa90610406804e8ff08a1dc03c42cb/10.png)
 
 15
 
-![15](/uploads/d4e9f19ed103607cd06b3d4b316b0602/15.png)
+![15](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/d4e9f19ed103607cd06b3d4b316b0602/15.png)
 
 20
 
-![20](/uploads/fc88f72b3f6fba138bd7512dc705f7c9/20.png)
+![20](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/fc88f72b3f6fba138bd7512dc705f7c9/20.png)
 
 50
 
-![50](/uploads/d9f00d04386b72bcc115c8d3a7f24b24/50.png)
+![50](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/d9f00d04386b72bcc115c8d3a7f24b24/50.png)
 
 Some cases when the value 7 *doesn't* work.
 Oval 3 with Small Gap. Haven't figured out a parameters setting to have this sample working
 
-![7](/uploads/d53db9de3e90c09231773201e609ae35/7.png)
+![7](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/d53db9de3e90c09231773201e609ae35/7.png)
 
 For Oval 3 large. 7 doesn't work, however 8 does.
 
-![7](/uploads/f97951e7a14a6592a4e314ac1785e70f/7.png)
-![8](/uploads/e061fe2bca429935756399ce4d63f63b/8.png)
+![7](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/f97951e7a14a6592a4e314ac1785e70f/7.png)
+![8](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/e061fe2bca429935756399ce4d63f63b/8.png)
 
 Sometimes, changing the K value doesn't help
 
-![8](/uploads/3b4b598a135efb99d0b17b155f32cc57/8.png)
+![8](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/3b4b598a135efb99d0b17b155f32cc57/8.png)
 
 8
 
-![7](/uploads/804176a73221a6ec212cb0e75cf7e409/7.png)
+![7](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/804176a73221a6ec212cb0e75cf7e409/7.png)
 
 9
 
-![9](/uploads/f6b93742b2d4aba4cc1ebb84f41e9853/9.png)
+![9](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/f6b93742b2d4aba4cc1ebb84f41e9853/9.png)
 
 10
 
-![10](/uploads/14eb77ec87d1c013a52465f09e7d273f/10.png)
+![10](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/14eb77ec87d1c013a52465f09e7d273f/10.png)
 
 15
 
-![15](/uploads/695c886e2457d9898c8d89801b3cc0a6/15.png)
+![15](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/695c886e2457d9898c8d89801b3cc0a6/15.png)
 
 20
 
-![20](/uploads/c1e004eca82b6bf4f70582b20a7b1cf6/20.png)
+![20](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/c1e004eca82b6bf4f70582b20a7b1cf6/20.png)
 
 25
 
-![25](/uploads/dcc95080cb51edf8f47b9cbd45913962/25.png)
+![25](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/dcc95080cb51edf8f47b9cbd45913962/25.png)
 
 30
 
-![30](/uploads/3385964cfbb28440daf2a2d1ac80d1eb/30.png)
+![30](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/3385964cfbb28440daf2a2d1ac80d1eb/30.png)
 
 50
 
-![50](/uploads/598c0c9ae398de5f6e6ef3d8939403ad/50.png)
+![50](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/598c0c9ae398de5f6e6ef3d8939403ad/50.png)
 
 In general 7 works fine for several datasets. In case that 7 doesn't work a slightly increase of the value *should* fix the problem. If the clustering isn't fixed for a K value <= 10, it is highly likely that no K value is going to fix the problem. 
 A standard approach to determine the right value of K is to execute the same algorithm with different values of K in the range 7<= K <= 15. If the algorithms returns the right clustering with K = 7 then increasing the value up to 15 doesn't produce bis shifts in the clustering (just the borders might change). On the contrary, if the algorithm doesn't give the right result for K = 7, running the algorithm with K in the range 7 <= K <= 15 will help to determine for which K the clustering doesn't have big shifts anymore. 
@@ -248,71 +248,71 @@ Setting the similarity between points to 0 if the distance is higher than a give
 As can be seen in the following examples sometimes, changing the Stop criteria doesn't change or improve the quality of the clustering. 
 
 0.01
-![circle0.01](/uploads/d23fe2fe9acbf99cdd0a6c922c8699bd/circle0.01.png)
+![circle0.01](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/d23fe2fe9acbf99cdd0a6c922c8699bd/circle0.01.png)
 
 0.001
 
-![circle0.001](/uploads/89b4bba99e555064d40a4aaeddcd8a19/circle0.001.png)
+![circle0.001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/89b4bba99e555064d40a4aaeddcd8a19/circle0.001.png)
 
 0.0001
 
-![circle0.0001](/uploads/b19bd1239847354e9b3a68ac286197c5/circle0.0001.png)
+![circle0.0001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/b19bd1239847354e9b3a68ac286197c5/circle0.0001.png)
 
 0.00001
 
-![circle0.00001](/uploads/75c4f45526699e1650abf0d9e84ca247/circle0.00001.png)
+![circle0.00001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/75c4f45526699e1650abf0d9e84ca247/circle0.00001.png)
 
 0.01
 
-![large_0.01](/uploads/913793a2546368e07ae90e0f347faeb1/large_0.01.png)
+![large_0.01](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/913793a2546368e07ae90e0f347faeb1/large_0.01.png)
 
 0.001
 
-![large_0.001](/uploads/356abc67abcf1bd51ec50d123c5b59e9/large_0.001.png)
+![large_0.001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/356abc67abcf1bd51ec50d123c5b59e9/large_0.001.png)
 
 0.0001
 
-![large_0.0001](/uploads/9429a02a1416bf53680f746c1850fb41/large_0.0001.png)
+![large_0.0001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/9429a02a1416bf53680f746c1850fb41/large_0.0001.png)
 
 0.00001
 
-![large_0.00001](/uploads/535d5f3b32d3a63742f28e797d9986cb/large_0.00001.png) 
+![large_0.00001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/535d5f3b32d3a63742f28e797d9986cb/large_0.00001.png) 
 
 Sometimes, it can increase the quality of the clustering
 
 0.01
 
-![0.01](/uploads/db4dcdc639a07299b99b84c6afef075c/0.01.png)
+![0.01](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/db4dcdc639a07299b99b84c6afef075c/0.01.png)
 
 0.001
 
-![0.001](/uploads/4cc16ccbe3953992bf4466df4a002611/0.001.png)
+![0.001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/4cc16ccbe3953992bf4466df4a002611/0.001.png)
 
 0.0001
 
-![0.0001](/uploads/f8df633655e214a44047d3a0e22a2afc/0.0001.png)
+![0.0001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/f8df633655e214a44047d3a0e22a2afc/0.0001.png)
 
 0.00001
 
-![0.00001](/uploads/2589e29298f1b03c638d7a551f698ed6/0.00001.png)
+![0.00001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/2589e29298f1b03c638d7a551f698ed6/0.00001.png)
 
 However in some cases, decreasing the stopping criteria can lead to a complete wrong clustering.
 
 0.01
 
-![0.01](/uploads/71841d14f7ff73ddc94b8b198c766829/0.01.png)
+![0.01](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/71841d14f7ff73ddc94b8b198c766829/0.01.png)
 
 0.001
 
-![0.001](/uploads/168fabdc768577d9d362b652423fee8b/0.001.png)
+![0.001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/168fabdc768577d9d362b652423fee8b/0.001.png)
 
 0.0001 - This generates 17 different clusters
 
-![0.0001](/uploads/690d6379116547226980e4a023d7dd4c/0.0001.png)
+![0.0001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/690d6379116547226980e4a023d7dd4c/0.0001.png)
 
 0.00001 - This generates >= 30 different clusters
 
-![0.00001](/uploads/9252d56a1d6c8bc3b5698a37566f144c/0.00001.png)
+![0.00001](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/9252d56a1d6c8bc3b5698a37566f144c/0.00001.png)
 
 ### Complex Datasets ###
 
