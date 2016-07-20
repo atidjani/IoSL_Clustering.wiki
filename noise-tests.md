@@ -8,7 +8,8 @@ we change the distance between clusters and the densities of cluster in the diff
 
 **Test dataset 1**
 The distance between the clusters is large and the clusters are pretty dense.
-
+![github](https://assets-cdn.github.com/images/modules/open_graph/github-mark.png)
+![github](/uploads/a22347d7d516bb42369143f88114d870/ds3_stsc.png)
 ![ds3_stsc](/uploads/a22347d7d516bb42369143f88114d870/ds3_stsc.png)
 **STSC : Max # Clusters = 10, K = 7, Similarity Cut = 5**
 ![ds3_py](/uploads/4e0c64ca7aa520b26fe4063199894521/ds3_py.png)
