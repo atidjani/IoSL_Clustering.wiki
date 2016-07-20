@@ -77,7 +77,7 @@ Threshold: 75
 **Dataset 0**
 
 Optimal results were observed  when we tried minimum points value between 13 and 17. For the given output graph, the value used was 13. All the 3 clusters are detected correctly, moreover one point of the outer most cluster is considered part of the middle cluster.  For lower min. points value, the total number of clusters were increased and for higher values, the total number of clusters were decreased
-![ds0](/uploads/ds0.png) 
+![](https://gitlab.tubit.tu-berlin.de/a_tidjani/IoSL_Clustering/uploads/9a93eba47526bcab62fe5407d356f6b4/ds0.png)
 When minimum number of points is set to 6, then more sub-clusters are observed
 ![ds0_6](/uploads/1d89754d8163a534f55b4f05dfed7da7/ds0_6.png)
 When minimum number of points is set to 30, then two outer clusters are taken as one cluster
